@@ -49,6 +49,8 @@ pnpm build:demo
 npx wrangler pages deploy apps/web/dist --project-name rookie-pool --branch main
 ```
 
+To check offline play on a deployment, run `ROOKIE_URL=https://your-host.example node tests/e2e/offline-demo.mjs`. It saves the game, disconnects Chrome from the network, reloads and plays a same-screen snooker stroke.
+
 ## How it works
 
 React handles menus and scoring. Babylon.js renders the rooms and tables. The Rust solver compiles to WebAssembly, so the browser worker and the optional Node match server simulate shots using the same module. The match server uses PostgreSQL to save accepted shots and match state.
