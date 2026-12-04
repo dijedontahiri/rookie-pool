@@ -832,7 +832,7 @@ function PracticeGame({ openPrivate }: { openPrivate: (quick?:boolean,settings?:
       )}
       {s.phase === 'loading' && (
         <div className="boot-screen loading-venue" data-venue={presentedVenue}>
-          <img className="loading-room" src={'/presentation/'+presentedVenue+'-'+s.sport+'.webp'} alt=""/>
+          <img className="loading-room" src={`/presentation/${presentedVenue}-${s.sport}${presentedVenue === 'arena' ? '-loading' : ''}.webp`} alt=""/>
           <div className="boot-logo"><img className="arrival-crest" src="/club.svg" alt=""/><Wordmark/></div>
           <div className="venue-load-card"><p>{s.sport==='pool'?'American 8-ball':'Snooker'}</p>
             <h2>{venues[presentedVenue].name}</h2>

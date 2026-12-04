@@ -41,7 +41,7 @@ try {
       assert.equal(await loading.getAttribute('data-venue'),venue)
       assert.match(await loading.innerText(),new RegExp(name,'i'))
       const artwork=await loading.locator('.loading-room').getAttribute('src')
-      assert.equal(artwork,`/presentation/${venue}-snooker.webp`)
+      assert.equal(artwork,venue==='arena' ? '/presentation/arena-snooker-loading.webp' : `/presentation/${venue}-snooker.webp`)
       await page.screenshot({path:join(evidence,venue+'-loading.jpg'),quality:85})
       allowEnvironment();await cmd('training').click();await cmd('train-pool').click()
       await page.evaluate(()=>{window.loadingRun='change'})
