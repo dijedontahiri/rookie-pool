@@ -4,7 +4,18 @@
 
 Rookie Pool (ROOKIE27 in the game) is a vibecoded 3D American 8-ball and snooker game by Dijedon Tahiri. Play a rack against the computer, share a table with a friend on the same screen, or pick **Pocket Run** for a three-shot challenge. You get two tries at each called pocket and a personal best to beat.
 
-![The pool table under the lights in Meridian Arena](apps/web/public/presentation/arena-pool.webp)
+![Rookie Pool clubhouse at Meridian Arena, with the American 8-ball match selected](docs/screenshots/rookie-pool-clubhouse.webp)
+
+## Game screenshots
+
+| **American 8-ball · Opening break** | **Snooker · Foundry Hall** |
+| --- | --- |
+| [![The cue lined up on a full rack of numbered pool balls](docs/screenshots/rookie-pool-american-8-ball.webp)](docs/screenshots/rookie-pool-american-8-ball.webp) | [![Overhead view of the reds and colours at the start of a snooker frame](docs/screenshots/rookie-pool-snooker-foundry-hall.webp)](docs/screenshots/rookie-pool-snooker-foundry-hall.webp) |
+
+**Pocket Run · Corner opener**  
+Pot the 1 in the marked corner. A first-try pot earns two points.
+
+[![The cue ball and yellow 1 lined up for the first Pocket Run challenge](docs/screenshots/rookie-pool-pocket-run.webp)](docs/screenshots/rookie-pool-pocket-run.webp)
 
 ## At the table
 
