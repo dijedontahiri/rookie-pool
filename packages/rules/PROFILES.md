@@ -8,7 +8,7 @@ Club 8-ball is the default for new player-facing games. It credits the first leg
 
 A clearly addressed first colour can supply the snooker nomination before the stroke. A blocked line, simultaneous targets and free-ball choices require explicit player input. The selected nomination is part of the accepted stroke and replay.
 
-New 8-ball matches start with neighbouring balls touching. The eight occupies the centre and the two foot corners hold one ball from each group. Same-device and private matches shuffle the remaining numbers with the same seeded procedure. Existing private rooms retain their original rack definition for any later re-rack. [Compatibility checks](../../apps/server/evidence/rack-compatibility.json)
+New 8-ball matches start with neighbouring balls touching. The eight occupies the centre and the two foot corners hold one ball from each group. Same-device and private matches shuffle the remaining numbers with the same seeded procedure. Existing private rooms retain their original rack definition for any later re-rack. [Compatibility checks](../../apps/server/tests/rack-versions.mjs)
 
 Snooker follows the September 2024 WPBSA rulebook. Document SHA-256 is `108d490e6415a6a449f3edc8c52f47c562cfd6703242a2304f4a489241564bbe`. The incoming side can accept the position after a foul or ask the offender to play again. A foul on the last black can still leave the offender ahead on points. A tie leads to a draw and a new start from the D. [WPBSA rulebook](https://wpbsa.com/wp-content/uploads/2198_WPBSA-Rulebook-2024-25.pdf)
 

@@ -97,4 +97,4 @@ node --test apps/server/competition/competition.test.mjs apps/server/competition
 
 The test provisions synthetic identities inside its own disposable local database, creates genuine authoritative WebSocket seats, verifies physical play, idempotent advancement, referee awards and corrections, exercises operator credential rotation and revocation, enforces the delay policy and checks the real 90-second no-show boundary. The test reports do not count as independent domain approval. Formal snooker referee-in-stroke adjudication, external account federation, operator rehearsals, a real TLS/WAN trial, sustainable registration, independent player/table calibration and a staffed event remain outstanding. The offer to operate an actual event belongs to its organizers.
 
-[Private match service](../README.md) · [Release, replay and recovery review](../../../docs/COMPETITION_REVIEW.md)
+[Private match service](../README.md) · [Release integrity check](../../../tools/review-release.mjs)

@@ -40,7 +40,14 @@ Open the local URL printed by Vite (normally http://127.0.0.1:4175). The browser
 | `pnpm preview --port 4176` | Serves the last build locally |
 | `node tests/e2e/pocket-run.mjs` | Plays Pocket Run in installed Chrome against the preview on port 4176 |
 
-To publish your own demo, deploy the **contents** of `apps/web/dist` at the root of a static site after running `pnpm build:demo`. The live game uses Cloudflare Pages Direct Upload. Serve it over HTTPS for offline installation.
+To publish your own demo, deploy the **contents** of `apps/web/dist` at the root of a static site after running `pnpm build:demo`. The live game uses Cloudflare Pages Direct Upload. Serve it over HTTPS for offline installation. GitHub Actions runs the checks and verifies the release manifest on every push and pull request.
+
+To update an existing Cloudflare Pages Direct Upload project, authenticate to Wrangler, build the demo, and run the following from the repository root. Substitute your own Pages project name if you fork the game.
+
+```sh
+pnpm build:demo
+npx wrangler pages deploy apps/web/dist --project-name rookie-pool --branch main
+```
 
 ## How it works
 
