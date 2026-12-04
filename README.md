@@ -2,7 +2,7 @@
 
 [**Play Rookie Pool in your browser ↗**](https://rookie-pool.pages.dev/)
 
-Rookie Pool (ROOKIE27 in the game) is a vibecoded 3D American 8-ball and snooker game by Dijedon Tahiri. Play a rack against the computer, share a table with a friend on the same screen, or pick **Pocket Run** for a three-shot challenge. You get two tries at each called pocket and a personal best to beat.
+Rookie Pool (ROOKIE27 in the game) is a vibecoded 3D American 8-ball and snooker game by Dijedon Tahiri. Play a rack against the computer, share a table with a friend on the same screen, or pick **Pocket Run** for a three-shot challenge. The next shot or retry lines up automatically after the result. You get two tries at each called pocket and a personal best to beat.
 
 ![Rookie Pool clubhouse at Meridian Arena, with the American 8-ball match selected](docs/screenshots/rookie-pool-clubhouse.webp)
 
@@ -19,7 +19,7 @@ Pot the 1 in the marked corner. A first-try pot earns two points.
 
 ## At the table
 
-Choose **Enter clubhouse → Play**, pick a sport and opponent, then **Start match**. The game works with a mouse and keyboard. Use the left and right arrows to aim, the up and down arrows for power, and Space to shoot. Hold Shift for fine aim. Press **H** for table controls, **P** to replay a stroke, or **Escape** for the match menu.
+Choose **Enter clubhouse → Play**, pick a sport and opponent, then **Start match**. The game works with a mouse and keyboard. Use the left and right arrows to aim, the up and down arrows for power, and Space to shoot. The cue power meter shows the current percentage and lets you drag to change it. In **Settings → Controls → Cue power meter**, choose whether it stays visible in the Score only layout. Hold Shift for fine aim. Press **H** for table controls, **P** to replay a stroke, or **Escape** for the match menu.
 
 Both sports have three venues, practice drills and a Cup Tour. The browser stores your profile, cup results and replay library on your device. Use **Settings → Save for offline** to download the game before disconnecting.
 

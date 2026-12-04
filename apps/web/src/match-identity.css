@@ -209,3 +209,5 @@ html[data-solid-hud] .preview-score{background:#050707;outline:1px solid #d9e3db
 .stroke-elevation{pointer-events:auto;display:flex;flex-direction:column;gap:4px;max-width:105px}
 .stroke-elevation button,.stroke-elevation label{font:600 12px/1.2 'Instrument Sans',sans-serif;color:#e8ecdf;background:#15221fe8;padding:6px 9px;border-radius:4px}
 .stroke-elevation button[aria-pressed=true]{color:#d7f694}.stroke-elevation input{width:100%;accent-color:#d4ec9f}
+
+.preview-power b{position:absolute;left:10px;bottom:25%;color:#fff;font:600 11px/1 var(--score-face);text-shadow:0 1px 3px #000}

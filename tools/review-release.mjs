@@ -21,7 +21,7 @@ try {
   if(!/^[0-9a-f]{16}$/.test(manifest.id)||!Array.isArray(manifest.entries)||manifest.entries.length>4096)throw Error('Invalid release inventory')
   const files=await inventory(root)
   const listed=manifest.entries.map(a=>a.url)
-  if(JSON.stringify(files.filter(n=>n!=='sw.js'&&n!=='offline.json'))!==JSON.stringify(listed))throw Error('Release inventory includes missing, duplicate, unordered or unlisted paths')
+  if(JSON.stringify(files.filter(n=>n!=='sw.js'&&n!=='offline.json'&&n!=='_headers'))!==JSON.stringify(listed))throw Error('Release inventory includes missing, duplicate, unordered or unlisted paths')
   const template=await readFile(new URL('./worker.template.js',import.meta.url),'utf8')
   const worker=await boundedFile(path.join(root,'sw.js'),1024*1024)
   if(worker.toString()!==template.replace('"__BUILD_ID__"',JSON.stringify(manifest.id)).replace('"__MANIFEST_HASH__"',JSON.stringify(manifestSha256)))throw Error('Service worker differs from the reviewed source and manifest pins')

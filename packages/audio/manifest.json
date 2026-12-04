@@ -1,188 +1,188 @@
 {
   "samples": [
     {
-      "family": "cue_soft",
-      "file": "audio/cue_soft.wav",
-      "sha256": "118664a66f33e3798b3f33d0f933cda50f3c4bf5ea1e883ea3830daeb37ca2f2"
-    },
-    {
-      "family": "cue_medium",
-      "file": "audio/cue_medium.wav",
-      "sha256": "230fcf4b2106e5556fa014f63812690ed2aaf1d93abe231a3613c54293ced379"
-    },
-    {
-      "family": "cue_firm",
-      "file": "audio/cue_firm.wav",
-      "sha256": "915162f2c2d01275e71c2dec3b0493a94198d14744957df0f7732341519e7558"
+      "family": "ball_hard",
+      "file": "audio/ball_hard.wav",
+      "sha256": "3eeb631ab1d91643e459d7fb9a88d97c234b2010a10d10ecb6781318e8372d65"
     },
     {
       "family": "ball_light",
       "file": "audio/ball_light.wav",
-      "sha256": "da38d1c3dcd114649f00f53fd94f07e020bcc1eb1f1b82b49e18df9b5448a9ad"
+      "sha256": "84690f4e2dc5d3ed35214f7c0619c28cefa6d754194d1d1b5fad3c7c76d3bf91"
     },
     {
       "family": "ball_medium",
       "file": "audio/ball_medium.wav",
-      "sha256": "c0520e961375e1e99693d5b3c2641097d5af75f60e81a79a30864c9733efb0e9"
+      "sha256": "b41d926f24b67d66d6708da5ae0c8ccc2ff6bd7e4d791f8cfd459098cb0b679d"
     },
     {
-      "family": "ball_hard",
-      "file": "audio/ball_hard.wav",
-      "sha256": "7877449bfc9f41bca9698da9cee8bac07e95b08902c532eeb183fdd7dbf2c66b"
+      "family": "cue_firm",
+      "file": "audio/cue_firm.wav",
+      "sha256": "73a5df6bc5fb4973d1fa686574fae389518c8365d69dbdf34b00fb3d43bbbb0c"
     },
     {
-      "family": "cushion_soft",
-      "file": "audio/cushion_soft.wav",
-      "sha256": "1e59bd63ee55d89d58d85e71f0659e2d22dd8ff5db59d2658bfa37b3bfbd2236"
+      "family": "cue_medium",
+      "file": "audio/cue_medium.wav",
+      "sha256": "1316c3eac37d194cddac9518e871586e9b677f20c97698a900bfba940d15d0bd"
+    },
+    {
+      "family": "cue_soft",
+      "file": "audio/cue_soft.wav",
+      "sha256": "f9fde43f444fbe24d7119c37892881df2e1dbff3f4720d689016d18d1fedea3c"
     },
     {
       "family": "cushion_firm",
       "file": "audio/cushion_firm.wav",
-      "sha256": "70d454b7a28a4f184d750201271c00d407050401aa34ceb17091f3f015ae46f2"
+      "sha256": "eb4d49b6097a8c05b9bb887345f166396367fd6150666dd32e347525fab1ff42"
+    },
+    {
+      "family": "cushion_soft",
+      "file": "audio/cushion_soft.wav",
+      "sha256": "62ead4cd6e86e4090a6df6dbf2de0824a153bcdc5cbf062cb2e23b0fe87fb9a1"
     },
     {
       "family": "pocket_jaw",
       "file": "audio/pocket_jaw.wav",
-      "sha256": "db403896bd67126c68f84850002cab7cfe871dae7319eaba177910afad8c9259"
+      "sha256": "662366a83220b800117aedea7aa37ed2baef4eb0e385786f6ad4087120ac6dc6"
     },
     {
       "family": "pocket_pool",
       "file": "audio/pocket_pool.wav",
-      "sha256": "a94d58268e24ad125de1e7c9c2490c7b989725dde78bd59b23d66f4de9931065"
+      "sha256": "955f733c4a55aa05ab4917d6aacabaddc8b222f14162d14cf7e2e5025b3d4a6d"
     },
     {
       "family": "pocket_snooker",
       "file": "audio/pocket_snooker.wav",
-      "sha256": "17b5e00bd74073b8696d11a410c605b07b17da9cded6f58a631ad8460fb43448"
-    },
-    {
-      "family": "snooker_feather",
-      "file": "audio/snooker_feather.wav",
-      "sha256": "64c82920d76940d400db01a75ab4cc040fef61e9bc00400e0077ae0a31e2ac9a"
-    },
-    {
-      "family": "snooker_net",
-      "file": "audio/snooker_net.wav",
-      "sha256": "61ef4f4eef695ace665e725626cbf5d9db4e472571628afa3a21ec3ee95474a5"
+      "sha256": "32746d9eb46ffce7073c11394bec920b7b3b2e315a34cbf4537d977c74c90dcf"
     },
     {
       "family": "ui_select",
       "file": "audio/ui_select.wav",
-      "sha256": "ee4cab62d8d6d6b06436318fafc787199e57d874a55559972bdf9850f08021da"
+      "sha256": "f022ab34869903e87389387881c45d31bdb6b956018db2c6a00026e816b6e4b3"
+    },
+    {
+      "family": "snooker_feather",
+      "file": "audio/snooker_feather.wav",
+      "sha256": "c7b2d0c8c3823da0816612970c5d4b7f69e7a9ed0676c2914a1c175968b8bd5b"
+    },
+    {
+      "family": "snooker_net",
+      "file": "audio/snooker_net.wav",
+      "sha256": "1d32d6a204ff2ebc215c24f874330bd57606ae5f9f0e741631c574d4204ec7a6"
     },
     {
       "family": "ui_confirm",
       "file": "audio/ui_confirm.wav",
-      "sha256": "7a8f747c40752cb8bed717d48ff9a1dc60569fe8d921bdbcd4e09d188cb134ee"
+      "sha256": "b2c7e6946ec76d762addd6217811aa155dc94eafe3f6f509450a6c3367157292"
     },
     {
       "family": "ui_back",
       "file": "audio/ui_back.wav",
-      "sha256": "97cf1820f46ac201c617a7146c2a2049bea110070e8c1fa6f68710c434d9f3ea"
+      "sha256": "7e04fa330220bacabb1616854d4e9f12cf12c5eae841a0e7e00d3e72f6a434c5"
     },
     {
       "family": "cloth_landing",
       "file": "audio/cloth_landing.wav",
-      "sha256": "57fdcdc51e21b33090b33e6a883ca2843863c8ca1ba5a02e2b9985cc070441d7"
+      "sha256": "671b4092f5a91d0dea4d320e0fcba930dc66776d8f4ba044a26f717c7b9a84f3"
     },
     {
       "family": "rack_cluster",
       "file": "audio/rack_cluster.wav",
-      "sha256": "69a6bc40ade9042b69a2bbcfcc88868b8a91647ab9d23878c9bfbd9b14156e4b"
-    },
-    {
-      "family": "brand_reveal",
-      "file": "audio/brand_reveal.wav",
-      "sha256": "799eed14a314c94111a6a94b9aa3a796f214505737204f29a25b35607bf39ef6"
+      "sha256": "62b32131ad5a20b7d153850324cd7c8ff9d72ae79ff219fdc389cd1753a0ce18"
     },
     {
       "family": "room_tone",
       "file": "audio/room_tone.wav",
-      "sha256": "a0308b4921d8ce0308b1b9b5aea56089a7ec482fde9bf7e99f4e845f2572b325"
+      "sha256": "9fb347edbf5a35a1f857f16d81e33f602cbf0839368666f3fb8657bcb26e0ee0"
+    },
+    {
+      "family": "brand_reveal",
+      "file": "audio/brand_reveal.wav",
+      "sha256": "999a08e52ca37bbade3ae6e62c45de96276486e040a86c637ab125bc461096a3"
     }
   ],
   "commentary": {
-    "voice": "Flite cmu_us_awb",
+    "voice": "Daniel \u2013 Steady Broadcaster",
     "takes": [
       {
         "id": "frame",
-        "sha256": "42a54c6a6e0b08820368e35f907c5b54c4f9cc7430da9be0b0ddcce67e8767b4"
+        "sha256": "860a9f79fe9557f369e3d1814d1ca2a9b8dc29baa159499556aadee1822d0bed"
       },
       {
         "id": "break",
-        "sha256": "a9a578dd46aaa618c79d400790ae39dd050cfd451f6212c78c6609684a7a82d8"
+        "sha256": "ae058eadbcfd625c6425b5d08fe3967268b2a216b5c0d66e99c83982604fa669"
       },
       {
         "id": "long",
-        "sha256": "0fd8548900d0b95ca73e08f9b281f998f998a8f51c0201413777ce3a8c997e73"
+        "sha256": "7428b7880a0f80748d9c8e78cd565fee47c389501b667f523c57a2ccb90edc8a"
       },
       {
         "id": "colour",
-        "sha256": "5b18ea05ddee98a7b1d47d1ab81e55bce59642a488fff09da2ac69fcfd71db38"
+        "sha256": "542fa9c913f855cccb9901f0f03ee03cdbd1e0de528a756ea5d672fc014b72d8"
       },
       {
         "id": "fifty",
-        "sha256": "57b672a4cf1e0ad44c16460b075403ff829261e264f7ddbc79e58adec530cde9"
+        "sha256": "86ba4086de3c02eda431ac153364d74ee56f80e884d0dadeef29559b88a9c092"
       },
       {
         "id": "century",
-        "sha256": "c65bc5507b72e92291e245f84835c53d300ffdfb50dbeaddf85cc8e9025b0e24"
+        "sha256": "adda8da2fd8042995a0199f5d42fc5a248307afcd07259ce11a584423cd332f8"
       },
       {
         "id": "scratch",
-        "sha256": "e8f3031e9e070cf91b2be606520d383520f342ed0d0d8ae9690c871bfefcaaaf"
+        "sha256": "919721da26fcbf8e3eca2d7f7d4bb10c25552066d9f6ad4893198cb82570b1d3"
       },
       {
         "id": "foul",
-        "sha256": "22b73a01999d47e5ff8c8b1596fb7f07aa5643f51007c07b9526d7d8d466a029"
+        "sha256": "053b19f46cfbf05d1a497ebd4c4f27c61080dd6db611fe2d194059303b0039a7"
       },
       {
         "id": "groups",
-        "sha256": "8f4357590a0ffd7364735599a98b5d7dec0831c04d92794ad9137b4ef79128a9"
+        "sha256": "b7386304d681c19fedff338dc4f1879e39258855735f6878e8238ff35a2ac0a9"
       },
       {
         "id": "black",
-        "sha256": "b58011f34b1d932e64f37b9126e65248e74e4df52782ef0ba45058d555ca903b"
+        "sha256": "2df9dcb67ce1aeaf7b1a1a0bc748737b0a1668073edbff1e94af77fc1f424a6f"
       },
       {
         "id": "rack",
-        "sha256": "8db0d89c424fb98b872edb6c35f055810d36ff2aa9d2d2626324db813d4cecd3"
+        "sha256": "35a9266a4eae415db581018ee670d60392b503c83a1eb8ed72b4cce723f24b36"
       },
       {
         "id": "won",
-        "sha256": "57bdfb871c248c74db55246c28934aabd83b15b7e6d6d1630238889f641b37c6"
+        "sha256": "da57060a0030e938375e7d0d9e7375b17c8c051e2e487152d8dd3bfbcc353503"
       },
       {
         "id": "bank",
-        "sha256": "19e61f382005e42d8c9e54b1225e0bffd52d9f410b776a57e6bb2f84f89f755d"
+        "sha256": "b6bbdb3081cfabe5cd42b3906c54a5b8bbd6fbfcdc2c8a0faa418abf45223413"
       },
       {
         "id": "holding",
-        "sha256": "4664905139a3971df0690035fbb64685e3d336da801a1505f4570848f3c24005"
+        "sha256": "3b500aebb500ef6cd42b74fc9e3cc2352744a58802a559a001bc47d5c3667353"
       },
       {
         "id": "baulk",
-        "sha256": "17a5025240202eb43f7c530fb026189d08cd40427d445953c7a1c51dda3985cc"
+        "sha256": "70b5fc84dbf2c14ba3bfb47fa2efdd8c1de557104e69137ec43894fa73c5aa1b"
       },
       {
         "id": "opening_snooker",
-        "sha256": "7cfb02412b55a9830464ac101e1c36582e7ab67fa6ab9ba93b4c7b8ecbc3ce5f"
+        "sha256": "ce96b93d44f53349a6c7abfde672e10d196df7a4321e41bbafe07425cbb28a86"
       },
       {
         "id": "opening_pool",
-        "sha256": "2d4472297ac5835d2d4f0887ba7a94c224d2e059571f93709181693801d4fee7"
+        "sha256": "52acfc24a9995010f11c1c50a069841071346d1be5bd2b7ae98f85774d83833b"
       },
       {
         "id": "introduction",
-        "sha256": "a8d96866a55412998c3aa33a6ec4796ab27a61db4bb362ec3f37d091af5a399d"
+        "sha256": "f6cc30503a833cb6717b095db300d596f3a613ed54ebbe50108fe9ae86987783"
       },
       {
         "id": "foul_finish",
-        "sha256": "c7e2f0f0e3af42745e50bcc387a4561ad3def0c51c37b1e65d311eaf4997ce1b"
+        "sha256": "d149ab86fc28946c47bdd4c49f17b5b8bdb215f212ed2f0e86a0a63774e1d377"
       },
       {
         "id": "match_win",
-        "sha256": "16caa5599a035f029d23731d93293cf1756f55bcbf4942adf4a3247fff71666a"
+        "sha256": "87b731b1de722cff8ed46bfd682746e1fa5b3dc4581f8927afc9fb523402c0e4"
       }
     ]
   }

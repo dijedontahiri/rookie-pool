@@ -1,6 +1,6 @@
 {
   "name": "rookie-pool",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.28.7",
@@ -16,7 +16,7 @@
     "test:rules": "node --test packages/rules/tests/fixtures.mjs packages/rules/tests/geometry-and-ends.mjs tests/practice/match-broadcast.test.mjs tests/practice/club-play.test.mjs",
     "test:drills": "node tests/practice/verify-drills.mjs",
     "mac:build": "pnpm build && bash apps/macos/build.sh",
-    "build:demo": "tsc --noEmit && vite build --mode demo --config vite.config.ts && node tools/offline-pack.mjs"
+    "build:demo": "tsc --noEmit && vite build --mode demo --config vite.config.ts && node tools/demo-hosting.mjs && node tools/offline-pack.mjs"
   },
   "dependencies": {
     "@babylonjs/core": "9.37.1",

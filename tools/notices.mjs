@@ -25,5 +25,5 @@ for(const material of finishes.shipped){
   text.push([material.source,material.license,material.licenseUrl].filter(Boolean).join(' — '))
 }
 text.push('Rookie Pool code and original effects', await readFile(new URL('../LICENSE', import.meta.url), 'utf8'))
-text.push('Match commentary rendered using Flite 2.2 and the CMU US AWB voice.', await readFile(new URL('../packages/audio/FLITE_LICENSE.txt', import.meta.url), 'utf8'))
+text.push('Original ROOKIE27 gameplay audio by Dijedon Tahiri, produced with ElevenLabs. Includes table and room effects and the Daniel broadcaster calls.')
 await writeFile(new URL('../apps/web/public/NOTICE.txt',import.meta.url),text.join('\n\n').replace(/\r\n/g,'\n').replace(/[ \t]+$/gm,''))

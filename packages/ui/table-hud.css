@@ -753,3 +753,7 @@
 
 .board-player{display:inline-flex;align-items:center;gap:5px;vertical-align:middle;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .board-player .nation-flag{width:16px}
+
+.stroke-fader output[data-grip-power], .reveal-instruments b[data-grip-power] {font-size:0!important}
+.stroke-fader output[data-grip-power] small {display:none}
+.stroke-fader output[data-grip-power]::after, .reveal-instruments b[data-grip-power]::after {content:attr(data-grip-power);font-size:14px}

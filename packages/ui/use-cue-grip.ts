@@ -42,7 +42,9 @@ export function useCueGrip(view: TableView | null, enabled: boolean, power: numb
       e.currentTarget.setPointerCapture(e.pointerId)
       e.currentTarget.focus({preventScroll:true})
       active.current={id:e.pointerId,startX:e.clientX,startY:e.clientY,startPower:power,power,axis}
-      readout.current=e.currentTarget.closest('main')?.querySelector('.stroke-readout strong') ?? null
+      const table = e.currentTarget.closest('main')
+      readout.current = table?.querySelector('.stroke-settings:not([hidden]) .stroke-fader output')
+        ?? table?.querySelector('.reveal-instruments b, .stroke-readout strong') ?? null
       return true
     },
     move(e: PointerEvent<HTMLCanvasElement>) {

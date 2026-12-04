@@ -3,6 +3,7 @@ import {useBindings} from './use-cue-keyboard'
 import {keyLabel} from './cue-keys'
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react'
 import { ChevronRight, PanelsTopLeft, RotateCcw, SlidersHorizontal } from 'lucide-react'
+import {useInterfacePreference} from './interface-preferences'
 import {useHudLayout} from './hud-layout'
 import { Spin } from './controls'
 import type { Draft } from '../practice/session'
@@ -158,6 +159,7 @@ export function StrokeConsole({
   const keys=useBindings()
   const [compact]=useMinimalTable()
   const [layout]=useHudLayout()
+  const [powerMeter]=useInterfacePreference('powerMeter')
   const [showTools,setShowTools]=useState(false)
   const collapsible=compact&&layout==='score'&&!coaching
   const folded=collapsible&&!showTools
@@ -184,8 +186,8 @@ export function StrokeConsole({
         onClick={()=>setShowTools(!showTools)} style={{'--stroke-level':draft.power+'%'} as CSSProperties}>
         <SlidersHorizontal aria-hidden="true"/><span>Power <b>{draft.power}%</b></span><i aria-hidden="true"/>
       </button>}
-      {compact?<div className="stroke-settings" hidden={folded}>
-        <Spin draft={draft} onChange={onSpin} disabled={disabled||!!draft.elevation}/>
+      {compact?<div className="stroke-settings" hidden={folded&&!powerMeter}>
+        {!folded&&<Spin draft={draft} onChange={onSpin} disabled={disabled||!!draft.elevation}/>}
         <label className="stroke-fader" style={{'--stroke-level':draft.power+'%'} as CSSProperties}>
           <span className="power-scale" aria-hidden="true"><i/><b/></span>
           <output htmlFor={id}>{draft.power}<small>%</small></output>

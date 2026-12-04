@@ -39,6 +39,7 @@ import {
 import { PracticeSession } from '../../../packages/practice/session'
 import { MatchSetup } from './MatchSetup'
 import { FirstLesson, type LessonStep } from './FirstLesson'
+import { runFinished } from '../../../packages/practice/pocket-run'
 import { PocketRunHUD } from './PocketRunHUD'
 import { PlayerProfile } from './PlayerProfile'
 import { readMatchSetup, rememberMatchSetup, rulesTitle, lengthTitle, type MatchSetup as MatchOptions } from '../../../packages/domain/match-setup'
@@ -209,6 +210,17 @@ function PracticeGame({ openPrivate }: { openPrivate: (quick?:boolean,settings?:
   }
   const [archive, setArchive] = useState<Awaited<ReturnType<PracticeSession['replayArchive']>>>([])
   const [panel, setPanel] = useState<Panel>(null)
+  useEffect(() => {
+    const run = s.run
+    if (!run?.feedback || runFinished(run) || s.phase !== 'ready' || s.paused || atTitle || panel) return
+    const timer = window.setTimeout(() => {
+      const current = session.get()
+      if (current.run === run && current.phase === 'ready' && !current.paused && !document.hidden) {
+        session.continuePractice()
+      }
+    }, 1800)
+    return () => window.clearTimeout(timer)
+  }, [session, s.run, s.phase, s.paused, atTitle, panel])
   useEffect(()=>{
     if(s.phase==='loading'||!session.view)return
     const scene=panel==='setup'?'setup':panel==='venues'?'venue':(panel==='friends'||panel==='matches')?'match':panel==='training'||panel==='layouts'?'practice':panel==='replays'?'replay':panel?'club':atTitle?'home':s.phase==='ready'&&s.match?.winner?'result':null

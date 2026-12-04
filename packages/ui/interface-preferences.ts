@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 
-const defaults = { films: true, contrast: false, largeScore: false }
+const defaults = { films: true, contrast: false, largeScore: false, powerMeter: true }
 type Preference = keyof typeof defaults
 const values = { ...defaults }
 for (const key of Object.keys(defaults) as Preference[]) {

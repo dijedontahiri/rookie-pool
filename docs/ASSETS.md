@@ -10,7 +10,7 @@ The home screen and playing cameras share one three-dimensional room. The cold-s
 | Club | Three-sided sash bay, terrace with ironwork and three-dimensional bay laurels, stone window seat, end windows, six working scoring drums, recessed arched cue cases, coffered ceiling, pleated reading lamp, parquet and wool. Two modified CC0 furniture models have embedded colour, roughness, ambient occlusion and normal maps. |
 | Lighting | Three spun enamel shades in the club, louvred softboxes in the arena and suspended strips in the foundry, reading lamp and sconces, moving ball shadows, contact relief and sport-specific Cycles cloth and floor lighting |
 | Presentation | Original club mark, self-hosted Instrument Sans, a live clubhouse arrival, sport-specific score graphics, close-camera depth of field, trace-sampled ball motion blur and broadcast replays |
-| Audio | Cue, ball, cushion and pocket effects are synthesized from damped resonances and noise. Match commentary uses twenty English lines rendered with CMU Flite. Both ship as local WAV files and are timed to the shot trace. |
+| Audio | The original ROOKIE27 sound bank includes cue strikes, ball contacts, cushion rebounds, pocket returns, room tone and twenty spoken match calls. Both ship as local WAV files and are timed to the shot trace. |
 | Foundry Hall | Metric brickwork and concrete scans, steel glazing frames, a raised yard gantry and a distant courtyard, column bases with anchor bolts, heating manifolds, roof trusses, concrete joints and inset drain gratings. |
 | Meridian Arena | Textile playing floor, raked seating, handrails, stair lights, acoustic wall panels, pleated stage masking, a timber and bronze entrance with a leaded fanlight, upholstered folding seats and overhead softboxes, television cameras and an illuminated score display that reads the live match. |
 
@@ -18,7 +18,7 @@ The six combinations of venue and table have separate reflection maps for the ro
 
 Use the [runtime inventory](../packages/renderer/assets-manifest.json), [furniture provenance](../packages/renderer/authoring/venue-props.json), [authoring notes](../packages/renderer/authoring/README.md) and [audio manifest](../packages/audio/manifest.json) for sources, processing and verification. The distributable notices ship in the offline pack. Authoring renders, independent Blender files and complete assembled interchange models live on the external art volume. Published game resources are self-contained.
 
-The [sound generator](../packages/audio/generate_public.py) reproduces the public sample bank using Python 3 and Flite 2.2 with its US AWB voice. Run it from any directory after installing Flite. The browser plays the bundled samples offline.
+Dijedon Tahiri produced the sound bank with ElevenLabs and supplied the mastered WAV files for this release. The original Daniel broadcaster calls and all table effects play locally. The public [audio inventory](../packages/audio/manifest.json) identifies each take by SHA-256. The build requires no speech service, authoring account or API key.
 
 Andreas Mischok’s Cambridge panorama supplies the distant exterior. The 4096 × 2048 grade sits beyond the modeled stone and ironwork and is bundled for offline play. Both sports use the same exterior orientation. The source digest, processing and distribution licence are recorded with the texture. [Cambridge](https://polyhaven.com/a/cambridge) · [Poly Haven CC0 licence](https://polyhaven.com/license) · [Asset inventory](../packages/renderer/assets-manifest.json)
 

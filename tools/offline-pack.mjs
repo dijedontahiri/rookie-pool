@@ -15,7 +15,7 @@ const entries = []
 const indexPath=path.join(root,'index.html')
 const shell=(await readFile(indexPath,'utf8')).replace(/<meta name="rookie-build" content="[a-f0-9]{16}">/g,'')
 for (const url of (await walk()).sort()) {
-  if (['sw.js','offline.json'].includes(url)) continue
+  if (['sw.js','offline.json','_headers'].includes(url)) continue
   const bytes = url==='index.html'?Buffer.from(shell):await readFile(path.join(root,url))
   entries.push({url,size:bytes.length,hash:hash(bytes)})
 }

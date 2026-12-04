@@ -4,12 +4,13 @@ import { hudLayouts, useHudLayout, type HudLayout } from './hud-layout'
 import { venues, type VenueId } from '../domain/club-room'
 import type { Sport } from '../domain'
 import previewPoints from './hud-preview-points.json'
+import {useInterfacePreference} from './interface-preferences'
 import {AudioBus,LobbyToneOption,SubtitleOption} from './AudioMix'
 import {changeMix,defaultMix} from '../audio/mix'
 
 const pages = {
   Visual: ['hud','guide','scoreSize','contrast','fixedShotCamera','films','entrances'],
-  Controls: import.meta.env.MODE === 'demo' ? ['keyboard','fastPlay'] : ['keyboard','phone','fastPlay'],
+  Controls: import.meta.env.MODE === 'demo' ? ['powerMeter','keyboard','fastPlay'] : ['powerMeter','keyboard','phone','fastPlay'],
   Audio: ['effects','volume','table','ui','room','lobbyTone','commentary','voiceLevel','subtitles','audition'],
   System: ['quality','screen','backend','cache'],
 } as const
@@ -23,6 +24,7 @@ const topics:Record<Topic,readonly [string,string]> = {
   films: ['Menu motion','Play the opening camera move and the cup presentations.'],
   fixedShotCamera:['Stable shot camera','Keep the table in a fixed broadcast shot throughout ball travel.'],
   entrances: ['Table introductions','Follow the camera into the arena before play. You can skip the introduction.'],
+  powerMeter: ['Cue power meter','Keep the adjustable power slider and percentage visible in the Score only layout. You can also adjust power with the keyboard.'],
   keyboard: ['Keyboard controls','Change the keys for aim, power, tip contact and shot delivery.'],
   fastPlay: ['Fast Play','Shorten the computer’s preparation between strokes. Ball speed and scoring stay the same.'],
   phone: ['Phone cue','Scan the table code to pair a handset for touch or camera control.'],
@@ -51,6 +53,7 @@ export function SettingsDesk({children,venue,sport,points,names,striker,power,on
   const [page,setPage]=useState<Page>('Visual')
   const [topic,setTopic]=useState<Topic>('hud')
   const [layout,setLayout]=useHudLayout()
+  const [powerMeter,setPowerMeter]=useInterfacePreference('powerMeter')
   const previewPoint=previewPoints[venue][sport]
   const rows=useRef<HTMLDivElement>(null)
   const tabs=useRef<HTMLDivElement>(null)
@@ -113,16 +116,19 @@ export function SettingsDesk({children,venue,sport,points,names,striker,power,on
           <button type="button" tabIndex={-1} aria-label="Previous HUD layout" onClick={()=>choose(-1)}><ChevronLeft/></button>
           <button type="button" data-cue-command="settings-score-layout" data-cue-label={'HUD · '+hudLayouts[layout]} aria-label={'HUD layout, '+hudLayouts[layout]} onClick={()=>choose(1)}>{hudLayouts[layout]}</button>
           <button type="button" tabIndex={-1} aria-label="Next HUD layout" onClick={()=>choose(1)}><ChevronRight/></button>
-        </div></div>:which==='subtitles'?<SubtitleOption/>:which==='lobbyTone'?<LobbyToneOption/>:
+        </div></div>:which==='powerMeter'?<div className="setting" data-option="powerMeter"><span>Cue power meter</span>
+          <button type="button" role="switch" aria-label="Cue power meter" aria-checked={powerMeter}
+            data-cue-command="settings-cue-power" onClick={()=>setPowerMeter(!powerMeter)}>{powerMeter?'Always visible':'Expand to show'}</button>
+        </div>:which==='subtitles'?<SubtitleOption/>:which==='lobbyTone'?<LobbyToneOption/>:
           ['table','ui','room'].includes(which)?<AudioBus bus={which as 'table'|'ui'|'room'}/>:options.get(which)}
       </div>)}
     </div>
     <aside className="settings-context" aria-label="Setting preview">
       <h3>{topics[topic][0]}</h3><p>{topics[topic][1]}</p>
-      {['hud','scoreSize','contrast'].includes(topic)&&<div className="desk-preview" aria-label="HUD preview" data-layout={layout} data-sport={sport}
+      {['hud','scoreSize','contrast','powerMeter'].includes(topic)&&<div className="desk-preview" aria-label="HUD preview" data-layout={layout} data-sport={sport}
         style={{backgroundImage:'url("/presentation/'+venue+'-'+sport+'.webp")'}}>
         <div className="preview-caption">{venues[venue].name}</div>
-        {layout!=='score'&&<div className="preview-power"><i style={{height:power+'%'}}/></div>}
+        {(powerMeter||layout!=='score')&&<div className="preview-power"><i style={{height:power+'%'}}/><b>{power}%</b></div>}
         {layout!=='score'&&<span className="preview-marker" data-pointer-only={layout==='broadcast'||undefined} style={{left:previewPoint.x+'%',top:'calc('+previewPoint.y+'% - 6px)'}}>{layout==='instruments'?striker:null}</span>}
         {layout!=='instruments'&&<div className="preview-score"><span>{names[0]}</span><b>{points[0]}</b><b>{points[1]}</b><span>{names[1]}</span></div>}
       </div>}
