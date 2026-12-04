@@ -1,0 +1,189 @@
+{
+  "samples": [
+    {
+      "family": "cue_soft",
+      "file": "audio/cue_soft.wav",
+      "sha256": "118664a66f33e3798b3f33d0f933cda50f3c4bf5ea1e883ea3830daeb37ca2f2"
+    },
+    {
+      "family": "cue_medium",
+      "file": "audio/cue_medium.wav",
+      "sha256": "230fcf4b2106e5556fa014f63812690ed2aaf1d93abe231a3613c54293ced379"
+    },
+    {
+      "family": "cue_firm",
+      "file": "audio/cue_firm.wav",
+      "sha256": "915162f2c2d01275e71c2dec3b0493a94198d14744957df0f7732341519e7558"
+    },
+    {
+      "family": "ball_light",
+      "file": "audio/ball_light.wav",
+      "sha256": "da38d1c3dcd114649f00f53fd94f07e020bcc1eb1f1b82b49e18df9b5448a9ad"
+    },
+    {
+      "family": "ball_medium",
+      "file": "audio/ball_medium.wav",
+      "sha256": "c0520e961375e1e99693d5b3c2641097d5af75f60e81a79a30864c9733efb0e9"
+    },
+    {
+      "family": "ball_hard",
+      "file": "audio/ball_hard.wav",
+      "sha256": "7877449bfc9f41bca9698da9cee8bac07e95b08902c532eeb183fdd7dbf2c66b"
+    },
+    {
+      "family": "cushion_soft",
+      "file": "audio/cushion_soft.wav",
+      "sha256": "1e59bd63ee55d89d58d85e71f0659e2d22dd8ff5db59d2658bfa37b3bfbd2236"
+    },
+    {
+      "family": "cushion_firm",
+      "file": "audio/cushion_firm.wav",
+      "sha256": "70d454b7a28a4f184d750201271c00d407050401aa34ceb17091f3f015ae46f2"
+    },
+    {
+      "family": "pocket_jaw",
+      "file": "audio/pocket_jaw.wav",
+      "sha256": "db403896bd67126c68f84850002cab7cfe871dae7319eaba177910afad8c9259"
+    },
+    {
+      "family": "pocket_pool",
+      "file": "audio/pocket_pool.wav",
+      "sha256": "a94d58268e24ad125de1e7c9c2490c7b989725dde78bd59b23d66f4de9931065"
+    },
+    {
+      "family": "pocket_snooker",
+      "file": "audio/pocket_snooker.wav",
+      "sha256": "17b5e00bd74073b8696d11a410c605b07b17da9cded6f58a631ad8460fb43448"
+    },
+    {
+      "family": "snooker_feather",
+      "file": "audio/snooker_feather.wav",
+      "sha256": "64c82920d76940d400db01a75ab4cc040fef61e9bc00400e0077ae0a31e2ac9a"
+    },
+    {
+      "family": "snooker_net",
+      "file": "audio/snooker_net.wav",
+      "sha256": "61ef4f4eef695ace665e725626cbf5d9db4e472571628afa3a21ec3ee95474a5"
+    },
+    {
+      "family": "ui_select",
+      "file": "audio/ui_select.wav",
+      "sha256": "ee4cab62d8d6d6b06436318fafc787199e57d874a55559972bdf9850f08021da"
+    },
+    {
+      "family": "ui_confirm",
+      "file": "audio/ui_confirm.wav",
+      "sha256": "7a8f747c40752cb8bed717d48ff9a1dc60569fe8d921bdbcd4e09d188cb134ee"
+    },
+    {
+      "family": "ui_back",
+      "file": "audio/ui_back.wav",
+      "sha256": "97cf1820f46ac201c617a7146c2a2049bea110070e8c1fa6f68710c434d9f3ea"
+    },
+    {
+      "family": "cloth_landing",
+      "file": "audio/cloth_landing.wav",
+      "sha256": "57fdcdc51e21b33090b33e6a883ca2843863c8ca1ba5a02e2b9985cc070441d7"
+    },
+    {
+      "family": "rack_cluster",
+      "file": "audio/rack_cluster.wav",
+      "sha256": "69a6bc40ade9042b69a2bbcfcc88868b8a91647ab9d23878c9bfbd9b14156e4b"
+    },
+    {
+      "family": "brand_reveal",
+      "file": "audio/brand_reveal.wav",
+      "sha256": "799eed14a314c94111a6a94b9aa3a796f214505737204f29a25b35607bf39ef6"
+    },
+    {
+      "family": "room_tone",
+      "file": "audio/room_tone.wav",
+      "sha256": "a0308b4921d8ce0308b1b9b5aea56089a7ec482fde9bf7e99f4e845f2572b325"
+    }
+  ],
+  "commentary": {
+    "voice": "Flite cmu_us_awb",
+    "takes": [
+      {
+        "id": "frame",
+        "sha256": "42a54c6a6e0b08820368e35f907c5b54c4f9cc7430da9be0b0ddcce67e8767b4"
+      },
+      {
+        "id": "break",
+        "sha256": "a9a578dd46aaa618c79d400790ae39dd050cfd451f6212c78c6609684a7a82d8"
+      },
+      {
+        "id": "long",
+        "sha256": "0fd8548900d0b95ca73e08f9b281f998f998a8f51c0201413777ce3a8c997e73"
+      },
+      {
+        "id": "colour",
+        "sha256": "5b18ea05ddee98a7b1d47d1ab81e55bce59642a488fff09da2ac69fcfd71db38"
+      },
+      {
+        "id": "fifty",
+        "sha256": "57b672a4cf1e0ad44c16460b075403ff829261e264f7ddbc79e58adec530cde9"
+      },
+      {
+        "id": "century",
+        "sha256": "c65bc5507b72e92291e245f84835c53d300ffdfb50dbeaddf85cc8e9025b0e24"
+      },
+      {
+        "id": "scratch",
+        "sha256": "e8f3031e9e070cf91b2be606520d383520f342ed0d0d8ae9690c871bfefcaaaf"
+      },
+      {
+        "id": "foul",
+        "sha256": "22b73a01999d47e5ff8c8b1596fb7f07aa5643f51007c07b9526d7d8d466a029"
+      },
+      {
+        "id": "groups",
+        "sha256": "8f4357590a0ffd7364735599a98b5d7dec0831c04d92794ad9137b4ef79128a9"
+      },
+      {
+        "id": "black",
+        "sha256": "b58011f34b1d932e64f37b9126e65248e74e4df52782ef0ba45058d555ca903b"
+      },
+      {
+        "id": "rack",
+        "sha256": "8db0d89c424fb98b872edb6c35f055810d36ff2aa9d2d2626324db813d4cecd3"
+      },
+      {
+        "id": "won",
+        "sha256": "57bdfb871c248c74db55246c28934aabd83b15b7e6d6d1630238889f641b37c6"
+      },
+      {
+        "id": "bank",
+        "sha256": "19e61f382005e42d8c9e54b1225e0bffd52d9f410b776a57e6bb2f84f89f755d"
+      },
+      {
+        "id": "holding",
+        "sha256": "4664905139a3971df0690035fbb64685e3d336da801a1505f4570848f3c24005"
+      },
+      {
+        "id": "baulk",
+        "sha256": "17a5025240202eb43f7c530fb026189d08cd40427d445953c7a1c51dda3985cc"
+      },
+      {
+        "id": "opening_snooker",
+        "sha256": "7cfb02412b55a9830464ac101e1c36582e7ab67fa6ab9ba93b4c7b8ecbc3ce5f"
+      },
+      {
+        "id": "opening_pool",
+        "sha256": "2d4472297ac5835d2d4f0887ba7a94c224d2e059571f93709181693801d4fee7"
+      },
+      {
+        "id": "introduction",
+        "sha256": "a8d96866a55412998c3aa33a6ec4796ab27a61db4bb362ec3f37d091af5a399d"
+      },
+      {
+        "id": "foul_finish",
+        "sha256": "c7e2f0f0e3af42745e50bcc387a4561ad3def0c51c37b1e65d311eaf4997ce1b"
+      },
+      {
+        "id": "match_win",
+        "sha256": "16caa5599a035f029d23731d93293cf1756f55bcbf4942adf4a3247fff71666a"
+      }
+    ]
+  }
+}

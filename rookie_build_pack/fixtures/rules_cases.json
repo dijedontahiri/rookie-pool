@@ -1,0 +1,2294 @@
+{
+  "schemaVersion": 1,
+  "documentType": "Original scenario-level acceptance cases; not an executed test result",
+  "reviewedDate": "2026-11-18",
+  "scopeNotes": [
+    "Cases test rule reduction from supplied authoritative facts; they do not prove the physics generated those facts.",
+    "Geometry facts need separate numerical fixtures with exact coordinates.",
+    "Digital command policies and Scotch team extension are explicit product design, not federation rules.",
+    "Read current cited rule sections and obtain domain review before competition release.",
+    "Event-snooker cases include human referee findings as inputs; the reducer must not invent intention judgments."
+  ],
+  "sourceMap": {
+    "R1": {
+      "url": "https://www.wpbsa.com/wp-content/uploads/2198_WPBSA-Rulebook-2024-25.pdf",
+      "edition": "September 2024"
+    },
+    "R2": {
+      "url": "https://wpapool.com/wp-content/uploads/2026/10/WPA-Rules-2026-10-21-211.pdf",
+      "edition": "Effective 2026-10-21"
+    },
+    "R4": {
+      "url": "https://www.wst.tv/news/2022/september/23/betvictor-world-mixed-doubles-the-rules/",
+      "edition": "2022 event explanation; alternate-visit clarification"
+    },
+    "DESIGN": {
+      "url": null,
+      "edition": "Original ROOKIE product policy v1"
+    }
+  },
+  "caseCount": 72,
+  "cases": [
+    {
+      "id": "P001",
+      "mode": "rookie-pool-8-v1",
+      "title": "Dry legal break changes visit and leaves groups open",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": true,
+        "shooter": "A",
+        "groups": "open"
+      },
+      "action_or_trace": {
+        "firstContact": 1,
+        "potted": [],
+        "distinctObjectRails": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "foul": false,
+        "nextSide": "B",
+        "groups": "open"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.3(d),4.4"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P002",
+      "mode": "rookie-pool-8-v1",
+      "title": "Break pot does not assign stripes",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": true,
+        "shooter": "A",
+        "groups": "open"
+      },
+      "action_or_trace": {
+        "firstContact": 1,
+        "potted": [
+          9
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "nextSide": "A",
+        "groups": "open",
+        "removed": [
+          9
+        ]
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.3(c),4.4"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P003",
+      "mode": "rookie-pool-8-v1",
+      "title": "Insufficient dry break offers three decisions",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": true,
+        "shooter": "A"
+      },
+      "action_or_trace": {
+        "potted": [],
+        "distinctObjectRails": [
+          1,
+          2,
+          3
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "state": "AWAIT_BREAK_DECISION",
+        "actor": "B",
+        "options": [
+          "TAKE_TABLE",
+          "RERACK_SELF_BREAK",
+          "RERACK_OPPONENT_BREAK"
+        ],
+        "automaticBallInHand": false
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.3(d)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P004",
+      "mode": "rookie-pool-8-v1",
+      "title": "Eight on legal break is not automatic win",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": true,
+        "shooter": "A"
+      },
+      "action_or_trace": {
+        "potted": [
+          8
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "terminal": false,
+        "actor": "A",
+        "options": [
+          "SPOT_EIGHT_AND_CONTINUE",
+          "RERACK_SELF_BREAK"
+        ]
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.3(e)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P005",
+      "mode": "rookie-pool-8-v1",
+      "title": "Eight plus scratch on break has break-specific choice",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": true,
+        "shooter": "A"
+      },
+      "action_or_trace": {
+        "potted": [
+          8,
+          0
+        ],
+        "fouls": [
+          "SCRATCH"
+        ]
+      },
+      "expected": {
+        "terminal": false,
+        "actor": "B",
+        "options": [
+          "SPOT_EIGHT_WITH_BALL_IN_HAND_KITCHEN",
+          "RERACK_SELF_BREAK"
+        ]
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.3(f)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P006",
+      "mode": "rookie-pool-8-v1",
+      "title": "Off-table non-eight on break stays removed",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": true,
+        "shooter": "A"
+      },
+      "action_or_trace": {
+        "offTable": [
+          6
+        ],
+        "potted": []
+      },
+      "expected": {
+        "foul": true,
+        "removed": [
+          6
+        ],
+        "actor": "B",
+        "options": [
+          "TAKE_TABLE",
+          "BALL_IN_HAND_KITCHEN"
+        ]
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.3(g)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P007",
+      "mode": "rookie-pool-8-v1",
+      "title": "Ordinary scratch gives unrestricted ball in hand",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": false,
+        "shooter": "A",
+        "groupA": "solids"
+      },
+      "action_or_trace": {
+        "firstContact": 2,
+        "potted": [
+          2,
+          0
+        ],
+        "fouls": [
+          "SCRATCH"
+        ]
+      },
+      "expected": {
+        "foul": true,
+        "nextSide": "B",
+        "ballInHand": "playing_surface",
+        "removed": [
+          2
+        ],
+        "terminal": false
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.9,3.1"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P008",
+      "mode": "rookie-pool-8-v1",
+      "title": "Legal called solid assigns groups",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": false,
+        "shooter": "A",
+        "groups": "open"
+      },
+      "action_or_trace": {
+        "call": {
+          "ball": 3,
+          "pocket": "NE"
+        },
+        "firstContact": 3,
+        "potted": [
+          {
+            "ball": 3,
+            "pocket": "NE"
+          }
+        ]
+      },
+      "expected": {
+        "groupA": "solids",
+        "groupB": "stripes",
+        "nextSide": "A"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.4"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P009",
+      "mode": "rookie-pool-8-v1",
+      "title": "Open-table cross-group combination is allowed",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": false,
+        "shooter": "A",
+        "groups": "open"
+      },
+      "action_or_trace": {
+        "call": {
+          "ball": 3,
+          "pocket": "NE"
+        },
+        "firstContact": 10,
+        "potted": [
+          {
+            "ball": 3,
+            "pocket": "NE"
+          }
+        ]
+      },
+      "expected": {
+        "foul": false,
+        "groupA": "solids",
+        "nextSide": "A"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.4"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P010",
+      "mode": "rookie-pool-8-v1",
+      "title": "Eight first on open table normally fouls",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": false,
+        "shooter": "A",
+        "groups": "open",
+        "solidsRemaining": 5,
+        "stripesRemaining": 7
+      },
+      "action_or_trace": {
+        "firstContact": 8,
+        "railAfterContact": true,
+        "potted": []
+      },
+      "expected": {
+        "foul": true,
+        "nextSide": "B",
+        "ballInHand": "playing_surface",
+        "terminal": false
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.4,4.9"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P011",
+      "mode": "rookie-pool-8-v1",
+      "title": "Open-table exhausted-group exception permits eight",
+      "test_layer": "rules_reducer",
+      "before": {
+        "break": false,
+        "shooter": "A",
+        "groups": "open",
+        "solidsRemaining": 0,
+        "stripesRemaining": 4
+      },
+      "action_or_trace": {
+        "temporaryClaim": "solids",
+        "call": {
+          "ball": 8,
+          "pocket": "SE"
+        },
+        "firstContact": 8,
+        "potted": [
+          {
+            "ball": 8,
+            "pocket": "SE"
+          }
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "terminal": true,
+        "winner": "A"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.4"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P012",
+      "mode": "rookie-pool-8-v1",
+      "title": "Wrong group first remains foul despite called pot",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids",
+        "break": false
+      },
+      "action_or_trace": {
+        "call": {
+          "ball": 2,
+          "pocket": "NW"
+        },
+        "firstContact": 12,
+        "potted": [
+          {
+            "ball": 2,
+            "pocket": "NW"
+          }
+        ]
+      },
+      "expected": {
+        "foul": true,
+        "removed": [
+          2
+        ],
+        "nextSide": "B",
+        "ballInHand": "playing_surface"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.9,3.2"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P013",
+      "mode": "rookie-pool-8-v1",
+      "title": "No pocket or rail after contact is foul",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids",
+        "break": false
+      },
+      "action_or_trace": {
+        "firstContact": 2,
+        "potted": [],
+        "railAfterContact": false
+      },
+      "expected": {
+        "foul": true,
+        "nextSide": "B",
+        "ballInHand": "playing_surface"
+      },
+      "source": {
+        "id": "R2",
+        "section": "3.3,4.9"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P014",
+      "mode": "rookie-pool-8-v1",
+      "title": "Rail before first contact cannot satisfy later rail requirement",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids",
+        "break": false
+      },
+      "action_or_trace": {
+        "events": [
+          "cue_rail",
+          "cue_ball_2"
+        ],
+        "potted": [],
+        "railAfterContact": false
+      },
+      "expected": {
+        "foul": true,
+        "nextSide": "B",
+        "ballInHand": "playing_surface"
+      },
+      "source": {
+        "id": "R2",
+        "section": "3.3"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P015",
+      "mode": "rookie-pool-8-v1",
+      "title": "Ball frozen to rail does not qualify by staying there",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids",
+        "frozenRails": {
+          "2": [
+            "west"
+          ]
+        }
+      },
+      "action_or_trace": {
+        "firstContact": 2,
+        "potted": [],
+        "railEvents": [
+          {
+            "ball": 2,
+            "rail": "west",
+            "leftThenReturned": false
+          }
+        ]
+      },
+      "expected": {
+        "foul": true,
+        "reason": "NO_RAIL_AFTER_CONTACT"
+      },
+      "source": {
+        "id": "R2",
+        "section": "2.7,3.3"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P016",
+      "mode": "rookie-pool-8-v1",
+      "title": "Frozen ball leaving then returning qualifies",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids",
+        "frozenRails": {
+          "2": [
+            "west"
+          ]
+        }
+      },
+      "action_or_trace": {
+        "firstContact": 2,
+        "potted": [],
+        "railEvents": [
+          {
+            "ball": 2,
+            "rail": "west",
+            "leftThenReturned": true
+          }
+        ]
+      },
+      "expected": {
+        "foul": false,
+        "nextSide": "B"
+      },
+      "source": {
+        "id": "R2",
+        "section": "2.7,3.3"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P017",
+      "mode": "rookie-pool-8-v1",
+      "title": "Wrong pocket for ordinary called ball ends visit without foul",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids"
+      },
+      "action_or_trace": {
+        "call": {
+          "ball": 4,
+          "pocket": "NW"
+        },
+        "firstContact": 4,
+        "potted": [
+          {
+            "ball": 4,
+            "pocket": "SW"
+          }
+        ],
+        "otherFouls": []
+      },
+      "expected": {
+        "foul": false,
+        "removed": [
+          4
+        ],
+        "nextSide": "B",
+        "ballInHand": null
+      },
+      "source": {
+        "id": "R2",
+        "section": "1.7,4.5,4.6"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P018",
+      "mode": "rookie-pool-8-v1",
+      "title": "Additional opponent ball does not invalidate legal call",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids"
+      },
+      "action_or_trace": {
+        "call": {
+          "ball": 4,
+          "pocket": "NW"
+        },
+        "firstContact": 4,
+        "potted": [
+          {
+            "ball": 4,
+            "pocket": "NW"
+          },
+          {
+            "ball": 12,
+            "pocket": "SE"
+          }
+        ],
+        "otherFouls": []
+      },
+      "expected": {
+        "foul": false,
+        "removed": [
+          4,
+          12
+        ],
+        "nextSide": "A"
+      },
+      "source": {
+        "id": "R2",
+        "section": "1.7,4.5"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P019",
+      "mode": "rookie-pool-8-v1",
+      "title": "Called safety ends visit even when own ball falls",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids"
+      },
+      "action_or_trace": {
+        "safety": true,
+        "firstContact": 4,
+        "potted": [
+          4
+        ],
+        "otherFouls": []
+      },
+      "expected": {
+        "foul": false,
+        "removed": [
+          4
+        ],
+        "nextSide": "B"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.6"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P020",
+      "mode": "rookie-pool-8-v1",
+      "title": "Called eight legally wins cleared group",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids",
+        "ownRemaining": 0
+      },
+      "action_or_trace": {
+        "call": {
+          "ball": 8,
+          "pocket": "NW"
+        },
+        "firstContact": 8,
+        "potted": [
+          {
+            "ball": 8,
+            "pocket": "NW"
+          }
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "terminal": true,
+        "winner": "A"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.5,4.6"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P021",
+      "mode": "rookie-pool-8-v1",
+      "title": "Eight with own balls remaining loses",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids",
+        "ownRemaining": 2,
+        "break": false
+      },
+      "action_or_trace": {
+        "firstContact": 3,
+        "potted": [
+          8
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "terminal": true,
+        "winner": "B",
+        "reason": "EARLY_EIGHT"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.8(b)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P022",
+      "mode": "rookie-pool-8-v1",
+      "title": "Eight in wrong pocket loses",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ownRemaining": 0,
+        "break": false
+      },
+      "action_or_trace": {
+        "call": {
+          "ball": 8,
+          "pocket": "NW"
+        },
+        "firstContact": 8,
+        "potted": [
+          {
+            "ball": 8,
+            "pocket": "NE"
+          }
+        ]
+      },
+      "expected": {
+        "terminal": true,
+        "winner": "B",
+        "reason": "EIGHT_WRONG_POCKET"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.8(c)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P023",
+      "mode": "rookie-pool-8-v1",
+      "title": "Eight and scratch in same stroke loses",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ownRemaining": 0,
+        "break": false
+      },
+      "action_or_trace": {
+        "call": {
+          "ball": 8,
+          "pocket": "NW"
+        },
+        "firstContact": 8,
+        "potted": [
+          8,
+          0
+        ]
+      },
+      "expected": {
+        "terminal": true,
+        "winner": "B",
+        "reason": "EIGHT_WITH_FOUL"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.8(a)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P024",
+      "mode": "rookie-pool-8-v1",
+      "title": "Scratch while eight remains is not automatic loss",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ownRemaining": 0,
+        "break": false
+      },
+      "action_or_trace": {
+        "firstContact": 8,
+        "potted": [
+          0
+        ],
+        "eightStillOnTable": true
+      },
+      "expected": {
+        "terminal": false,
+        "foul": true,
+        "nextSide": "B",
+        "ballInHand": "playing_surface"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.8,4.9"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P025",
+      "mode": "rookie-pool-8-v1",
+      "title": "Eight off table loses outside break",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "break": false
+      },
+      "action_or_trace": {
+        "offTable": [
+          8
+        ]
+      },
+      "expected": {
+        "terminal": true,
+        "winner": "B",
+        "reason": "EIGHT_OFF_TABLE"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.8(d)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P026",
+      "mode": "rookie-pool-8-v1",
+      "title": "Other off-table ball is not respotted",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "groupA": "solids",
+        "break": false
+      },
+      "action_or_trace": {
+        "firstContact": 2,
+        "offTable": [
+          2
+        ]
+      },
+      "expected": {
+        "foul": true,
+        "removed": [
+          2
+        ],
+        "respots": [],
+        "nextSide": "B",
+        "ballInHand": "playing_surface"
+      },
+      "source": {
+        "id": "R2",
+        "section": "4.7,4.9"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P027",
+      "mode": "rookie-pool-8-v1",
+      "title": "No generic three-foul loss in eight-ball",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "consecutiveFoulsA": 2,
+        "break": false
+      },
+      "action_or_trace": {
+        "firstContact": null,
+        "potted": []
+      },
+      "expected": {
+        "foul": true,
+        "terminal": false,
+        "nextSide": "B",
+        "ballInHand": "playing_surface"
+      },
+      "source": {
+        "id": "R2",
+        "section": "3.13,4.9"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P028",
+      "mode": "rookie-pool-8-v1",
+      "title": "Missing digital declaration is rejected before a stroke",
+      "test_layer": "command_validation",
+      "before": {
+        "shooter": "A",
+        "break": false,
+        "requiresExplicitCall": true
+      },
+      "action_or_trace": {
+        "type": "COMMIT_SHOT",
+        "call": null,
+        "safety": false
+      },
+      "expected": {
+        "accepted": false,
+        "code": "DECLARATION_REQUIRED",
+        "stateChanged": false,
+        "foul": false
+      },
+      "source": {
+        "id": "DESIGN",
+        "section": "Digital input policy"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P029",
+      "mode": "rookie-pool-8-v1",
+      "title": "Invalid placement command is not an executed foul",
+      "test_layer": "command_validation",
+      "before": {
+        "state": "BALL_IN_HAND",
+        "placementRegion": "kitchen"
+      },
+      "action_or_trace": {
+        "type": "PLACE_CUE",
+        "centreInsideRegion": false
+      },
+      "expected": {
+        "accepted": false,
+        "code": "INVALID_PLACEMENT",
+        "stateChanged": false
+      },
+      "source": {
+        "id": "DESIGN",
+        "section": "Digital input policy"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "P030",
+      "mode": "rookie-pool-8-v1",
+      "title": "Stalemate preserves original breaker",
+      "test_layer": "rules_reducer",
+      "before": {
+        "originalBreaker": "A",
+        "shooter": "B",
+        "stalemateApproved": true
+      },
+      "action_or_trace": {
+        "type": "APPLY_STALEMATE"
+      },
+      "expected": {
+        "rackReset": true,
+        "nextBreaker": "A"
+      },
+      "source": {
+        "id": "R2",
+        "section": "1.13,4.11"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S001",
+      "mode": "rookie-snooker-club-v1",
+      "title": "One red opens colour choice",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "redsRemaining": 15
+      },
+      "action_or_trace": {
+        "firstContact": "r1",
+        "potted": [
+          "r1"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 1,
+          "B": 0
+        },
+        "redsRemaining": 14,
+        "nextSide": "A",
+        "state": "NOMINATE_COLOUR"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.3"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S002",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Two legal reds score two",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "redsRemaining": 15
+      },
+      "action_or_trace": {
+        "firstContact": "r1",
+        "potted": [
+          "r1",
+          "r2"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 2,
+          "B": 0
+        },
+        "redsRemaining": 13,
+        "state": "NOMINATE_COLOUR"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.3"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S003",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Black after red is respotted",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "black",
+        "colourChoiceAfterRed": true,
+        "redsRemaining": 12
+      },
+      "action_or_trace": {
+        "nomination": "black",
+        "firstContact": "black",
+        "potted": [
+          "black"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 7,
+          "B": 0
+        },
+        "respots": [
+          "black"
+        ],
+        "nextBallOn": "red",
+        "nextSide": "A"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.3,3.7"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S004",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Last red still allows a colour",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "redsRemaining": 1
+      },
+      "action_or_trace": {
+        "firstContact": "r1",
+        "potted": [
+          "r1"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 1,
+          "B": 0
+        },
+        "redsRemaining": 0,
+        "state": "NOMINATE_COLOUR"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.3(h)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S005",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Colour after last red is respotted before clearance",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "black",
+        "colourChoiceAfterRed": true,
+        "redsRemaining": 0
+      },
+      "action_or_trace": {
+        "firstContact": "black",
+        "potted": [
+          "black"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 7,
+          "B": 0
+        },
+        "respots": [
+          "black"
+        ],
+        "nextBallOn": "yellow",
+        "nextSide": "A"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.3(h)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S006",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Final yellow stays down",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "yellow",
+        "phase": "clearance"
+      },
+      "action_or_trace": {
+        "firstContact": "yellow",
+        "potted": [
+          "yellow"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 2,
+          "B": 0
+        },
+        "removed": [
+          "yellow"
+        ],
+        "respots": [],
+        "nextBallOn": "green"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.3(h)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S007",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Black first when red on awards seven",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red"
+      },
+      "action_or_trace": {
+        "firstContact": "black",
+        "potted": []
+      },
+      "expected": {
+        "foul": true,
+        "scoreDelta": {
+          "A": 0,
+          "B": 7
+        },
+        "strikerPotPoints": 0
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.11(b)(iv)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S008",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Snooker scratch returns cue ball to D",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red"
+      },
+      "action_or_trace": {
+        "firstContact": "r1",
+        "potted": [
+          "cue"
+        ]
+      },
+      "expected": {
+        "foul": true,
+        "scoreDelta": {
+          "A": 0,
+          "B": 4
+        },
+        "ballInHand": "D",
+        "nextSide": "B"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.5,3.11(a)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S009",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Higher wrong ball determines penalty",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "blue"
+      },
+      "action_or_trace": {
+        "firstContact": "black",
+        "potted": []
+      },
+      "expected": {
+        "foul": true,
+        "scoreDelta": {
+          "A": 0,
+          "B": 7
+        }
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.11(b)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S010",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Red and scratch give no pot point but red stays down",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "redsRemaining": 5
+      },
+      "action_or_trace": {
+        "firstContact": "r1",
+        "potted": [
+          "r1",
+          "cue"
+        ]
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 0,
+          "B": 4
+        },
+        "redsRemaining": 4,
+        "removed": [
+          "r1"
+        ],
+        "ballInHand": "D"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.10,3.11"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S011",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Wrong clearance colour is respotted",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "yellow",
+        "phase": "clearance"
+      },
+      "action_or_trace": {
+        "firstContact": "yellow",
+        "potted": [
+          "green"
+        ]
+      },
+      "expected": {
+        "foul": true,
+        "scoreDelta": {
+          "A": 0,
+          "B": 4
+        },
+        "respots": [
+          "green"
+        ],
+        "nextBallOn": "yellow"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.7,3.11(b)(iii)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S012",
+      "mode": "rookie-snooker-club-v1",
+      "title": "No contact when blue on gives five objective penalty",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "blue",
+        "missPolicy": "objective_fouls_only"
+      },
+      "action_or_trace": {
+        "firstContact": null,
+        "potted": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 0,
+          "B": 5
+        },
+        "foul": true,
+        "miss": false
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.11(a)(vi); custom miss policy"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S013",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Legal last black ends frame",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "black",
+        "onlyBlack": true,
+        "score": {
+          "A": 60,
+          "B": 60
+        }
+      },
+      "action_or_trace": {
+        "firstContact": "black",
+        "potted": [
+          "black"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "score": {
+          "A": 67,
+          "B": 60
+        },
+        "terminal": true,
+        "winner": "A"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.4(a)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S014",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Equal scores after last black trigger re-spotted black",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "black",
+        "onlyBlack": true,
+        "score": {
+          "A": 60,
+          "B": 67
+        },
+        "aggregateScoring": false
+      },
+      "action_or_trace": {
+        "firstContact": "black",
+        "potted": [
+          "black"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "score": {
+          "A": 67,
+          "B": 67
+        },
+        "terminal": false,
+        "state": "RESPOTTED_BLACK_DRAW",
+        "respots": [
+          "black"
+        ],
+        "ballInHand": "D"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.4(b)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S015",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Last-black foul may leave offender ahead and still end frame",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "black",
+        "onlyBlack": true,
+        "score": {
+          "A": 70,
+          "B": 60
+        }
+      },
+      "action_or_trace": {
+        "firstContact": "black",
+        "potted": [
+          "cue"
+        ]
+      },
+      "expected": {
+        "score": {
+          "A": 70,
+          "B": 67
+        },
+        "terminal": true,
+        "winner": "A"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.4(a)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S016",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Last-black foul tying scores triggers re-spot",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "black",
+        "onlyBlack": true,
+        "score": {
+          "A": 70,
+          "B": 63
+        },
+        "aggregateScoring": false
+      },
+      "action_or_trace": {
+        "firstContact": "black",
+        "potted": [
+          "cue"
+        ]
+      },
+      "expected": {
+        "score": {
+          "A": 70,
+          "B": 70
+        },
+        "terminal": false,
+        "state": "RESPOTTED_BLACK_DRAW"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.4(a)-(b)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S017",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Free black nominated as red scores one and returns",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "redsRemaining": 3,
+        "freeBallAvailable": true
+      },
+      "action_or_trace": {
+        "freeBallNominee": "black",
+        "firstContact": "black",
+        "potted": [
+          "black"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 1,
+          "B": 0
+        },
+        "respots": [
+          "black"
+        ],
+        "redsRemaining": 3,
+        "state": "NOMINATE_COLOUR"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.12"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S018",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Free pink for green returns while green remains on",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "green",
+        "phase": "clearance",
+        "freeBallAvailable": true
+      },
+      "action_or_trace": {
+        "freeBallNominee": "pink",
+        "firstContact": "pink",
+        "potted": [
+          "pink"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 3,
+          "B": 0
+        },
+        "respots": [
+          "pink"
+        ],
+        "nextBallOn": "green"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.12(c)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S019",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Free ball plus a red score separately",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "redsRemaining": 3,
+        "freeBallAvailable": true
+      },
+      "action_or_trace": {
+        "freeBallNominee": "black",
+        "firstContact": "black",
+        "potted": [
+          "black",
+          "r1"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 2,
+          "B": 0
+        },
+        "respots": [
+          "black"
+        ],
+        "removed": [
+          "r1"
+        ],
+        "redsRemaining": 2,
+        "state": "NOMINATE_COLOUR"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.12(e)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S020",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Free ball plus actual colour score the on colour once",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "green",
+        "phase": "clearance",
+        "freeBallAvailable": true
+      },
+      "action_or_trace": {
+        "freeBallNominee": "pink",
+        "firstContact": "pink",
+        "potted": [
+          "pink",
+          "green"
+        ],
+        "fouls": []
+      },
+      "expected": {
+        "scoreDelta": {
+          "A": 3,
+          "B": 0
+        },
+        "respots": [
+          "pink"
+        ],
+        "removed": [
+          "green"
+        ],
+        "nextBallOn": "brown"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.12(e)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S021",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Playing away from touching ball on can satisfy contact",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "touchingBalls": [
+          "r1"
+        ]
+      },
+      "action_or_trace": {
+        "playedAway": true,
+        "movedTouchingBall": false,
+        "firstNewContact": null,
+        "potted": []
+      },
+      "expected": {
+        "foul": false,
+        "nextSide": "B"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.8(b)-(c)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S022",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Moving touching red by playing into it is push foul",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "touchingBalls": [
+          "r1"
+        ]
+      },
+      "action_or_trace": {
+        "movedTouchingBall": true,
+        "movementCausedByStroke": true
+      },
+      "expected": {
+        "foul": true,
+        "reason": "PUSH_STROKE",
+        "scoreDelta": {
+          "A": 0,
+          "B": 4
+        }
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.8(b),3.11(b)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S023",
+      "mode": "event-snooker-referee-v1",
+      "title": "Replacement restores table but retains penalty",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "preShotSnapshot": "snap-10",
+        "score": {
+          "A": 20,
+          "B": 10
+        }
+      },
+      "action_or_trace": {
+        "firstContact": "blue",
+        "potted": [],
+        "refereeMiss": true,
+        "decisionBy": "B",
+        "decision": "REPLACE_AND_REPLAY"
+      },
+      "expected": {
+        "tableSnapshot": "snap-10",
+        "score": {
+          "A": 20,
+          "B": 15
+        },
+        "nextSide": "A",
+        "nextBallOn": "red"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.14(b)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S024",
+      "mode": "event-snooker-referee-v1",
+      "title": "Penalty-needed exception prevents automatic miss",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "penaltyPointsNeededBeforeOrAfter": true
+      },
+      "action_or_trace": {
+        "firstContact": null,
+        "refereeSatisfiedNotIntentional": true
+      },
+      "expected": {
+        "foul": true,
+        "scoreDelta": {
+          "A": 0,
+          "B": 4
+        },
+        "miss": false
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.14(a)(i)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S025",
+      "mode": "event-snooker-referee-v1",
+      "title": "Third full-ball miss requires recorded prior warning",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "fullBallAvailableAtOriginal": true,
+        "sameOriginalPosition": true,
+        "priorMissCount": 2,
+        "warningIssued": true,
+        "penaltyPointsException": false
+      },
+      "action_or_trace": {
+        "firstContact": null,
+        "refereeMiss": true
+      },
+      "expected": {
+        "terminal": true,
+        "winner": "B",
+        "reason": "THREE_MISS_FRAME_AWARD"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.14(c)-(d); production referee review required"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S026",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Occupied own spot uses highest-value available spot",
+      "test_layer": "rules_reducer",
+      "before": {
+        "colourToRespot": "black",
+        "occupiedSpots": [
+          "black",
+          "pink"
+        ],
+        "freeSpots": [
+          "blue",
+          "brown",
+          "green",
+          "yellow"
+        ]
+      },
+      "action_or_trace": {
+        "type": "RESPOT"
+      },
+      "expected": {
+        "placementSpot": "blue",
+        "noOverlap": true
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.7(e)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S027",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Several respots prioritize higher-value ball",
+      "test_layer": "rules_reducer",
+      "before": {
+        "coloursToRespot": [
+          "blue",
+          "black"
+        ],
+        "occupiedSpots": [
+          "blue",
+          "black"
+        ],
+        "freeSpots": [
+          "pink",
+          "brown",
+          "green",
+          "yellow"
+        ]
+      },
+      "action_or_trace": {
+        "type": "RESPOT_ALL"
+      },
+      "expected": {
+        "spotByBall": {
+          "black": "pink",
+          "blue": "brown"
+        },
+        "processingOrder": [
+          "black",
+          "blue"
+        ]
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.7(e)-(f)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S028",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Illegally removed red stays off table",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "redsRemaining": 5
+      },
+      "action_or_trace": {
+        "firstContact": "r1",
+        "offTable": [
+          "r1"
+        ]
+      },
+      "expected": {
+        "foul": true,
+        "scoreDelta": {
+          "A": 0,
+          "B": 4
+        },
+        "redsRemaining": 4,
+        "respots": []
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.10,3.11(b)(x)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S029",
+      "mode": "rookie-snooker-six-v1",
+      "title": "Fifth six-red miss offers unrestricted placement when eligible",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red",
+        "sameOriginalPosition": true,
+        "priorConsecutiveMisses": 4,
+        "warningAfterFourth": true,
+        "penaltyPointsNeededBeforeOrAfter": false
+      },
+      "action_or_trace": {
+        "refereeMiss": true,
+        "firstContact": null
+      },
+      "expected": {
+        "actor": "B",
+        "options": [
+          "TAKE_TABLE",
+          "OPPONENT_PLAYS_LEFT",
+          "BALL_IN_HAND_PLAYING_SURFACE"
+        ],
+        "allowFurtherOriginalReplacement": false
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.19(a)-(b)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S030",
+      "mode": "rookie-snooker-six-v1",
+      "title": "Six-red nominated-colour snooker restriction",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "colourChoiceAfterRed": true,
+        "ballOn": "blue"
+      },
+      "action_or_trace": {
+        "firstContact": "blue",
+        "potted": [],
+        "finalSnookerCausedByNominee": true
+      },
+      "expected": {
+        "foul": true,
+        "scoreDelta": {
+          "A": 0,
+          "B": 5
+        }
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.19(d),3.11(a)(ix)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S031",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Snooker has no ordinary pool-style rail requirement",
+      "test_layer": "rules_reducer",
+      "before": {
+        "shooter": "A",
+        "ballOn": "red"
+      },
+      "action_or_trace": {
+        "firstContact": "r1",
+        "potted": [],
+        "railAfterContact": false,
+        "otherFouls": []
+      },
+      "expected": {
+        "foul": false,
+        "scoreDelta": {
+          "A": 0,
+          "B": 0
+        },
+        "nextSide": "B"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.3; absence of pool rail rule"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "S032",
+      "mode": "rookie-snooker-club-v1",
+      "title": "Cushion obstruction alone does not create snookered status",
+      "test_layer": "geometry_classification",
+      "before": {
+        "afterFoul": true,
+        "ballOn": "red"
+      },
+      "action_or_trace": {
+        "visibilityFacts": {
+          "onlyObstruction": "cushion",
+          "obstructingBallsNotOn": []
+        }
+      },
+      "expected": {
+        "freeBallAvailable": false
+      },
+      "source": {
+        "id": "R1",
+        "section": "2.17"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D001",
+      "mode": "rookie-pool-scotch-v1",
+      "title": "Break pot hands next team shot to partner",
+      "test_layer": "rules_reducer",
+      "before": {
+        "active": "A1",
+        "nextA": "A1",
+        "nextB": "B1",
+        "isBreak": true
+      },
+      "action_or_trace": {
+        "acceptedStroke": true,
+        "legalContinue": true
+      },
+      "expected": {
+        "active": "A2",
+        "nextA": "A2",
+        "nextB": "B1"
+      },
+      "source": {
+        "id": "DESIGN",
+        "section": "Scotch pointer policy"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D002",
+      "mode": "rookie-pool-scotch-v1",
+      "title": "Miss advances own pointer and changes possession",
+      "test_layer": "rules_reducer",
+      "before": {
+        "active": "A1",
+        "nextA": "A1",
+        "nextB": "B1"
+      },
+      "action_or_trace": {
+        "acceptedStroke": true,
+        "legalContinue": false,
+        "foul": false
+      },
+      "expected": {
+        "active": "B1",
+        "nextA": "A2",
+        "nextB": "B1"
+      },
+      "source": {
+        "id": "DESIGN",
+        "section": "Scotch pointer policy"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D003",
+      "mode": "rookie-pool-scotch-v1",
+      "title": "Returning team uses persistent pointer",
+      "test_layer": "rules_reducer",
+      "before": {
+        "active": "B1",
+        "nextA": "A2",
+        "nextB": "B1"
+      },
+      "action_or_trace": {
+        "acceptedStroke": true,
+        "legalContinue": false,
+        "foul": false
+      },
+      "expected": {
+        "active": "A2",
+        "nextA": "A2",
+        "nextB": "B2"
+      },
+      "source": {
+        "id": "DESIGN",
+        "section": "Scotch pointer policy"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D004",
+      "mode": "rookie-pool-scotch-v1",
+      "title": "Foul advances shooter pointer exactly once",
+      "test_layer": "rules_reducer",
+      "before": {
+        "active": "A2",
+        "nextA": "A2",
+        "nextB": "B2"
+      },
+      "action_or_trace": {
+        "acceptedStroke": true,
+        "foul": true
+      },
+      "expected": {
+        "active": "B2",
+        "nextA": "A1",
+        "nextB": "B2",
+        "ballInHand": "playing_surface"
+      },
+      "source": {
+        "id": "DESIGN",
+        "section": "Scotch pointer policy"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D005",
+      "mode": "rookie-pool-scotch-v1",
+      "title": "Rejected teammate shot does not consume turn",
+      "test_layer": "command_validation",
+      "before": {
+        "active": "A1",
+        "nextA": "A1",
+        "revision": 9
+      },
+      "action_or_trace": {
+        "actor": "A2",
+        "type": "COMMIT_SHOT",
+        "revision": 9
+      },
+      "expected": {
+        "accepted": false,
+        "code": "NOT_ACTIVE_SHOOTER",
+        "active": "A1",
+        "nextA": "A1",
+        "foul": false
+      },
+      "source": {
+        "id": "DESIGN",
+        "section": "Command authority"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D006",
+      "mode": "rookie-snooker-doubles-v1",
+      "title": "Snooker player keeps entire scoring break",
+      "test_layer": "rules_reducer",
+      "before": {
+        "active": "A1",
+        "visitRing": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "ringIndex": 0
+      },
+      "action_or_trace": {
+        "legalPot": true,
+        "visitEnds": false
+      },
+      "expected": {
+        "active": "A1",
+        "ringIndex": 0
+      },
+      "source": {
+        "id": "R4",
+        "section": "3.18; WST alternate visits"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D007",
+      "mode": "rookie-snooker-doubles-v1",
+      "title": "Snooker visit end advances ring",
+      "test_layer": "rules_reducer",
+      "before": {
+        "active": "B1",
+        "visitRing": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "ringIndex": 1
+      },
+      "action_or_trace": {
+        "legalPot": false,
+        "foul": false,
+        "visitEnds": true
+      },
+      "expected": {
+        "active": "A2",
+        "ringIndex": 2
+      },
+      "source": {
+        "id": "R4",
+        "section": "3.18; WST alternate visits"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D008",
+      "mode": "rookie-snooker-doubles-v1",
+      "title": "Replay offender does not consume partner visit",
+      "test_layer": "rules_reducer",
+      "before": {
+        "active": "A1",
+        "visitRing": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "ringIndex": 0
+      },
+      "action_or_trace": {
+        "foul": true,
+        "nonOffenderDecision": "OPPONENT_PLAYS_LEFT"
+      },
+      "expected": {
+        "active": "A1",
+        "ringIndex": 0,
+        "onNextNormalVisitEnd": "B1"
+      },
+      "source": {
+        "id": "R1",
+        "section": "3.18(c)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D009",
+      "mode": "rookie-snooker-doubles-v1",
+      "title": "Strict doubles suppresses partner tactical ping during visit",
+      "test_layer": "command_validation",
+      "before": {
+        "active": "A1",
+        "visitInProgress": true,
+        "strictConsultation": true
+      },
+      "action_or_trace": {
+        "actor": "A2",
+        "type": "TACTICAL_PING"
+      },
+      "expected": {
+        "accepted": false,
+        "code": "CONSULTATION_WINDOW_CLOSED",
+        "sportingPenaltyApplied": false
+      },
+      "source": {
+        "id": "R1",
+        "section": "Digital enforcement of 3.18(e)"
+      },
+      "status": "designed_not_executed"
+    },
+    {
+      "id": "D010",
+      "mode": "rookie-snooker-doubles-v1",
+      "title": "Reconnect does not change team order",
+      "test_layer": "command_validation",
+      "before": {
+        "active": "A1",
+        "visitRing": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "connectionA1": "reconnecting"
+      },
+      "action_or_trace": {
+        "actor": "A2",
+        "type": "TAKE_OVER_PARTNER"
+      },
+      "expected": {
+        "accepted": false,
+        "active": "A1",
+        "visitRing": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ]
+      },
+      "source": {
+        "id": "DESIGN",
+        "section": "Reconnect policy"
+      },
+      "status": "designed_not_executed"
+    }
+  ]
+}

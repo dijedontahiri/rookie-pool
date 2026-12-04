@@ -1,0 +1,9 @@
+.table-caption {
+  position:fixed;z-index:22;left:50%;transform:translateX(-50%);
+  bottom:max(14vh,84px);box-sizing:border-box;width:max-content;max-width:min(48em,86vw);
+  margin:0;padding:.38em .85em;color:#fff9e9;background:#101716ee;border-radius:3px;
+  font:550 clamp(15px,1.35vw,22px)/1.32 var(--display,Arial,sans-serif);
+  text-align:center;text-wrap:balance;pointer-events:none;
+}
+@media(max-width:620px){.table-caption{bottom:max(21vh,126px)}}
+@media(max-height:420px){.table-caption{bottom:74px;font-size:14px}}

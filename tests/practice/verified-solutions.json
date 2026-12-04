@@ -1,0 +1,240 @@
+{
+  "pool/guided": [
+    {
+      "aimRadians": -0.3240212688412597,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/long": [
+    {
+      "aimRadians": -0.4309114329832087,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/half": [
+    {
+      "aimRadians": -0.682961573347503,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/thin": [
+    {
+      "aimRadians": 0.1995316358014784,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/stop": [
+    {
+      "aimRadians": -0.4636476090008061,
+      "cueSpeedMps": 1.8,
+      "tipTop": -0.78,
+      "tipSide": 0
+    }
+  ],
+  "pool/follow": [
+    {
+      "aimRadians": -0.4636476090008061,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/draw": [
+    {
+      "aimRadians": -0.4636476090008061,
+      "cueSpeedMps": 2.5,
+      "tipTop": -0.78,
+      "tipSide": 0
+    }
+  ],
+  "pool/rail": [
+    {
+      "aimRadians": -0.03490658503988659,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/pair": [
+    {
+      "aimRadians": -0.4638108706199973,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    },
+    {
+      "aimRadians": 1.929236718413754,
+      "cueSpeedMps": 2.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/safety": [
+    {
+      "aimRadians": -0.39590885533624803,
+      "cueSpeedMps": 5.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/escape": [
+    {
+      "aimRadians": -0.24434609527920614,
+      "cueSpeedMps": 3.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/sequence": [
+    {
+      "aimRadians": -0.46382720532336996,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    },
+    {
+      "aimRadians": 1.6816608817505359,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    },
+    {
+      "aimRadians": -2.61248828443457,
+      "cueSpeedMps": 2.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/guided": [
+    {
+      "aimRadians": -0.3225632169359548,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/long": [
+    {
+      "aimRadians": -0.4296757825951042,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/half": [
+    {
+      "aimRadians": -0.6774791362836102,
+      "cueSpeedMps": 1.1,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/thin": [
+    {
+      "aimRadians": 0.18590474289255707,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/stop": [
+    {
+      "aimRadians": -0.46218955709550114,
+      "cueSpeedMps": 2.1,
+      "tipTop": -0.78,
+      "tipSide": 0
+    }
+  ],
+  "snooker/follow": [
+    {
+      "aimRadians": -0.4621895570955012,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/draw": [
+    {
+      "aimRadians": -0.46218955709550114,
+      "cueSpeedMps": 3,
+      "tipTop": -0.6,
+      "tipSide": 0
+    }
+  ],
+  "snooker/rail": [
+    {
+      "aimRadians": 0,
+      "cueSpeedMps": 1.8,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/pair": [
+    {
+      "aimRadians": 0.03950550380314137,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    },
+    {
+      "aimRadians": -3.0999795572094393,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/safety": [
+    {
+      "aimRadians": -0.3287558037588394,
+      "cueSpeedMps": 4.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/escape": [
+    {
+      "aimRadians": -0.20943951023931956,
+      "cueSpeedMps": 5.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "snooker/sequence": [
+    {
+      "aimRadians": -0.4622754829895744,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    },
+    {
+      "aimRadians": 3.0756151424285356,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    },
+    {
+      "aimRadians": -0.003203750106634083,
+      "cueSpeedMps": 1.5,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ],
+  "pool/jump": [
+    {
+      "capability": "pool-jump-practice-v1",
+      "elevationRadians": 0.7853981633974483,
+      "aimRadians": 0,
+      "cueSpeedMps": 2.67914504277597,
+      "tipTop": 0,
+      "tipSide": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+.broadcast-opening .private-panel{max-width:46rem}
+.broadcast-opening h1:focus{outline:none}
+.broadcast-opening .broadcast-cue{display:flex;align-items:center;gap:.7em;margin:1.35rem 0 .75rem;color:#d8e4de;font-size:clamp(14px,1.35vw,19px)}
+.broadcast-cue>svg{color:#c5e67c}
+.broadcast-cue time{border-inline-start:1px solid #ffffff38;padding-inline-start:.8em;font-variant-numeric:tabular-nums;color:white}
+.broadcast-opening-actions{display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
+.broadcast-opening-actions .room-back{margin:0}
+.broadcast-timeline time{font-variant-numeric:tabular-nums}
+.game.online-court:has(.broadcast-timeline) .broadcast-timeline button{white-space:nowrap;gap:5px}
+.game.online-court.clean-view:not(.front-end):not(.introducing):has(.broadcast-timeline) .hud-score.score-ribbon:not([data-replay]){
+  bottom:calc(max(7px,env(safe-area-inset-bottom)) + 53px)
+}
+.game.online-court:has(.broadcast-timeline)>.world{bottom:calc(104px + env(safe-area-inset-bottom))}
+@media(max-width:620px){
+  .game.online-court:has(.broadcast-timeline) .broadcast-timeline{width:calc(100vw - 20px)}
+  .game.online-court:has(.broadcast-timeline) .broadcast-timeline input{width:auto;flex:1}
+  .game.online-court:has(.broadcast-timeline) .broadcast-timeline button{min-width:44px;min-height:44px}
+  .game.online-court.clean-view:not(.front-end):not(.introducing):has(.broadcast-timeline) .hud-score.score-ribbon:not([data-replay]){
+    bottom:calc(max(7px,env(safe-area-inset-bottom)) + 61px)
+  }
+  .broadcast-opening-actions{gap:.7rem}
+}

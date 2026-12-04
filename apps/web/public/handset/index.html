@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0d1719" />
+    <title>Cue controller · ROOKIE27</title>
+    <link rel="preload" href="/font.woff2" as="font" type="font/woff2" crossorigin/>
+    <link rel="icon" href="/badge.svg"/><link rel="stylesheet" href="/control.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img class="remote-badge" src="/badge.svg" alt=""/><!-- rookie-wordmark --><svg class="brand" role="img" aria-label="ROOKIE27" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 354 51"><g fill="#f7f7ef"><path transform="translate(0 0)" fill-rule="evenodd" d="M1 0H33L43 10V24L34 33H29L43 51H27L12 31V51H0V17H12V22H27L31 18V14L27 10H0Z"/><path transform="translate(47 0)" fill-rule="evenodd" d="M13 0H35L45 10V39L33 51H11L1 41V13ZM18 11L13 16V36L17 40H28L33 35V15L29 11Z"/><path transform="translate(96 0)" fill-rule="evenodd" d="M13 0H35L45 10V39L33 51H11L1 41V13ZM18 11L13 16V36L17 40H28L33 35V15L29 11Z"/><path transform="translate(146 0)" fill-rule="evenodd" d="M0 0H13V22L31 0H47L26 25L48 51H31L13 29V51H0Z"/><path transform="translate(197 0)" fill-rule="evenodd" d="M0 0H13V51H0Z"/><path transform="translate(216 0)" fill-rule="evenodd" d="M0 0H42L39 11H13V20H36L33 30H13V40H42L39 51H0Z"/></g><path d="M270 0H298L307 9V19L299 27L282 37L279 40H305L302 51H266V37L275 29L291 20L295 16V12L292 10H269ZM314 0H354L351 12L329 51H314L337 12H311Z" fill="#cbf46d"/></svg><!-- /rookie-wordmark -->
+        <span class="link-state" id="link" role="status">Connecting</span>
+      </header>
+      <section class="head">
+        <div><p id="discipline">Phone cue</p><h1 id="status" aria-live="polite">Pair controller</h1></div>
+        <button id="view" type="button" hidden aria-label="Change table view">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M8 21h8m-4-3v3"/></svg>View
+        </button>
+      </section>
+      <form id="code-entry" hidden>
+        <label for="phone-pin">Phone pairing code</label>
+        <div><input id="phone-pin" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="one-time-code" required/><button>Pair phone</button></div>
+      </form>
+      <div class="board" id="board" hidden>
+        <section class="aim-panel" id="aim-panel" aria-label="Aiming controls">
+          <div class="pad-head"><span>Aim</span><button id="fine" aria-label="Fine aim" aria-pressed="false">Fine aim</button></div>
+          <div id="aim" role="slider" tabindex="0" aria-label="Cue aim" aria-valuemin="-180" aria-valuemax="180" aria-valuenow="0">
+            <video id="video" muted playsinline hidden></video><div id="tag-ring" hidden></div>
+            <div class="axis" aria-hidden="true"><span></span></div><span id="aim-hint">Swipe to aim</span>
+          </div>
+          <div class="wheel-row">
+            <button id="nudge-left" aria-label="Nudge aim left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+            <div id="wheel" role="slider" tabindex="0" aria-label="Precision wheel" aria-valuemin="-180" aria-valuemax="180" aria-valuenow="0"><i></i></div>
+            <button id="nudge-right" aria-label="Nudge aim right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+          </div>
+          <output id="bearing" aria-label="Cue bearing">0.00°</output>
+        </section>
+        <section class="delivery" aria-label="Stroke controls">
+          <div class="power-label"><label for="power">Power</label><output id="strength" for="power">42%</output></div>
+          <input type="range" id="power" min="1" max="100" step="1" value="42"/>
+          <div class="delivery-buttons"><button id="spin-open" aria-controls="spin-sheet"><i class="spin-preview" aria-hidden="true"><i></i></i>Spin</button>
+            <button id="shoot" disabled>Shoot <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></button>
+          </div>
+          <button id="stroke" hidden disabled>Hold for a motion stroke</button>
+        </section>
+      </div>
+      <section id="actions" hidden><button id="actions-toggle" type="button" aria-controls="choices" aria-expanded="false">Table actions <span aria-hidden="true">⌄</span></button><div id="choices" aria-label="Table decisions"></div></section>
+      <footer id="methods" hidden>
+        <div class="mode" aria-label="Aiming method"><button id="touch" aria-pressed="true">Touch</button><button id="camera" aria-pressed="false">Camera</button></div>
+        <button id="options" aria-controls="options-sheet">Options</button>
+        <button id="recenter" aria-label="Re-centre camera" hidden>Hold to re-centre</button><button id="target" aria-pressed="false" hidden>Larger target</button>
+      </footer>
+      <p id="hint" role="status"></p>
+    </main>
+    <dialog id="spin-sheet" aria-labelledby="spin-heading">
+      <div class="sheet"><h2 id="spin-heading">Tip contact</h2><button id="spin" aria-label="Cue ball spin"><i></i></button>
+        <div class="sheet-actions"><button id="centre">Centre</button><button id="spin-done" class="primary">Done</button></div>
+      </div>
+    </dialog>
+    <dialog id="field-sheet" aria-labelledby="field-label"><form class="sheet" id="field-form">
+      <label id="field-label" for="field-value">Player name</label><input id="field-value" type="text" maxlength="40" autocomplete="off"/>
+      <div class="sheet-actions"><button id="field-cancel" type="button">Cancel</button><button type="submit" class="primary">Apply</button></div>
+    </form></dialog>
+    <dialog id="options-sheet" aria-labelledby="options-heading">
+      <div class="sheet"><h2 id="options-heading">Controller options</h2>
+        <button id="haptics" aria-pressed="false" hidden>Touch vibration <span></span></button>
+        <button id="desk-option">Computer camera</button><button id="exit">Disconnect</button><button id="options-done" class="primary">Done</button>
+      </div>
+    </dialog>
+    <dialog id="setup" aria-labelledby="setup-title">
+      <div class="sheet">
+        <h2 id="setup-title">Aim with your camera</h2>
+        <p id="camera-check" role="status">Checking this phone’s camera connection…</p>
+        <a id="ios-app" class="primary" hidden>Open installed ROOKIE Cue app</a>
+        <a id="https-link" class="primary" hidden>Open camera connection</a>
+        <button id="desk-request" class="primary">Use the computer camera</button>
+        <button id="close-setup" class="primary" autofocus>Play with touch</button>
+        <details>
+          <summary>Set up the phone browser for camera play</summary>
+          <p>The phone requires an encrypted connection it trusts before a game can use its camera. With the installed ROOKIE Cue iPhone app, scan the table code inside the app instead.</p>
+          <p>
+            Before enabling trust, open the downloaded certificate’s details in
+            phone settings. Match its SHA-256 fingerprint to
+            <strong>Phone cue → Camera certificate</strong> on the game screen.
+          </p>
+          <code id="fingerprint"></code
+          ><a href="/camera.cer" class="cert">Download camera certificate</a>
+          <p>
+            On iPhone, install the downloaded profile in Settings, then enable
+            its trust under General → About → Certificate Trust Settings. On
+            Android, use Settings → Security → Install a CA certificate. Return
+            here and check the connection again.
+          </p>
+          <button id="check-camera">Check camera connection</button>
+        </details>
+      </div>
+    </dialog>
+    <dialog id="desk" aria-labelledby="desk-title">
+      <div class="desk-face">
+        <h2 id="desk-title">Computer camera</h2>
+        <p id="desk-state" role="status"></p>
+        <img src="/sight.svg" alt="Aim this tracking square toward the computer camera" />
+        <button id="desk-stroke" class="primary" disabled>Hold for a motion stroke</button>
+        <button id="desk-touch">Return to touch</button>
+      </div>
+    </dialog>
+    <script defer src="/controller.js"></script>
+  </body>
+</html>

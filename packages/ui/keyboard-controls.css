@@ -1,0 +1,104 @@
+.cue-key-settings > p {
+  margin: 0 0 16px;
+  color: #c4cdcb;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.binding-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 23px;
+}
+.binding-groups section {
+  min-width: 0;
+}
+.binding-groups h3 {
+  margin: 0 0 6px;
+  font:
+    600 14px 'Instrument Sans',
+    sans-serif;
+  color: #e9cf99;
+}
+.binding-groups button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 33px;
+  padding: 5px 3px;
+  border: 0;
+  border-bottom: 1px solid #afbfbd30;
+  background: transparent;
+  color: #f3f3ed;
+  font:
+    550 14px 'Instrument Sans',
+    sans-serif;
+  text-align: left;
+  gap: 7px;
+}
+.binding-groups button:focus-visible,
+.binding-footer button:focus-visible {
+  outline: 2px solid #eed397;
+  outline-offset: 2px;
+}
+.binding-groups button[aria-pressed='true'] {
+  background: #c5aa6a2b;
+}
+.binding-groups kbd,
+.stroke-key {
+  color: #edd9b2;
+  border: 1px solid #c8bd9b60;
+  border-radius: 3px;
+  padding: 1px 5px;
+  background: #151d20;
+  font:
+    600 11px 'Instrument Sans',
+    sans-serif;
+  white-space: nowrap;
+}
+.binding-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+.binding-footer button {
+  background: #1f2d32;
+  color: #e8e5d8;
+  padding: 7px 10px;
+  border: 1px solid #70807b;
+  border-radius: 3px;
+}
+.binding-footer [role='status'] {
+  font-size: 12px;
+  color: #d1d9d3;
+}
+.game .strike .stroke-key {
+  color: inherit;
+  border-color: #68604b60;
+  background: transparent;
+  font:
+    650 10px/1 'Instrument Sans',
+    sans-serif;
+  padding: 3px 4px;
+}
+.game .strike .keyed-arrow {
+  display: none;
+}
+@media (pointer: coarse), (max-width: 610px) {
+  .game .strike .stroke-key {
+    display: none;
+  }
+  .game .strike .keyed-arrow {
+    display: block;
+  }
+}
+@media (max-width: 510px) {
+  .binding-groups {
+    gap: 13px 11px;
+  }
+  .binding-groups button {
+    min-height: 38px;
+    font-size: 12px;
+  }
+}

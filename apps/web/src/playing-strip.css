@@ -1,0 +1,38 @@
+.game .choose-line {
+  position:fixed;z-index:6;bottom:max(18px,env(safe-area-inset-bottom));left:max(18px,env(safe-area-inset-left));
+  display:flex;align-items:center;gap:8px;height:40px;min-height:40px;margin:0;padding:0 11px;
+  color:#f7f3e9;background:#121a1de6;border:1px solid #e9e1d82d;border-radius:4px;
+  font:520 14px/1 'Instrument Sans',Arial,sans-serif;letter-spacing:0;cursor:pointer;text-transform:none;
+}
+.choose-line svg {width:17px;height:17px;color:#e8d8b0}
+.choose-line kbd {padding:3px 5px;border:1px solid #f2f0e453;border-radius:3px;font:600 11px/1 'Instrument Sans',sans-serif}
+.game .choose-line:focus-visible {outline:2px solid #efd190;outline-offset:2px}
+.game:has(.choose-line) :is(.lower-left,.online-turn):has(.post-shot,.last-shot) {bottom:max(67px,calc(env(safe-area-inset-bottom) + 55px))}
+.game:is(.in-motion,.introducing,.front-end):not(:has(dialog[open])) .choose-line,
+.game:has(dialog[open]) .choose-line {visibility:hidden}
+dialog.table-picker[data-purpose=aim]::backdrop {background:linear-gradient(0deg,#10151970,transparent 13%,transparent 90%,#10151940)}
+dialog.table-picker[data-purpose=aim] .target-heading {
+  left:auto;right:max(16px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));transform:none;
+  border:0;padding:0;background:#11191cd9;border-radius:3px;
+}
+dialog.table-picker[data-purpose=aim] .target-heading span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+dialog.table-picker[data-purpose=aim] .target-controller {background:#141b1ef5;border-color:#f5e6c345;border-radius:4px;bottom:max(14px,env(safe-area-inset-bottom));overflow:hidden}
+dialog.table-picker[data-purpose=aim] .target-confirm {background:#202a2d!important;color:#f4ecd9!important}
+dialog.table-picker[data-purpose=aim] .table-target:not([data-lit=true]) i {opacity:0}
+dialog.table-picker[data-purpose=aim] .table-target[data-lit=true] i {opacity:.92;border:1.5px solid #fff3c3;border-inline-color:transparent;transform:none}
+dialog.table-picker[data-purpose=aim] .table-target[data-lit=true] {overflow:visible;z-index:1}
+dialog.table-picker[data-purpose=aim] .table-target[data-lit=true]::after {
+  content:'';pointer-events:none;position:absolute;bottom:calc(50% + var(--diameter)/2 + 4px);
+  left:50%;translate:-50% 0;border-inline:5px solid transparent;border-top:7px solid #fff5d6;
+  filter:drop-shadow(0 1px 1.5px #162019ed);
+}
+.game:has(.table-picker[open]) :is(.shot-adjustment,.draw-meter,.compact-notice,.on-table-prompts) {visibility:hidden}
+.game.clean-view .command-line.table-tools:has(.choose-line) {display:contents!important}
+.game.clean-view .command-line.table-tools:has(.choose-line) > :not(.choose-line,dialog) {display:none!important}
+.game:not(.clean-view) .command-line.table-tools .choose-line {
+  position:static;order:1;flex:none;inset:auto;margin:0;padding:0;display:grid;place-content:center;
+  width:40px;min-width:40px;height:40px;min-height:40px;pointer-events:auto
+}
+.game .command-line.table-tools .choose-line {pointer-events:auto}
+.game:not(.clean-view) .command-line.table-tools .choose-line :is(kbd,span) {display:none}
+@media(pointer:coarse){.game:not(.clean-view) .command-line.table-tools .choose-line {width:44px;height:44px;min-height:44px}}

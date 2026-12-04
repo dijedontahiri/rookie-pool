@@ -1,0 +1,46 @@
+@font-face{font-family:'Instrument Sans';src:url('@fontsource-variable/instrument-sans/files/instrument-sans-latin-standard-normal.woff2') format('woff2');font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+:root{--display:'Instrument Sans',Arial,sans-serif;--mono:'Instrument Sans',Arial,sans-serif;font:400 15px 'Instrument Sans',Arial,sans-serif}
+kbd,.command-line kbd,.title-screen .entry kbd{font-family:'Instrument Sans',Arial,sans-serif}
+.boot-screen{background:#0a100c;isolation:isolate;overflow:hidden}
+.boot-screen::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#07100ce8,rgba(5,12,10,.58) 34%,transparent 66%),url('/club-keyart.webp') center/cover}
+
+
+.boot-logo{font:700 clamp(82px,10.15vw,190px)/.81 var(--display);letter-spacing:-.047em;transform:skew(-5deg);transform-origin:left bottom;color:#f2efe5}
+.boot-screen>span{font:500 clamp(15px,1.7vw,28px)/1 var(--display);text-transform:uppercase;letter-spacing:.19em;margin:17px 0 0 3px}
+.title-screen .title-venue{display:flex;align-items:center;gap:9px;font:600 12px/1 'Instrument Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-bottom:25px;color:#cdb990}
+.title-venue .clubmark{width:19px;height:19px;color:inherit}
+.title-actions{margin-top:clamp(26px,5.5vh,64px);width:clamp(205px,21vw,320px);gap:2px}
+.title-actions button,.title-actions .entry{font:500 clamp(16px,1.33vw,23px)/1.2 var(--display);padding:7px 10px;background:none;border:0;min-height:32px}
+.title-actions button:not(.primary){border:0;background:none;color:#c4c7c2;padding-left:37px}
+.title-actions button:not(.primary):is(:hover,:focus-visible){color:white;background:linear-gradient(90deg,#ffffff13,transparent)}
+.title-actions .entry{background:none;color:#f9f5e8;font-size:clamp(21px,1.74vw,32px);font-weight:700;padding-left:0;margin-bottom:5px;gap:9px}
+.title-actions .entry:is(:hover,:focus-visible){background:none;color:white}
+.play-marker{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#dcc396;color:#18251f}
+.play-marker svg{width:11px;height:11px;fill:currentColor;stroke-width:1.25;margin-left:1px}
+.title-actions .entry kbd{border:0;font-size:9px;letter-spacing:.06em;color:#c6bfae;opacity:.8}
+.game:has(.dialog[open]) :is(.title-screen,.broadcast-hud,.shot-instrument,.lower-left,.venue-bug,.command-line,.matchhud,.replay-bar,.shot-instrument,.venue-intro){visibility:hidden}
+.dialog,.dialog-wide{background:linear-gradient(90deg,rgba(7,15,13,.99) 0%,rgba(8,16,13,.96) 21%,rgba(7,14,12,.78) 36%,rgba(5,12,10,.18) 64%,rgba(8,13,12,.03));color:#f3f1eb}
+.dialog::backdrop{background:#07100b23}
+.dialog[open] .dialog-inner{animation:menu-arrive .22s cubic-bezier(.2,.8,.25,1) both}
+@keyframes menu-arrive{from{opacity:0;transform:translateX(-9px)}to{opacity:1;transform:none}}
+.dialog header h2{font:700 clamp(35px,4.5vw,72px)/.94 var(--display);letter-spacing:-.035em;text-transform:none}
+.dialog header .eyebrow{font:600 10px 'Instrument Sans',sans-serif;letter-spacing:.17em;color:#c9b893}
+.dialog .pause-list{max-width:350px}.pause-list button{font:500 clamp(17px,1.39vw,23px) var(--display);min-height:36px;padding-block:6px;background:none;border-color:#eee7d617}
+.pause-list .resume-action{background:#e8e5db;color:#11231c}
+.venue-intro>div{display:grid;grid-template-columns:auto 1fr;gap:4px 13px;align-items:center}
+.venue-intro>div .clubmark{width:31px;height:31px;grid-row:span 2;color:#dac49c}
+.venue-intro h2{font:700 clamp(25px,3.3vw,53px)/.95 var(--display);letter-spacing:-.024em}
+.venue-intro>div p{font:500 12px 'Instrument Sans',sans-serif;color:#dfdbc9;margin:0;grid-column:2}
+@media(max-width:700px){.dialog,.dialog-wide{background:linear-gradient(90deg,#09110ff5,#09110fea 65%,#09110f90)}.boot-screen{padding:8vw}.title-screen::before{background-position:62% center}.title-actions button,.title-actions .entry{min-height:36px}.title-actions .entry kbd{display:none}}
+@media(max-height:550px){.title-screen .title-venue{margin-bottom:9px}.title-actions{margin-top:13px}.title-actions button,.title-actions .entry{padding-block:3px;min-height:25px}}
+@media(prefers-reduced-motion:reduce){.title-screen::before,.dialog[open] .dialog-inner{animation:none}}
+.boot-status progress{width:44px;height:3px;border:0;appearance:none;background:#d4cbb52b;margin-right:10px;vertical-align:middle}
+.boot-status progress::-webkit-progress-bar{background:#d4cbb52b}.boot-status progress::-webkit-progress-value{background:#dac396;transition:width .14s linear}
+.drill-list .drill-diagram{width:70px;height:auto;flex-shrink:0}
+.private-scene.over-court{background:linear-gradient(90deg,#08110ff5 10%,#09120fe8 31%,#080f0d77 55%,#070c0a14 88%)}
+.standby-network-table .game>:not(.world){visibility:hidden}
+@media(max-width:700px){.drill-list .drill-diagram{width:52px}.private-scene.over-court{background:linear-gradient(90deg,#09110ff5,#09110fd9 79%,#09110f88)}}
+
+/* The boot/title/reveal alone own focus and the entire screen during entry. */
+.game.front-end>:not(.boot-screen,.world,.dialog,.recovery,.venue-intro,.venue-tour,.lobby27,.match-setup27){display:none}
+.game.introducing>:is(.hud-score,.hud-instrument,.broadcast-hud,.shot-instrument,.command-line,.court-controls,.lower-left,.venue-bug){display:none}

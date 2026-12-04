@@ -1,0 +1,358 @@
+{
+  "authoringVersion": 1,
+  "venue": "club",
+  "engine": "@babylonjs/core + @babylonjs/serializers 9.37.1",
+  "runtimeConstructors": {
+    "src/arena-score.ts": "9108794f493e400212b70ec357d4a9bf5f7509108de24fb793bbb9996aad4bcc",
+    "src/ball-return.ts": "78b046f689d6e8f90b5670d8b718adce2b2b8d0cb65fbfdb1e692883006156da",
+    "src/bounce.ts": "07a1e6bbcb0578f0f89405d066be1286f887e15900080186a38e03d0df2519c1",
+    "src/cabinet.ts": "81f0ef89870a7b2d3d4cea82750b079c4c89bdc908961cf2f3a2caf449338abb",
+    "src/club-counter.ts": "a80a7f23ea6725110d3927888d4cfc87d342344494cd389dd35abd897e468fd5",
+    "src/cue-finish.ts": "42e76ff84c92516ab5886a3e8c708d4a0f32039cf9d3dac74b38d1cfa664070b",
+    "src/cue.ts": "cc533a96b7defc337931ceef9a93281c49cd14b58842eb98972387cd9a706b96",
+    "src/direction.ts": "41768b24a0d33c6469ae99ddfb2c5bd8e13b0f0028024559602e8e48a4b87c49",
+    "src/equipment-studio.ts": "a086d23c3db6de49cdae281d83b7085c0edd16acb209df647b26e02eb111a6be",
+    "src/focus.ts": "2864970c3ce5a27027f11197eb5fd68a27e36e36c407948f57efb69eaea02bb9",
+    "src/furnishings.ts": "013e04db3926bc15df26427eec9f470aad001edd4ff9b0831f1abf573fce48fc",
+    "src/gallery.ts": "0fc7c8e2455d9eb607f55e535221b122ed810088d6c864ff4a64f9fed6e57d4a",
+    "src/geometry.ts": "ca911587db00217e2f3911e047e76c81c6a7b9f350797ad8e81efdf588ee0e97",
+    "src/guide.ts": "04de72c1ca65b839287bdf49660becdb1225766bb46d8b031ec8dde51f3e2686",
+    "src/hall-fittings.ts": "ae9935e47c70ce5d9e8f8afd79043d017ba86dcbccbfa7958bb0eb4ab98f879e",
+    "src/index.ts": "3749264bb74df6ba0c5af708f895e01f1d70aa19f5856c7b269af60a6b561cd2",
+    "src/lens.ts": "f638cb67872a5b4cfdd47d81e256c9eaf320472e60c805a508470be054bfbad4",
+    "src/lights.ts": "b026ec367407bfb3a23023f6ab37c4610e4e06dccd886a168b36963879f82e54",
+    "src/live-framing.ts": "9f66a3d103563fd5aecafd85b84f788e8f5a43cd93fe0b3617edf3f6f10814fb",
+    "src/match-halls.ts": "3095b3ce8b23752f33938275d66e66b58d56de286512929e7596f89f5ed87f5e",
+    "src/materials.ts": "ef1306d6d85f1ba891f1d5ed990f3a13583259c537230e0159a9f68ce828fa5a",
+    "src/pieces.ts": "34e26af3822372356bbfb1b701f98db5cbac59bf8617c3cfd8b9da70ed6a2b97",
+    "src/placement.ts": "b0cd730a40bfba9d9435b0d6735fd89913553caec1beb9c0cc9718cec13c99bb",
+    "src/player-camera.ts": "eddf28aaa1ac0ddf27ac4e5ca85ae9af900cc86767338347d46637a6bceb23e4",
+    "src/pocket-facing.ts": "bc840eb9dfc7b665b548488a864530008ad32c8d9a9d5af04a07060032015998",
+    "src/pocket-light.ts": "1e0913056da55cce2a9db8f16618de8229f78fa3afde211ce64c0effd27c9119",
+    "src/pocket-receiver.ts": "8d7960b42b77f30acc79875a68bcf22bd58c77a4053ab8d6583a061a2977d705",
+    "src/quality.ts": "d383f3b7b168ca54f4bed00bf6543a8d5331ab8296ba95112efad21649d85935",
+    "src/reflections.ts": "46d5de31ae8d47cf746781195a91dcea99c5f70c0421d696c2a26d3b34741cf0",
+    "src/replay-director.ts": "1881a66772356f051cd5850ed0bc8141f4d7a1802fb1be1060e0787a3728e05b",
+    "src/rest.ts": "00931750f74d6c5df83da09e6455f5812809fae0d7a358bd38558cc078b263b2",
+    "src/ribbons.ts": "dd0d484c1af0b5c78a1edc6d9fdc432508a0f3cc469ec6cc4cb1a7b843e1eae2",
+    "src/shutter.ts": "fae56a7435b2ea7cbc0b91bafd4af88ba433619c886d35d5def0a494ab3710af",
+    "src/sightline.ts": "95c31b3336f0fb9ba1beff0868486d761bf57764d10828130a6d0c39a03a2392",
+    "src/spectator-seat.ts": "ac595463152f7c4701b74181e99e8d2c680eaf65dadedf175f32463ceefb2631",
+    "src/surfaces.ts": "1ce56369cdd5fd07fdc5924df59863b338100730639a10f6f1e4162797c82594",
+    "src/table.ts": "6951d08081cb29353d26abbf379241248d7b21200bc1719b344bdea7c81a071e",
+    "src/target-sights.ts": "bb3f754e06a3e77ff1ed3e8a0a47d701fcbdcfda202aedcd98aeee3ae64fb63c",
+    "src/terrace.ts": "c82495ce9cf6cb3d439f27f226f9fea6fb9e6571e44a2a10064d736c173829e5",
+    "src/theatre.ts": "074f544c66c25324dcaadd2bb5c7548f1b53cfec963171b2abe7114918253d86",
+    "src/trophy-studio.ts": "4391ef51a7147175b862aff321e645fb2306a7790324bed192859148e701cdc3",
+    "src/venue.ts": "b11928b00cd96b3fa812454e63ab88a5373ad447f3e62745deb56781853ce64c",
+    "src/wall-light.ts": "2ff9be6554b7b3f620af9bb4cee58043dafa7050eedcd24ad6ba32dd8e96695d",
+    "src/webgpu.ts": "81ee4a2270500cab9904a0cec8685d63601c952c9d4f87c62f42af5600633386",
+    "src/window.ts": "606e32b2fa444c3c96da9d1be5924d765d9e4f285a61b2d0dc2fb4c447c56358",
+    "src/world-mark.ts": "f15bb7c810e145b3be009a074ba2469b2f45c87e0cd3155e1032dda02135bfc9",
+    "assets/areaLightsLTC.bin": "44d531d71dc6aa7b0192a1d9f8270c3b0f1e74ea0c95df1bdd587ec37db70891",
+    "assets/arena-pool-gallery.env": "48fd679a3a9324575a3a4fa2bf8b507df097eb415ff96dc06f828643a1ce23f3",
+    "assets/arena-pool-phenolic.env": "4daf7944a8e3e31b5e0731dab6536cf1193599d605f77987bf333b0781b7350c",
+    "assets/arena-pool-pocket-light.json": "efc6fe17b9ab575f1d82ad3a9cdb17025de34753e78fbb3a95a2fc6d5242858f",
+    "assets/arena-snooker-gallery.env": "e7d1858002fc784d02a74c04843537c865f7b5428683f6982138d23f7be94137",
+    "assets/arena-snooker-phenolic.env": "14507cd64e6a265c096a985a9d67ddd8404643b8ea50797180197be641e3177b",
+    "assets/arena-snooker-pocket-light.json": "1d034f6d86f7754ad4585e721286b9a9021a5a310dac71382704e3e6e3c9f79a",
+    "assets/arena-venue-pool-cloth-ambient.png": "f4ccfdd886d31deede45cb298708d0faa982ea76458f3da9f83d4b452b9dd542",
+    "assets/arena-venue-pool-floor-ambient.png": "f6caa92a53cee26336486b243849ebf10247d154b0d8cd9f50bd7aa9b8e849a6",
+    "assets/arena-venue-snooker-cloth-ambient.png": "17d437c795bf6117fccb7777b4a3b3953a24cb4548630e312f2c2f4ed0e64e7a",
+    "assets/arena-venue-snooker-floor-ambient.png": "84e8906e64a0f10169e1e93a06567a989838be349fbf05f4a602ddf347a58677",
+    "assets/arena-wool-color.webp": "c729e5b87b6de3a8c32c7e9e241e12b0d7c652371c66ea2c8b88f96fa76cbb10",
+    "assets/arena-wool-normal.webp": "f8d545570fce9de78698cf10999ddf10b605569f263c30e5925b4325a4533edc",
+    "assets/arena-wool-orm.webp": "b85edb0916d30593adbb9dde85e3fac189eb3d71ae43f20b94d6e011a7c64b4f",
+    "assets/ash-cue-normal.webp": "4615688ac08026cde763aa860a8850252c754520acaed696934f7121f8518b16",
+    "assets/ash-cue-orm.webp": "161b2a63b4a2ef2d8932e8e884b2004fcd447acbcd77374a09259664544d8dbe",
+    "assets/ash-turned-normal.webp": "b1ccabfe051f6ecaad954267614d43b9bc5124dc0e9e4e9e52ddb1f2012fb283",
+    "assets/ash-turned.webp": "fd978b05e212d16d00c289103f7bdf9522d7aad65e882cd5ae3b2f54cb44b81d",
+    "assets/ash-veneer-color.webp": "44207f9efc7e4e5a7dbf7ca0e9aa678f3b998fcf0555f5e1c566e1b730993a4f",
+    "assets/ball-light.env": "886e14f3fb919e400ec3b25e01dac32e585ab75bedda19990dafc1bcdc5db169",
+    "assets/brown-leather-color.webp": "28f8bc9f6fd56d0df8f12ef2c404e38a2bd8afc6d30ccbf1c0ed38f51fad5f65",
+    "assets/brown-leather-orm.webp": "0e05c0b6e95230eccd971b804326f382b2bff9e8d5398b01b98685566a5e061f",
+    "assets/caban-normal.webp": "a4f317ace050755257eeeeca64b0f74090b32687fcade580265f19399694e88a",
+    "assets/championship-nap-normal.webp": "5fd69ab8853d02db400cc35194d6dbb96675d7df488debe90221a923747716a2",
+    "assets/championship-nap.webp": "07cdc839fa889e658fd15a47ea76777c3f7f910539d57f5ddf7d1eee51994e4a",
+    "assets/club-courtyard.webp": "1c0e22cd579bc87302049d659f3aead7bde9b017faf86d35ad094543179beb10",
+    "assets/club-interior.webp": "d2261ea8a4ae730f17bea46516e8bc71e0316a106db40b1539f15b8c82f0c74e",
+    "assets/club-lounge-chair-floor-ao.png": "bbc19f5a5769c1ec3ea506e1aad12091acd36d65e304875f9fe33a1ff60a9298",
+    "assets/club-lounge-chair.glb": "723c90d7da69511a34c1392ba1a26389318f020d5990858ec32832505e4a1515",
+    "assets/club-parquet-normal.webp": "5498bd0fc83a2ea4f4b2917bb027810b46068697715af7b82fe6cfe990cb9b95",
+    "assets/club-parquet-orm.webp": "0a910288bc4fc0e55cf4eaf07b3460ec81ccac744c7cd1c6e80e94db95066e60",
+    "assets/club-plaster-orm.webp": "501db90c9a18f9f9008b0c54fbf06b7348383035b038a21f001039cdc7699678",
+    "assets/club-pool-wall-visibility.png": "e97c584f58cc7902692ff1fe6fadb94d7dd2f9a47a7d7ff54fe58fab8fa99d34",
+    "assets/club-settee-floor-ao.png": "2a05db191953cbd8a09a93fb5dd4909fb62142b9ce294035c66d323e02ff2c1e",
+    "assets/club-settee.glb": "8a3deaa6031a26d968315426254e0b0322c6cf723f7eaf6264b2edb9cfe2b533",
+    "assets/club-snooker-wall-visibility.png": "6f87f6e24eb9267a7c97fd9c5d7f71ec210ac19d06f159c6552676776dcc77c3",
+    "assets/club-studio.env": "878befb356d0015c0fa27c2ea4861bf695e5988decf89e65699adab37fdb66fc",
+    "assets/foundry-brick-color.webp": "e028ec38afba782c0ae6e439af3cfd90c42da239d7d4429e84fafef2390b0485",
+    "assets/foundry-brick-normal.webp": "58efad28acb610098c6c308b33ff2b6eeb7d07dee064b00008404682590f703c",
+    "assets/foundry-brick-orm.webp": "c90136423d7f4718b819c48d97b4e991a17bc5df51721fe88f2508518af5052b",
+    "assets/foundry-pool-gallery.env": "756420e7e1e5e7e3b0a485ea36043dfde7b4b095b2b8f8c89327b523318481c6",
+    "assets/foundry-pool-phenolic.env": "15fbc301c8328dddf08571b7fe05ac9ba7009f58666848dadd2668a337381c00",
+    "assets/foundry-pool-pocket-light.json": "75f5151daf4f175567b43aa77985b6d3cdc1c34c19a31dc48dd1f471e80ae93e",
+    "assets/foundry-slab-color.webp": "0270ec376b5314e749767b69938fcad67268c952389a3c731a93d33273659b90",
+    "assets/foundry-slab-normal.webp": "148bd8c2624ac6f44c3d0caf2a1413436fd0f685828ff76624d58a1466f11270",
+    "assets/foundry-slab-orm.webp": "d1d8128e13df3d350bd5cb3825380881606b1aeac0216f17fbc6a900dfb6a6a1",
+    "assets/foundry-snooker-gallery.env": "b97a167b274da404d71807d85b4d732acf0f54cf613b21537be407475f332f76",
+    "assets/foundry-snooker-phenolic.env": "d1d8fdb1f21aec80950cb95d133e60cfed928a47f182de9eca67634f82f8f5d6",
+    "assets/foundry-snooker-pocket-light.json": "67b35cabc6ba01f2321c0c124aad3ba04ce17c15f8a650eaf0f28e5f956a1064",
+    "assets/foundry-venue-pool-cloth-ambient.png": "a41b629a1128ef28c11c9248654ecc8ff5a32ccd5ecb345f7ec05861c50b9f09",
+    "assets/foundry-venue-pool-floor-ambient.png": "6d1d2c8fea6e7594f5f9da5ae7bb7006de5ac2ab7590b88bb4ebcd17daef9bfa",
+    "assets/foundry-venue-snooker-cloth-ambient.png": "6793caf7b64acf2333bfd6ad55a93379f1c7d6bde4042d408e280377668b434a",
+    "assets/foundry-venue-snooker-floor-ambient.png": "ce6e5fa9d986e4c7535f5f84b1541d3e14c442ecd7f2f58e75e2352052f171e6",
+    "assets/foundry-yard.webp": "031a68c9b2eaf25fa959c481cfa58ae72a64c825d326d15159c9db468aa8f724",
+    "assets/grey-oak-veneer-01-color.webp": "51c5c17b23dd8850ec1a43fe058250895fc008d8e7e08de820b90831483524d9",
+    "assets/grey-oak-veneer-01-normal.webp": "111a7e1abb536ac59e90b169eab6f336b989f9d12868103ca84545e71c821165",
+    "assets/leather-normal.jpg": "18a9c81d26ec808bfb704c9475ec5faad1ae1d28713617fdfb19d413c2dcd207",
+    "assets/lime-plaster.jpg": "3a4c57af9d15b0e46d6411315ebc8d116bb4b09751a8da2a32b79a27bfeba4ca",
+    "assets/oak-parquet.jpg": "24fef72669adb16bffd0e830c9724a2a015dadc177e4ce6f8f926d9188b7e73c",
+    "assets/plaster-normal.jpg": "1c1bc7b764ae8328ffe0ae772d1c25b6cacff0eff68f4a6c57a29e5bde831e0b",
+    "assets/pool-gallery.env": "e3506b3acf3a4ca9529f958b264b0c981396a98b613cd9f4aa7c020e3c80ae69",
+    "assets/pool-phenolic.env": "0653143d24964f2f88f402780b376a1af74a25a4dcc002f34399ffdddb620e94",
+    "assets/pool-pocket-light.json": "f101ceb830a350f03e8be79c1db76b9ed1b70f4e36958776ac7d8e3d25c1e92d",
+    "assets/snooker-gallery.env": "eac56ede80cfb4d26747fa04384fa3414cd3a16acc4c30b30bf0acab862c87af",
+    "assets/snooker-phenolic.env": "cfc25aa7f4bbb1d4086efe475c4f499a51cfeae9a2df1c04de5ca4a1e47a86c8",
+    "assets/snooker-pocket-hide.webp": "25b0794b0da2f4b1fcd8d0dcb21a1520170bc957db119469b8e4a44c5f495b56",
+    "assets/snooker-pocket-light.json": "3e502f79b81a26efa1ec353368ab5033a306882851399055f53bb7b3174d71cb",
+    "assets/tournament-pile.webp": "34fc20f050945c465c851c6839d433440cccc9e4303427950ff9fab3917e27bb",
+    "assets/tournament-wood-color.webp": "8ca1c810244222f0d0af80084123cf97ed1662f6a2972adabb08f5995daabf0a",
+    "assets/tournament-wood-normal.webp": "609ef71b08320ec0232ba53869b4c6cf5d6a543d1448757a829f015555026ad1",
+    "assets/tournament-wood-orm.webp": "8077f4fcfd8ccc9c0cf891b711c3f7a502042f6e593751458a4eae236f36488f",
+    "assets/venue-pool-cloth-ambient.png": "4d0267e08fd3b7d42458050eb5d24415e714d41280eeb2a17da72750278f4905",
+    "assets/venue-pool-floor-ambient.png": "61e0e0e134dab060b8b20180562eb56e4f4a2c6af876a8b253a05a518dd42314",
+    "assets/venue-snooker-cloth-ambient.png": "dcfc69a114dbee1c930446c34b6da7b327e96a605a69658219f53b744c298f3d",
+    "assets/venue-snooker-floor-ambient.png": "e03f2c3a2f24e32e39dc2d111348a285b7df8ec4304b8b350612a2646899b0ae",
+    "assets/waldorf-billiard-room-1902.webp": "bb3b931f0d4db9caddf561ecf31bf3aaf6782eb5d93fed544e0f30de110ebb3f",
+    "assets/walnut-normal.jpg": "97fc8277e9f43385115ce09b052d7c0183b1e22398bf53b18f3704b9f0aff74c",
+    "assets/walnut-veneer-color.webp": "be80fce8a05cb7a326d9ce88f5a068ef2547a7ad62a4204fa30b3166dcf0de06",
+    "assets/walnut-veneer-normal.webp": "fdd5c9ade1a84ec6153e894e349d9881961e7e470e91ec6199340a1429b46d2c",
+    "assets/walnut-veneer-orm.webp": "33282cd7632cebfcdd5e4ec8996627a65aa3a999ba469ac6c03747895bb0d55f",
+    "assets/walnut.jpg": "632406094019e013271612692dbc88ea698d09bb2d430807f52232560cfa1659",
+    "assets/white-maple-cue-normal.webp": "fb2b0b5c8d919493f49da21e2cf209cc30a77ab1a6eb7d703a064865cdf1de89",
+    "assets/white-maple-cue-orm.webp": "81290136e6b97d5597e6e177ddb2d9a20473457a4f8757f3f9e221d35aa15a11",
+    "assets/white-maple-turned-normal.webp": "a80db3c9b19014daa43c88df474763224e0d824943765b5ed500de48becd2d6a",
+    "assets/white-maple-turned.webp": "2181bb54a4d4b44c03a8f1f23f1fb571e3c2fb99295720dacfec9af2b07b9f74",
+    "assets/white-maple-veneer-color.webp": "2af7dff8df90a8932de433489947029119213a16925f3f618d4c658047b14aa8",
+    "assets/worsted-wool.webp": "6234640c6d25ffc78c2ed96847dc66a2671e5fe523eccfb22ec8e445e426c7e6",
+    "../domain/index.ts": "619233f30d154c52f0a76fed2f810e6041a4f21e6781097a9a3fea15b89c9d50",
+    "../domain/club-room.ts": "0c4d8435e5c49aec018bff333f4b7315d7ab3ca914b80d68fe47d1ff6de84e0b",
+    "../club/finishes.json": "30d5f8bf448e6831be7aff70560fbe41f53be0b11963ec964f8fcbab90de297e",
+    "../physics/pins.ts": "a00996e5dfb2b6df0f8bcba1a62ec98b2392856fa4f736512cc0584329718159"
+  },
+  "tools": {
+    "blender": "Blender 4.5.14 LTS",
+    "chrome": "157.0.8103.79"
+  },
+  "sports": {
+    "pool": {
+      "lightingSource": {
+        "runtimeConstructorsSha256": "cfe3a30003d050c2b04111302b55bc02151b5b678afe5fc835add89dc3a7d0bf",
+        "reason": "Previously calibrated physical venue capture; retained for the selected release environments."
+      },
+      "profileId": "pool-american-9ft-v1",
+      "geometrySha256": "2865ad26ec82fd32775dc4a9dee3adbdb9c3e3718d2be9934aba4eed5e813e8d",
+      "profileSha256": "00cbb0c7f887a1edfcb1f315f19b8a4bd8a7b80da20151b892f566fec94d7159",
+      "artifacts": {
+        "QA-broadcast.jpg": {
+          "bytes": 185910,
+          "sha256": "f3763f47f93d4850001f788e3400647d52c8097aa94163661f785d332dc12135"
+        },
+        "QA-cue.jpg": {
+          "bytes": 155421,
+          "sha256": "fa531336810387c0adb0363830157600b45dd07b827c2045d3ab86ad1b0677c4"
+        },
+        "QA-overhead.jpg": {
+          "bytes": 123075,
+          "sha256": "f204b7c084e911a7dc88ede58f18db99ca9b25a3f2704224880183c7e07f1d38"
+        },
+        "Velvet-pool.blend": {
+          "bytes": 27446153,
+          "sha256": "54e0d41e1a9809c36f5c6f14f84999eb3ef26b7e492c7006e07ae81f82ef41b2"
+        },
+        "Velvet-pool.glb": {
+          "bytes": 31143740,
+          "sha256": "ddaa7a4047379d8030e305780ca4ce31a4e56751a74201554aa737bb29fbbf0e"
+        },
+        "profile.json": {
+          "bytes": 15830,
+          "sha256": "d92aafbb6f8bf06c1a1d82259614f22bbabe1681883c1ecae2b893941d67eb9d"
+        },
+        "validation.json": {
+          "bytes": 734,
+          "sha256": "d5c09e59cc3de4c8fb586bc4cca64dc956490d6e40071d69c59824f9c9258dfe"
+        },
+        "ball-at-cloth.hdr": {
+          "bytes": 826929,
+          "sha256": "a64f198ea26c3864f2531d8144968210c4ab208ea348c21fdef3e07a4d91b4fb"
+        },
+        "gallery-bounce.hdr": {
+          "bytes": 634268,
+          "sha256": "781918d960454ddba88708a9769469534b72652684f134d656cea363c5a446a6"
+        },
+        "matched-ball.env": {
+          "bytes": 189033,
+          "sha256": "0653143d24964f2f88f402780b376a1af74a25a4dcc002f34399ffdddb620e94"
+        },
+        "matched-ball.hdr": {
+          "bytes": 826929,
+          "sha256": "40e60b9b3fcb6348e7895597f33aa9fb9e996d3287431e2861964c450ec55f44"
+        },
+        "matched-room.env": {
+          "bytes": 264393,
+          "sha256": "e3506b3acf3a4ca9529f958b264b0c981396a98b613cd9f4aa7c020e3c80ae69"
+        },
+        "matched-room.hdr": {
+          "bytes": 826929,
+          "sha256": "8abf54643527a142eac1e0d5067abfe03ea1f82801f23620df76a0d4125d94ab"
+        },
+        "probe-calibration.json": {
+          "bytes": 2132,
+          "sha256": "36c0f081e22c80b49649a2271ca207788fbb3cd44365f4cbdceb2833d01c08c5"
+        },
+        "venue-bounce.env": {
+          "bytes": 232237,
+          "sha256": "e591d6e90b76a373b50f23cd7e156024cc71b9c8583c4080f19c6bd6e564b2af"
+        },
+        "venue-bounce.hdr": {
+          "bytes": 534494,
+          "sha256": "58f12041ce5b74fe9b5776b98a27216f76d0223459d9ac1b0c1b4e02761ac72e"
+        }
+      },
+      "validation": {
+        "adjacentRackPairs": 30,
+        "rackCentreMaxErrorMicrons": 0,
+        "adjacentRackGapMicrons": [
+          -0.034776373170064545,
+          0.019713745282035067
+        ],
+        "floorContactPatches": 4,
+        "maxFootContactCentreErrorMm": 0.000059604644775390625,
+        "blender": "4.5.14 LTS",
+        "objects": 1360,
+        "editableTableParts": 423,
+        "materials": 89,
+        "packedImageTextures": 64,
+        "profileReferences": 62,
+        "playingWidthM": 1.2699999809265137,
+        "playingLengthM": 2.5399999618530273,
+        "balls": 16,
+        "maxSphereRadialErrorMm": 0.000035367263773872226,
+        "maxColliderNoseVertexDistanceMm": 0,
+        "fixedCameraPresets": [
+          "Broadcast",
+          "Overhead",
+          "Cue"
+        ],
+        "glbBytes": 31143740,
+        "blendBytes": 27446153,
+        "independentBlendReopen": true
+      }
+    },
+    "snooker": {
+      "lightingSource": {
+        "runtimeConstructorsSha256": "cfe3a30003d050c2b04111302b55bc02151b5b678afe5fc835add89dc3a7d0bf",
+        "reason": "Previously calibrated physical venue capture; retained for the selected release environments."
+      },
+      "profileId": "snooker-fullsize-v1",
+      "geometrySha256": "0e21e4f59c7e3803125e118d0a465aed80ae153be4fd1cfe580906cb364ac53d",
+      "profileSha256": "5fbc1196fa3c77f5178bdfd02ea4f91435dcf60b9782f94aa47a7f3678b790da",
+      "artifacts": {
+        "QA-broadcast.jpg": {
+          "bytes": 178014,
+          "sha256": "ac2777493e64e65c9ecd4b7523eeea64b34232baaa51440860760203052739f1"
+        },
+        "QA-cue.jpg": {
+          "bytes": 149871,
+          "sha256": "87f039131174c858293181fce8094d616882e2aa70752bc766200f8c8204dd48"
+        },
+        "QA-overhead.jpg": {
+          "bytes": 109223,
+          "sha256": "aa0753b09a4f11a0f9eacede51559fc10fa6b451c9cbd89e95c2e8ec47fc0b49"
+        },
+        "Velvet-snooker.blend": {
+          "bytes": 31272066,
+          "sha256": "005e5ac0d26b95f761ed0ec451d5d946c45d8a348152fc192b07e4c10b77d39e"
+        },
+        "Velvet-snooker.glb": {
+          "bytes": 36194556,
+          "sha256": "e34b14535a4421de6db97e4bbdeaffbee3d3e1caf3be7fe6fff2204492f7cb72"
+        },
+        "profile.json": {
+          "bytes": 33044,
+          "sha256": "8e92b5e51d6c29042a2a3085b8735cfbdc3ad01fb657039b577f46cac12906f2"
+        },
+        "validation.json": {
+          "bytes": 706,
+          "sha256": "924f55df636c6d0a0245148f2cab2a317d3c09a3c273175a05d37d41d9a207fe"
+        },
+        "ball-at-cloth.hdr": {
+          "bytes": 826929,
+          "sha256": "752cb821d4a4c0eb4d5a665a207cbcc2ef93b8f5747471ed6154def23691b15a"
+        },
+        "gallery-bounce.hdr": {
+          "bytes": 613455,
+          "sha256": "42b66d959329f8abe397f1f7ced5ef990a5d517c3058410725f15752db3db554"
+        },
+        "matched-ball.env": {
+          "bytes": 188524,
+          "sha256": "cfc25aa7f4bbb1d4086efe475c4f499a51cfeae9a2df1c04de5ca4a1e47a86c8"
+        },
+        "matched-ball.hdr": {
+          "bytes": 826929,
+          "sha256": "dfe69bc77199a48f47feea01dab2c7c1ca8f0ee286927a8e6c3a525e76263dcb"
+        },
+        "matched-room.env": {
+          "bytes": 266681,
+          "sha256": "eac56ede80cfb4d26747fa04384fa3414cd3a16acc4c30b30bf0acab862c87af"
+        },
+        "matched-room.hdr": {
+          "bytes": 826929,
+          "sha256": "fa4925e6df403c6c866c58b03711c3f06a6b6ca30081169d4a100ed8e51f06b7"
+        },
+        "probe-calibration.json": {
+          "bytes": 2133,
+          "sha256": "cbf6fde692eae378e4b0417fc2ee6ac1120dd33c47c4f8b9bead85e0d2155eb4"
+        },
+        "venue-bounce.env": {
+          "bytes": 230159,
+          "sha256": "48b3fd219c21bfec17d4b649fb2cd247ffb46e0d179bcaa1c3a56df346350453"
+        },
+        "venue-bounce.hdr": {
+          "bytes": 479990,
+          "sha256": "0cb085161b7714c9a1ed09e6e4502361b30f881354b7a0f92f51847e94c0972c"
+        }
+      },
+      "validation": {
+        "adjacentRackPairs": 30,
+        "rackCentreMaxErrorMicrons": 0,
+        "adjacentRackGapMicrons": [
+          79.95611136751151,
+          80.05795815502204
+        ],
+        "floorContactPatches": 8,
+        "maxFootContactCentreErrorMm": 0,
+        "blender": "4.5.14 LTS",
+        "objects": 1945,
+        "editableTableParts": 869,
+        "materials": 87,
+        "packedImageTextures": 46,
+        "profileReferences": 164,
+        "playingWidthM": 1.777999997138977,
+        "playingLengthM": 3.569000005722046,
+        "balls": 22,
+        "maxSphereRadialErrorMm": 0.00006184964832303685,
+        "maxColliderNoseVertexDistanceMm": 0,
+        "fixedCameraPresets": [
+          "Broadcast",
+          "Overhead",
+          "Cue"
+        ],
+        "glbBytes": 36194556,
+        "blendBytes": 31272066,
+        "independentBlendReopen": true
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - packages/*
+minimumReleaseAgeExclude:
+  - '@babylonjs/core@9.37.1'
+  - '@babylonjs/loaders@9.37.1'
+allowBuilds:
+  esbuild: true

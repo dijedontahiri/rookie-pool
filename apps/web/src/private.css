@@ -1,0 +1,152 @@
+.private-scene {
+  position: fixed;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #0a100ef5, #0d1411d9 35%, #1118140c 95%),
+    url('/club-keyart.webp') center/cover;
+  font-family: 'Instrument Sans', Arial, sans-serif;
+  overflow: auto;
+}
+.private-panel {
+  width: min(450px, 84vw);
+  margin: auto 8vw;
+  padding: 32px 0;
+  color: #eeeae3;
+}
+.private-kicker {
+  font-weight: 550;
+  letter-spacing: 0.12em;
+  color: #d3bfa1;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+.private-panel h1 {
+  font-weight: 590;
+  letter-spacing: -0.068em;
+  font-size: clamp(38px, 4.9vw, 76px);
+  margin: 9px 0 32px;
+  line-height: 1;
+}
+.room-picker {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+.room-picker button {
+  flex: 1;
+  padding: 12px 4px;
+  border: 1px solid #96988d77;
+  border-radius: 1px;
+}
+.room-picker [aria-pressed='true'] {
+  color: #222822;
+  background: #dedbd1;
+}
+.room-primary,
+.room-secondary,
+.room-back {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  text-align: left;
+  font-weight: 550;
+}
+.room-primary {
+  background: #eae7de;
+  color: #18201c;
+  padding: 12px 15px;
+}
+.private-panel .room-primary:hover {
+  background: #fff;
+  color: #171a16;
+}
+.room-secondary {
+  border-bottom: 1px solid #c5c6b72d;
+}
+.room-back {
+  margin-top: 16px;
+  color: #c6c6bf;
+  font-size: 13px;
+}
+.room-field {
+  display: grid;
+  gap: 7px;
+  margin: 14px 0;
+  font-size: 12px;
+  color: #d1c5af;
+}
+.room-field span {
+  display: flex;
+}
+.room-field input {
+  color: #f0eee7;
+  min-width: 0;
+  width: 100%;
+  padding: 10px;
+  background: #131b18;
+  border: 1px solid #b1b2a970;
+  border-radius: 2px;
+}
+.room-field span button {
+  border: 1px solid #b1b2a970;
+  border-left: 0;
+}
+.private-panel p {
+  line-height: 1.45;
+  margin-top: 14px;
+  font-size: 13px;
+}
+.seat-sheet {
+  margin: 18px 0;
+}
+.seat-sheet div {
+  display: grid;
+  grid-template-columns: 35px 1fr auto;
+  align-items: center;
+  padding: 11px 0;
+  gap: 7px;
+  border-bottom: 1px solid #dedbd030;
+}
+.seat-sheet b {
+  color: #d5c2a3;
+}
+.seat-sheet small {
+  color: #c5c8bd;
+}
+.room-select {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  margin: -3px 0 18px;
+  font-size: 13px;
+}
+.room-select select {
+  font: inherit;
+  color: #eceae3;
+  background: #1b231f;
+  border: 1px solid #83847b88;
+  padding: 6px;
+  border-radius: 1px;
+}
+.room-options {min-width:0;padding:0;margin:10px 0 15px;border:0}
+.room-options legend {margin:0 0 5px;color:#cecfc2;font-size:12px;font-weight:600}
+.room-options .room-picker {margin:0}
+.room-options .seat-options {display:grid;grid-template-columns:1fr 1fr}
+.room-options .room-picker button {min-height:44px;line-height:1.15}
+
+.room-player-choice,.room-seat-name{display:flex;align-items:center;gap:8px}
+.room-player-choice{font:500 13px 'Instrument Sans',sans-serif;color:#d6ddcf;margin:14px 0}
+.room-player-choice input{accent-color:#c8b186;width:16px;height:16px;margin:0}
+.room-seat-name .nation-flag,.room-player-choice .nation-flag{width:19px}
+
+.friends-desk{display:grid;gap:12px}.friends-desk p{font-size:14px;color:#c2c9c8}.friend-pass,.friend-row,.friend-offer,.add-friend,.friends-ranking h2{display:flex;align-items:center;gap:12px}
+.friend-pass,.friend-row{justify-content:space-between;border-bottom:1px solid #74807854;padding:8px 0}.friend-pass strong{color:#ddedb4;letter-spacing:.18em}.add-friend input{min-width:0;flex:1;padding:10px}
+.friend-row span{display:grid;gap:4px;flex:1}.friend-row small{color:#bdcbc8}.friend-row button,.friend-offer button,.add-friend button{padding:8px;border:1px solid #576865;border-radius:4px}.friends-ranking table{width:100%;text-align:left}.friends-ranking h2{font-size:20px}.friends-ranking td,.friends-ranking th{padding:4px 0}.friend-offer{padding:10px;color:#d8ecbd;background:#294034;flex-wrap:wrap}
+
+.share-pass details>.pair-code{display:block;width:130px;height:130px;margin:10px 0;object-fit:contain;background:white}

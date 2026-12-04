@@ -1,0 +1,198 @@
+/* The competition strip stays inside the broadcast safe area as the playing lens moves. */
+.game .hud-score.compact-score {
+  position: absolute;
+  left: var(--edge, 3vw);
+  top: var(--top, 4vh);
+  width: auto;
+  min-width: 162px;
+  border: 0;
+  border-radius: 2px;
+  background: #111b21ee;
+  color: #eef3ef;
+  box-shadow: 0 2px 12px #0003;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+.game .compact-score .compact-cap,
+.game .compact-score .compact-counts {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  margin: 0;
+  padding: 6px 10px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+.game .compact-score .compact-cap {
+  border-top: 2px solid #cdb687;
+  border-bottom: 1px solid #dbe1d62b;
+}
+.game .compact-cap > i {
+  width: 4px;
+  height: 4px;
+  background: #d4bc8a;
+  transform: rotate(45deg);
+}
+.game .compact-score .compact-cap > b {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #f4f3eb;
+  font:
+    650 13px/1 'Instrument Sans',
+    sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.game .compact-cap > span {
+  margin-left: auto;
+  color: #c7cdd0;
+  font:
+    550 10px/1 'Instrument Sans',
+    sans-serif;
+}
+.game .compact-score .compact-counts {
+  justify-content: space-between;
+  padding: 7px 10px;
+  color: #c7ced0;
+  font:
+    500 11px/1 'Instrument Sans',
+    sans-serif;
+}
+.game .compact-counts span {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+.game .compact-score .compact-counts b {
+  font:
+    650 19px/0.95 'Instrument Sans',
+    sans-serif;
+  color: #f5f5ed;
+}
+/* Match graphics sit on the perimeter. Snooker uses a lower third and pool hangs from the top rail. */
+.game { --ribbon-edge: max(12px, 1.8vh, env(safe-area-inset-bottom)); }
+.game:not(.front-end):not(.introducing) .hud-score.score-ribbon {
+  position: fixed; z-index: 6; left: 50%; top: auto; bottom: var(--ribbon-edge); transform: translateX(-50%);
+  display: block; width: clamp(390px, 40vw, 650px); min-width: 0; padding: 0; overflow: visible;
+  border: 0; border-radius: 3px; background: transparent; filter: none; box-shadow: 0 3px 14px #0810144a;
+  color: #f6f5eb; font-family: 'Instrument Sans', Arial, sans-serif; font-variant-numeric: tabular-nums; pointer-events: none;
+}
+.game:not(.front-end):not(.introducing) .hud-score.pool-board {
+  top: max(14px, 2vh, env(safe-area-inset-top)); bottom: auto;
+}
+.game .score-ribbon .tv-strap {
+  display: flex; width: 100%; height: auto; min-height: 0; align-items: center; gap: 9px; padding: 4px 10px;
+  background: #14232bf7; color: #cbd5d6; border: 0; border-radius: 3px 3px 0 0;
+  font: 600 clamp(11px,.86vw,14px)/1.1 'Instrument Sans',Arial,sans-serif; letter-spacing: .015em; text-transform: none;
+}
+.tv-discipline { display: inline-flex; align-items: center; gap: 6px; color: #d2ebdf; }
+.tv-discipline .clubmark { color: #89d5bb; width: 12px; height: 12px; }
+.tv-edition { border-left: 1px solid #587078; padding-left: 9px; }
+.tv-scope { color: #b3c2c4; }
+.game.clean-view .tv-scope:not(:first-child) { display:none; }
+.game.clean-view .score-ribbon[data-observer] .tv-scope, .game.clean-view .score-ribbon[data-replay] .tv-scope { display:inline; }
+.game .score-ribbon .tv-strap > b {
+  margin-left: auto; padding: 0; background: none; border: 0; font: inherit; color: #d6e9de; text-transform: none;
+}
+.game .score-ribbon .tv-strap > .referee-call { color: #ffd49d; }
+.score-ribbon .tv-score { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); min-height: clamp(37px, 3vw, 49px); }
+.game .score-ribbon .hud-side {
+  position: relative; display: grid; grid-template-columns: 5px minmax(0,1fr) auto; grid-template-rows: 1fr;
+  align-items: center; gap: 7px; min-height: 0; min-width: 0; padding: 0 0 0 10px; margin: 0;
+  border: 0; background: #20313af7; color: #faf8ed; box-shadow: none;
+}
+.game .score-ribbon .hud-side.side-B { direction: rtl; padding: 0 10px 0 0; }
+.score-ribbon .hud-side > * { direction: ltr; }
+.game .score-ribbon .hud-side.active { background: #24443ff9; box-shadow: inset 0 -2px #80cfb2; }
+.game .score-ribbon .hud-side .at-table { grid-area: 1/1; width:0; height:0; border-block:4px solid transparent; border-left:6px solid transparent; }
+.game .score-ribbon .hud-side.active .at-table { border-left-color: #94e5c7; }
+.score-ribbon .side-B .at-table { transform: rotate(180deg); }
+.game .score-ribbon .hud-side .board-player {
+  grid-area: 1/2; display: flex; align-items: center; gap: 6px; min-width: 0; overflow: hidden;
+  color: inherit; font: 600 clamp(14px,1.22vw,23px)/1.12 'Instrument Sans',Arial,sans-serif; letter-spacing: -.012em;
+}
+.score-ribbon .side-B .board-player { flex-direction: row-reverse; }
+.score-name {display:flex;flex-direction:column;min-width:0;gap:2px;padding-block:3px}
+.score-name > span[dir] {min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.score-ribbon .side-B .score-name {text-align:right}
+.game .score-ribbon .board-player .turn-cue {font:650 clamp(10px,.80vw,13px)/1 'Instrument Sans',Arial,sans-serif;letter-spacing:.012em;color:#b5f1d7}
+.game .score-ribbon .hud-side.winner .turn-cue {color:#f2dc9f}
+.score-ribbon .board-player small { color: #d7e5df; font: 500 10px/1 'Instrument Sans',sans-serif; }
+.score-ribbon .nation-flag { flex: none; width: 18px; }
+.game .score-ribbon .hud-side > b {
+  grid-area: 1/3; align-self: stretch; display: grid; place-items: center; min-width: clamp(36px,2.7vw,52px);
+  padding: 0 4px; border: 0; background: #ced9d6; color: #15282d;
+  font: 700 clamp(25px,2.1vw,40px)/1 'Instrument Sans', Arial,sans-serif;
+}
+.game .score-ribbon .hud-side.active > b,.game .score-ribbon .hud-side.winner > b { background: #f1edda; }
+.series-score { display:grid; place-content:center; justify-items:center; gap:1px; min-width:56px; padding:2px 6px; background:#12242b; color:#f6f4e9; }
+.series-score span { font:600 9px/1 'Instrument Sans',Arial,sans-serif; letter-spacing:.09em; text-transform:uppercase; color:#c1d2d0; }
+.series-score b { font:600 clamp(13px,1vw,17px)/1 'Instrument Sans',Arial,sans-serif; }
+.series-score i { padding-inline:4px; font-style:normal; color:#92aaa9; }
+.game .score-ribbon .tv-foot,.score-ribbon .rotation-line {
+  display:flex; align-items:center; width:100%; gap:10px; min-height:23px; padding:4px 10px;
+  background:#112029f5; color:#e3e8e2; border:0; border-radius:0 0 3px 3px;
+  font:550 clamp(12px,.99vw,16px)/1.15 'Instrument Sans',Arial,sans-serif; letter-spacing:0; text-transform:none;
+}
+.game .score-ribbon .tv-foot > span { font:inherit; color:inherit; letter-spacing:0; text-transform:none; white-space:nowrap; }
+.tv-foot b { color:#fff8e9; font-weight:600; }
+.tv-foot .visit-count,.tv-foot .red-stock { border-left:1px solid #546369; padding-left:10px; }
+.table-remaining { margin-left:auto; }
+.target-colour,.pool-target { display:inline-flex; align-items:center; gap:5px; }
+.target-colour > i,.pool-target > i { width:14px;height:14px;border-radius:50%;border:1px solid #d3d8d4b0;box-shadow:inset 0 -2px 2px #0005;flex:none; }
+.pool-target > i[data-group=eight] {background:#1c2026}
+.pool-target > i { background:#d9b654; }
+.pool-target > i[data-group=open] { background:linear-gradient(120deg,#d3b661 48%,#eaece4 49%); }
+.pool-target > i[data-group=stripes] { background:linear-gradient(#fff 22%,#d9b654 23% 76%,#fff 77%); }
+.rack-inventory,.ball-tray,.visit-balls,.black-marble { display:flex; align-items:center; }
+.rack-inventory { flex:1; justify-content:flex-end; gap:7px; min-width:0; }
+.ball-tray,.visit-balls { gap:3px; }
+.rack-marble,.visit-balls > i {
+  display:inline-grid; place-items:center; width:clamp(15px,1.32vw,22px); aspect-ratio:1; flex:none;
+  border:1px solid #ffffff89; border-radius:50%; background:var(--ball-ink); box-shadow:inset 0 -2px 2px #0004;
+  font:700 clamp(10px,.76vw,13px)/1 'Instrument Sans',Arial,sans-serif; color:#131923;
+}
+.rack-marble span { display:grid;place-items:center;width:76%;aspect-ratio:1;border-radius:50%;background:#fbf8e7;font-size:clamp(9px,.73vw,12px);letter-spacing:-.04em; }
+.rack-marble.stripe {background:linear-gradient(#eee9d8 15%,var(--ball-ink) 17% 82%,#eee9d8 85%)}
+.rack-marble.sunk { opacity:.24; }
+.visit-balls > i { color:white; text-shadow:0 1px 2px #000; }
+.game.clean-view .score-ribbon .visit-balls {display:none}
+.score-ribbon .rotation-line { justify-content:space-between;gap:10px;border-top:1px solid #354750;background:#192a32;color:#bacbcd; }
+.rotation-line > span { min-width:0; display:flex;gap:.45em; align-items:baseline; white-space:nowrap; }
+.rotation-line strong {overflow:hidden;text-overflow:ellipsis;color:#f2f4ed;font-weight:600;}
+.broadcast-note { display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:4px 10px;background:#2a3537;color:#f5d79a;font-size:12px;overflow-wrap:anywhere; }
+.game .score-ribbon .turn-announcement { position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0;white-space:nowrap; }
+.game.introducing .hotseat,.game.front-end .hotseat {visibility:hidden}
+.game:has(.score-ribbon.snooker-board) .draw-meter {bottom:calc(var(--ribbon-edge) + 98px)}
+.game:has(.replay-bar) .score-ribbon.snooker-board {bottom:auto;top:max(12px,env(safe-area-inset-top))}
+@media(max-width:760px) {
+  .game:not(.front-end):not(.introducing) .hud-score.score-ribbon { width: min(356px, calc(100vw - 170px)); }
+  .score-ribbon .tv-score {min-height:27px}
+  .game .score-ribbon .tv-foot,.score-ribbon .rotation-line {padding:4px 7px;gap:6px}
+  .tv-foot .visit-count,.tv-foot .red-stock {padding-left:6px}
+  .series-score {min-width:43px}
+  .ball-tray {gap:2px}
+  .rack-marble {width:14px}
+  .game .score-ribbon .visit-balls {display:none}
+}
+@media(max-width:620px) and (orientation:portrait) {
+  .game:not(.front-end):not(.introducing) .hud-score.score-ribbon {left:10px;right:10px;top:max(10px,env(safe-area-inset-top));bottom:auto;width:auto;transform:none;}
+  .game:has(.score-ribbon) .venue-bug {top:auto;bottom:max(14px,env(safe-area-inset-bottom));right:auto;left:max(12px,env(safe-area-inset-left));}
+  .game:has(.score-ribbon) .lower-left,.game:has(.score-ribbon) .online-turn {bottom:73px;}
+  .game .hotseat:has(.score-ribbon),.game .online-score-area:has(.score-ribbon) {top:104px;left:12px;}
+  .game .score-ribbon .tv-strap {padding-block:4px}
+  .game .score-ribbon .declared-pocket ~ .rack-inventory .rack-marble.sunk {display:none}
+}
+@media(max-height:480px) and (orientation:landscape) {
+  .game:not(.front-end):not(.introducing) .hud-score.score-ribbon {width:clamp(284px,40vw,390px);bottom:4px}
+  .game:not(.front-end):not(.introducing) .hud-score.pool-board {bottom:auto;top:4px}
+  .game .score-ribbon .tv-strap,.game .score-ribbon .tv-foot,.score-ribbon .rotation-line {min-height:16px;padding-block:2px}
+  .score-ribbon .tv-score {min-height:24px}
+  .game .score-ribbon .hud-side>b {font-size:22px}
+  .game .score-ribbon .visit-balls {display:none}
+}

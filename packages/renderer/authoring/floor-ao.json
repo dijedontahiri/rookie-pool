@@ -1,0 +1,32 @@
+{
+  "club-settee": {
+    "file": "assets/club-settee-floor-ao.png",
+    "meshSha256": "8a3deaa6031a26d968315426254e0b0322c6cf723f7eaf6264b2edb9cfe2b533",
+    "sha256": "2a05db191953cbd8a09a93fb5dd4909fb62142b9ce294035c66d323e02ff2c1e",
+    "bytes": 16114,
+    "widthM": 2.527167,
+    "depthM": 1.537751,
+    "origin": "same floor-centred origin as prop",
+    "pixels": 160,
+    "raysPerTexel": 112,
+    "hemisphereReachM": 1.25,
+    "peakAlpha": 161,
+    "meanAlpha": 38.32,
+    "orientation": "image top toward glTF -Z. Horizontal +X to right."
+  },
+  "club-lounge-chair": {
+    "file": "assets/club-lounge-chair-floor-ao.png",
+    "meshSha256": "723c90d7da69511a34c1392ba1a26389318f020d5990858ec32832505e4a1515",
+    "sha256": "bbc19f5a5769c1ec3ea506e1aad12091acd36d65e304875f9fe33a1ff60a9298",
+    "bytes": 14558,
+    "widthM": 1.728811,
+    "depthM": 1.910352,
+    "origin": "same floor-centred origin as prop",
+    "pixels": 160,
+    "raysPerTexel": 112,
+    "hemisphereReachM": 1.25,
+    "peakAlpha": 163,
+    "meanAlpha": 20.28,
+    "orientation": "image top toward glTF -Z. Horizontal +X to right."
+  }
+}

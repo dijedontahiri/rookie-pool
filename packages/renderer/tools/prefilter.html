@@ -1,0 +1,20 @@
+<!doctype html><html><body><canvas width="64" height="64"></canvas><script type="module">
+import {Engine} from '@babylonjs/core/Engines/engine';
+import {Scene} from '@babylonjs/core/scene';
+import {HDRCubeTexture} from '@babylonjs/core/Materials/Textures/hdrCubeTexture';
+import {CreateEnvTextureAsync} from '@babylonjs/core/Misc/environmentTextureTools';
+import '@babylonjs/core/Engines/Extensions/engine.rawTexture';
+import '@babylonjs/core/Engines/Extensions/engine.cubeTexture';
+import '@babylonjs/core/Engines/Extensions/engine.readTexture';
+import '@babylonjs/core/Engines/Extensions/engine.renderTarget';
+window.bake=async function(url){
+  const engine=new Engine(document.querySelector('canvas'),false);
+  const scene=new Scene(engine);
+  try{
+    const hdr=await new Promise((res,rej)=>{const t=new HDRCubeTexture(url,scene,128,false,true,false,true,()=>res(t),(e)=>rej(Error(e)),true,false);});
+    const bytes=new Uint8Array(await CreateEnvTextureAsync(hdr,{imageType:'image/png'}));
+    let binary='';for(let i=0;i<bytes.length;i+=16384)binary+=String.fromCharCode(...bytes.subarray(i,i+16384));
+    return btoa(binary);
+  }finally{scene.dispose();engine.dispose();}
+};
+</script></body></html>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>club.rookie.snookerpool</string>
+<key>CFBundleName</key><string>ROOKIE27</string>
+<key>CFBundleDisplayName</key><string>ROOKIE27 — Snooker &amp; Pool</string>
+<key>CFBundleExecutable</key><string>ROOKIE</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Club.icns</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.sports-games</string>
+<key>NSLocalNetworkUsageDescription</key><string>Pair a phone on your Wi-Fi to aim and play strokes at this table.</string>
+<key>NSCameraUsageDescription</key><string>Track the square on your paired phone to aim and play a cue stroke.</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/><key>NSExceptionDomains</key><dict><key>localhost</key><dict><key>NSIncludesSubdomains</key><true/><key>NSExceptionAllowsInsecureHTTPLoads</key><true/></dict></dict></dict>
+</dict></plist>

@@ -1,0 +1,55 @@
+{
+  "validator": "Khronos glTF Validator 2.0.0-dev.3.10",
+  "sports": {
+    "pool": {
+      "sha256": "ddaa7a4047379d8030e305780ca4ce31a4e56751a74201554aa737bb29fbbf0e",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1536,
+      "counts": {
+        "UNSUPPORTED_EXTENSION": 2,
+        "BUFFER_VIEW_TARGET_MISSING": 8,
+        "UNUSED_OBJECT": 1513,
+        "NODE_EMPTY": 5,
+        "IMAGE_NPOT_DIMENSIONS": 16
+      },
+      "matched-room": {
+        "shippingFile": "assets/pool-gallery.env",
+        "bytes": 264393,
+        "sha256": "e3506b3acf3a4ca9529f958b264b0c981396a98b613cd9f4aa7c020e3c80ae69",
+        "reproducedFromOriginalStudioHDR": true
+      },
+      "matched-ball": {
+        "shippingFile": "assets/pool-phenolic.env",
+        "bytes": 189033,
+        "sha256": "0653143d24964f2f88f402780b376a1af74a25a4dcc002f34399ffdddb620e94",
+        "reproducedFromOriginalStudioHDR": true
+      }
+    },
+    "snooker": {
+      "sha256": "e34b14535a4421de6db97e4bbdeaffbee3d3e1caf3be7fe6fff2204492f7cb72",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1897,
+      "counts": {
+        "UNSUPPORTED_EXTENSION": 2,
+        "BUFFER_VIEW_TARGET_MISSING": 8,
+        "UNUSED_OBJECT": 1875,
+        "NODE_EMPTY": 5,
+        "IMAGE_NPOT_DIMENSIONS": 15
+      },
+      "matched-room": {
+        "shippingFile": "assets/snooker-gallery.env",
+        "bytes": 266681,
+        "sha256": "eac56ede80cfb4d26747fa04384fa3414cd3a16acc4c30b30bf0acab862c87af",
+        "reproducedFromOriginalStudioHDR": true
+      },
+      "matched-ball": {
+        "shippingFile": "assets/snooker-phenolic.env",
+        "bytes": 188524,
+        "sha256": "cfc25aa7f4bbb1d4086efe475c4f499a51cfeae9a2df1c04de5ca4a1e47a86c8",
+        "reproducedFromOriginalStudioHDR": true
+      }
+    }
+  }
+}

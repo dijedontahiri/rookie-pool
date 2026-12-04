@@ -1,0 +1,116 @@
+.online-score {
+  display: flex;
+  background: rgba(16, 20, 18, 0.88);
+  font-size: 11px;
+  color: #d8dbd3;
+}
+.online-score span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 9px;
+  white-space: nowrap;
+}
+.online-score span[aria-current='true'] {
+  box-shadow: inset 0 -2px #d2b57f;
+}
+.online-score b {
+  font-size: 16px;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+.online-on {
+  font-size: 10px;
+  padding: 5px 9px;
+  background: #121814bc;
+  color: #e4e5dc;
+  text-transform: capitalize;
+}
+.online-turn,
+.online-declarations {
+  position: absolute;
+  z-index: 5;
+  left: var(--edge, 3.5vw);
+  max-width: min(48vw, 560px);
+  text-shadow: 0 1px 6px #000;
+}
+.online-turn {
+  bottom: calc(var(--bottom, 3vh) + 64px);
+  color: white;
+  font-size: 16px;
+}
+.online-turn p {
+  margin: 5px 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.online-choices,
+.online-declarations {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.online-declarations {
+  bottom: calc(var(--bottom, 3vh) + 104px);
+  font-size: 11px;
+  color: #eee;
+}
+.online-declarations:empty {
+  display: none;
+}
+.online-choices {
+  margin-top: 8px;
+}
+.online-declarations > button,
+.online-choices button,
+.online-choice {
+  background: #171c19ed;
+  border: 1px solid #756c55;
+  border-radius: 3px;
+  padding: 6px 9px;
+  color: #f2f1e8;
+  font:
+    600 11px/1.25 Inter,
+    sans-serif;
+}
+.online-declarations > button[aria-pressed='true'] {
+  background: #dfcea5;
+  color: #161916;
+}
+.online-declarations label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.online-choices button:focus-visible,
+.online-declarations :focus-visible {
+  outline: 2px solid #f3d99a;
+  outline-offset: 2px;
+}
+@media (max-width: 660px) {
+  .online-declarations {
+    bottom: calc(var(--bottom, 2vh) + 154px);
+    max-width: 86vw;
+  }
+  .online-turn {
+    bottom: calc(var(--bottom, 2vh) + 128px);
+    max-width: 85vw;
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .online-turn {
+    bottom: 45px;
+  }
+  .online-declarations {
+    bottom: 76px;
+  }
+  .online-turn b {
+    font-size: 12px;
+  }
+  .online-declarations > button,
+  .online-declarations > label {
+    padding: 3px 5px;
+    font-size: 10px;
+  }
+}

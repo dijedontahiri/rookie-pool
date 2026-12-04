@@ -1,0 +1,6 @@
+[
+  {"id":"house","name":"House Standard","wood":"Natural maple","timber":"maple","detail":"Dark stock · aged brass","price":0,"shaft":"#d7b982","body":"#684031","grip":"#342c25","metal":"#b79d65","inlay":"#b29364"},
+  {"id":"meridian","name":"Meridian","wood":"Golden maple","timber":"maple","detail":"Oxblood lacquer · pearl points","price":90,"shaft":"#daba83","body":"#611d28","grip":"#37252c","metal":"#c8a15e","inlay":"#eed4a1"},
+  {"id":"tideline","name":"Tideline","wood":"Pale ash","timber":"ash","detail":"Petrol lacquer · nickel bands","price":180,"shaft":"#dbc8a6","body":"#145458","grip":"#182c33","metal":"#b6c8c6","inlay":"#a4d3cb"},
+  {"id":"nocturne","name":"Nocturne","wood":"Smoked ash","timber":"ash","detail":"Ebony lacquer · copper points","price":280,"shaft":"#bda78d","body":"#342e39","grip":"#21232a","metal":"#cc8d68","inlay":"#d59577"}
+]

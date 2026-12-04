@@ -1,0 +1,120 @@
+/* Match broadcast. A player's frame points abut the central series tally. */
+.game {--score-face:'Barlow Condensed','Arial Narrow',sans-serif;--score-amber:#ffc338}
+.game .match-tally,.game .compact-on,.game .compact-notice,.power-scale {display:none}
+.game.clean-view:not(.front-end):not(.introducing) .hud-score.score-ribbon:not([data-replay]) {
+  --strip-height:clamp(34px,4.37vh,50px);position:fixed;display:block;isolation:isolate;
+  left:50%;right:auto;top:auto;bottom:max(6.4vh,15px,env(safe-area-inset-bottom));
+  transform:translateX(-50%);width:clamp(440px,60.5vw,1140px);min-width:0;max-width:calc(100vw - 120px);
+  height:auto;margin:0;padding:0 0 2px;background:#08090c;color:#fff;border:0;border-radius:2px;
+  box-shadow:0 1px 0 #b9bccc63,0 2px 7px #0008;overflow:visible;font-family:var(--score-face)
+}
+.game.clean-view .score-ribbon:not([data-replay]) :is(.tv-strap,.tv-foot,.turn-cue,.roster-detail,.rotation-line,.broadcast-note){display:none}
+.game.clean-view .score-ribbon:not([data-replay]) .tv-score {
+  display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);min-height:var(--strip-height);
+  background:linear-gradient(#34373b 0%,#1b1d20 48%,#111315 52%,#17191c 100%);border-top:1px solid #adb2b65e
+}
+.game.clean-view .score-ribbon:not([data-replay]) .hud-side {
+  display:flex;align-items:stretch;direction:ltr;gap:0;min-width:0;width:auto;min-height:var(--strip-height);
+  padding:0;box-shadow:none;background:transparent;color:#fff;grid-row:auto
+}
+.game.clean-view .score-ribbon:not([data-replay]) .hud-side.side-B {flex-direction:row-reverse}
+.game.clean-view .score-ribbon:not([data-replay]) .board-player {
+  flex:1;align-items:center;justify-content:flex-start;min-width:0;gap:.45em;padding-inline:.66em;
+  font:600 clamp(18px,1.68vw,32px)/1 var(--score-face);letter-spacing:.025em;text-transform:uppercase;color:#fff
+}
+.game.clean-view .score-ribbon:not([data-replay]) .side-B .board-player {flex-direction:row-reverse;text-align:right}
+.game.clean-view .score-ribbon:not([data-replay]) .board-player>small {display:none}
+.game.clean-view .score-ribbon:not([data-replay]) .hud-side>b {
+  display:grid;place-content:center;align-self:stretch;padding:0 .18em;min-width:clamp(39px,5.05vw,96px);
+  background:linear-gradient(#ffd66a,#ffbc2a 50%,#ec9c10);box-shadow:inset 0 1px #fff1ab,inset 0 -2px #915d09;color:#161718;
+  border:0;font:700 clamp(23px,1.95vw,36px)/1 var(--score-face);font-variant-numeric:tabular-nums;letter-spacing:0
+}
+.game.clean-view .score-ribbon:not([data-replay]) .hud-side.winner>b {background:#ffe58c}
+.game.clean-view .score-ribbon:not([data-replay]) .hud-side .at-table {display:none}
+.game.clean-view .score-ribbon:not([data-replay]) .hud-side.active .at-table {
+  display:block;position:static;order:1;align-self:center;flex:none;width:0;height:0;margin:0 .46em;border:0;
+  border-block:5px solid transparent;border-left:8px solid #f5f6f4
+}
+.game.clean-view .score-ribbon:not([data-replay]) .hud-side>b {order:2}
+.game.clean-view .score-ribbon:not([data-replay]) .side-B.active .at-table {transform:rotate(180deg)}
+.game.clean-view .score-ribbon:not([data-replay]) .series-score {display:flex;align-items:center;min-width:0;padding:0 .62em;background:#151719;box-shadow:inset 0 1px 0 #ffffff22}
+.game.clean-view .score-ribbon:not([data-replay]) .series-score>:not(.match-tally){display:none}
+.game.clean-view .score-ribbon:not([data-replay]) .match-tally {display:flex;align-items:baseline;gap:.52em;white-space:nowrap;color:white}
+.game.clean-view .score-ribbon:not([data-replay]) .match-tally b {font:600 clamp(17px,1.28vw,25px)/1 var(--score-face);font-variant-numeric:tabular-nums}
+.game.clean-view .score-ribbon:not([data-replay]) .match-tally em {color:#d0d2d1;font:600 clamp(12px,1.05vw,18px)/1 var(--score-face)}
+.game.clean-view .score-ribbon:not([data-replay]) .compact-on,.game.clean-view .score-ribbon:not([data-replay]) .compact-notice {
+  display:flex;position:absolute;bottom:100%;left:0;align-items:center;gap:6px;height:20px;
+  background:#191c1ff0;padding:0 10px;color:#f2f2ef;font:600 14px/1 var(--score-face);letter-spacing:.035em
+}
+.compact-on i{width:9px;height:9px;border-radius:50%;background:radial-gradient(at 32% 23%,#fff9,transparent 48%),var(--on-colour);box-shadow:0 0 0 1px #fafafa49}
+.compact-on i[data-group=stripes]{background:linear-gradient(white 21%,#bd8b37 22% 76%,white 77%)}
+.compact-on b {border-left:1px solid #8889;padding-left:7px}
+.game.clean-view .score-ribbon:not([data-replay]) .compact-notice{left:auto;right:0;color:#ffd676}
+.game:not(.clean-view) .score-ribbon :is(.board-player,.hud-side>b,.series-score b,.tv-discipline,.turn-cue){font-family:var(--score-face)}
+.game:not(.clean-view) .score-ribbon .hud-side {background:#202327}
+.game:not(.clean-view) .score-ribbon .hud-side.active {background:#353635;box-shadow:inset 0 -2px #eeb643}
+.game:not(.clean-view) .score-ribbon .hud-side>b {background:#f2b42d;color:#1c1d1f}
+.game:not(.clean-view) .score-ribbon .hud-side.active .at-table {border-left-color:#fff1c3}
+
+.game.clean-view:not(.in-motion) .hud-instrument.playing-stroke {
+  position:fixed;left:auto;top:auto;right:max(3vw,env(safe-area-inset-right));bottom:max(3.2vh,env(safe-area-inset-bottom));
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:56px;height:auto;min-width:0;gap:8px;
+  padding:0;border:0;box-shadow:none;transform:none;filter:none;background:transparent;overflow:visible
+}
+.game.clean-view .playing-stroke .stroke-settings {display:contents}
+.game.clean-view .playing-stroke .stroke-fader {
+  position:fixed;left:max(4.35vw,12px,env(safe-area-inset-left));bottom:18vh;
+  width:44px;height:clamp(110px,64vh,680px);display:grid;justify-items:center;align-items:stretch;margin:0
+}
+.game.clean-view .playing-stroke .power-scale {
+  position:absolute;inset:0 auto;width:clamp(12px,1vw,18px);display:block;box-sizing:content-box;
+  border:2px solid #e6e6de;border-radius:7px;background:#191b20ed;box-shadow:0 1px 5px #0009;overflow:hidden
+}
+.power-scale i {position:absolute;inset:0;background:linear-gradient(to top,#55af59,#9dc84a 40%,#f3cb43 73%,#e7923b 93%,#d06340);
+  clip-path:inset(calc(100% - var(--stroke-level)) 0 0);border-radius:4px}
+.power-scale b {position:absolute;inset:0;background:repeating-linear-gradient(to top,transparent 0 calc(10% - 1px),#080b102c calc(10% - 1px) 10%)}
+.game.clean-view .playing-stroke .stroke-fader input {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;writing-mode:vertical-lr;direction:rtl;cursor:ns-resize;touch-action:none}
+.game.clean-view .playing-stroke .stroke-fader:focus-within .power-scale {outline:2px solid #f6ca67;outline-offset:3px}
+.game.clean-view .playing-stroke .stroke-fader output {
+  position:absolute;left:calc(50% + 12px);bottom:clamp(0px,calc(var(--stroke-level) - 10px),calc(100% - 19px));
+  padding:2px 5px;color:#17191b;background:#f1c459;font:700 15px/1 var(--score-face);font-variant-numeric:tabular-nums
+}
+.stroke-fader output:before{content:'';position:absolute;right:100%;top:3px;border-block:6px solid transparent;border-right:5px solid #f1c459}
+.game.clean-view .playing-stroke .spinball {position:relative;inset:auto;transform:none;flex:none;margin:0;width:clamp(45px,6.4vh,67px);height:clamp(45px,6.4vh,67px);min-height:0;border:4px solid #27292b;border-radius:50%;box-shadow:0 0 0 1px #eeeee1,0 2px 5px #0009;
+  background:radial-gradient(circle at 34% 25%,#fffff5,#e9e5cf 47%,#a8a28d 85%,#6c6559)}
+.game.clean-view .playing-stroke .stroke-readout {display:grid;place-items:center;padding:0;margin:0;border:0}
+.game.clean-view .playing-stroke .stroke-readout label {display:none}
+.game.clean-view .playing-stroke .strike {display:flex;align-items:center;justify-content:center;gap:3px;width:auto;height:30px;min-height:30px;padding:0 6px;
+  border:1px solid #e2dfd164;border-radius:2px;background:#16191bdb;color:#fff;box-shadow:none}
+.game.clean-view .playing-stroke .strike svg {width:16px;height:16px}
+.game.clean-view .playing-stroke .stroke-key{display:block;font:600 12px var(--score-face)}
+.game.clean-view:is(.in-motion,.introducing,.front-end) .playing-stroke,.game:has(.table-picker[open]) .playing-stroke {visibility:hidden;pointer-events:none}
+.game.clean-view .choose-line {font:600 16px var(--score-face);border:0;box-shadow:none;background:transparent;text-shadow:0 1px 3px #000;color:#fff;left:2.7vw;bottom:2.6vh}
+.game.clean-view .choose-line svg {color:#fff}
+html[data-large-score] .game.clean-view .hud-score.score-ribbon:not([data-replay]) {--strip-height:49px;width:clamp(560px,66vw,1250px)}
+html[data-large-score] .game.clean-view .score-ribbon:not([data-replay]) .board-player {font-size:clamp(22px,1.9vw,31px)}
+html[data-large-score] .game.clean-view .score-ribbon:not([data-replay]) .hud-side>b {font-size:clamp(29px,2.3vw,38px)}
+@media (max-width:690px){
+ .game.clean-view:not(.front-end):not(.introducing) .hud-score.score-ribbon:not([data-replay]) {--strip-height:33px;top:auto;bottom:max(12px,env(safe-area-inset-bottom));width:calc(100vw - 22px);max-width:calc(100vw - 22px)}
+ .game.clean-view .score-ribbon:not([data-replay]) :is(.compact-on,.compact-notice){top:auto;bottom:100%;height:18px}
+ .game.clean-view .score-ribbon:not([data-replay]) .board-player{padding-inline:.42em}
+ .game.clean-view .score-ribbon:not([data-replay]) .series-score {padding:0 .27em}
+ .game.clean-view .score-ribbon:not([data-replay]) .match-tally{gap:.23em}
+ .game.clean-view .playing-stroke .stroke-fader {left:4px}
+ .game.clean-view .choose-line {bottom:calc(67px + env(safe-area-inset-bottom));left:10px}
+ .game.clean-view:not(.in-motion) .hud-instrument.playing-stroke {bottom:calc(73px + env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right))}
+ .game.clean-view .playing-stroke .stroke-fader {bottom:max(19vh,125px);height:clamp(135px,30vh,270px)}
+ .game.clean-view:has(.score-ribbon) .venue-bug {
+   left:auto;bottom:auto;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right))
+ }
+}
+@media (pointer:coarse){
+ .game.clean-view .playing-stroke .strike,.game .choose-line {min-height:44px;min-width:44px}
+ .game.clean-view .playing-stroke .stroke-key,.game.clean-view .choose-line kbd {display:none}
+ .game.clean-view .playing-stroke .strike b {display:block;font:600 15px var(--score-face)}
+}
+@media (max-height:485px) and (orientation:landscape){
+ .game.clean-view:not(.front-end):not(.introducing) .hud-score.score-ribbon:not([data-replay]) {--strip-height:28px;top:auto;bottom:6px;width:54vw;max-width:calc(100vw - 210px)}
+ .game.clean-view .score-ribbon:not([data-replay]) :is(.compact-on,.compact-notice){top:auto;bottom:100%;height:16px}
+ .game.clean-view .playing-stroke .stroke-fader {height:31vh;bottom:17vh}
+}

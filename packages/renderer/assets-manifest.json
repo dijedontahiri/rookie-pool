@@ -1,0 +1,980 @@
+{
+  "venue": "ROOKIE Club, Foundry Hall and Meridian Arena",
+  "engine": "@babylonjs/core 9.37.1",
+  "shipped": [
+    {
+      "file": "assets/walnut.jpg",
+      "bytes": 139569,
+      "sha256": "632406094019e013271612692dbc88ea698d09bb2d430807f52232560cfa1659",
+      "source": "https://polyhaven.com/a/dark_wood",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "dark_wood_diff_1k.jpg",
+      "sourceMD5": "47fa883f1bb33acc5711245f64b75975",
+      "processing": "Edited to 768px JPEG, tinted and clear-coated in the material."
+    },
+    {
+      "file": "assets/leather-normal.jpg",
+      "bytes": 77231,
+      "sha256": "18a9c81d26ec808bfb704c9475ec5faad1ae1d28713617fdfb19d413c2dcd207",
+      "source": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "brown_leather_nor_gl_1k.jpg",
+      "sourceMD5": "b63ae0121a415c23d74eed0b07fc6065",
+      "processing": "Edited to 512px normal texture for pocket leather."
+    },
+    {
+      "file": "assets/walnut-normal.jpg",
+      "bytes": 3006,
+      "sha256": "97fc8277e9f43385115ce09b052d7c0183b1e22398bf53b18f3704b9f0aff74c",
+      "source": "https://polyhaven.com/a/dark_wood",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "dark_wood_nor_gl_1k.jpg",
+      "sourceMD5": "ca74ffa4c1b7ff5afe7316bbfa87f9a0",
+      "processing": "512px downsample, linear OpenGL normal map. Shallow grain relief beneath the clear-coated table rails and apron."
+    },
+    {
+      "file": "assets/areaLightsLTC.bin",
+      "bytes": 65536,
+      "sha256": "44d531d71dc6aa7b0192a1d9f8270c3b0f1e74ea0c95df1bdd587ec37db70891",
+      "source": "https://assets.babylonjs.com/core/areaLights/areaLightsLTC.bin",
+      "usage": "Babylon rectangular-light lookup table, bundled for offline lighting.",
+      "attribution": "See packages/renderer/AREA_LIGHT_LICENSE.txt."
+    },
+    {
+      "file": "assets/oak-parquet.jpg",
+      "bytes": 100548,
+      "sha256": "24fef72669adb16bffd0e830c9724a2a015dadc177e4ce6f8f926d9188b7e73c",
+      "source": "https://polyhaven.com/a/herringbone_parquet",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "herringbone_parquet_diff_1k.jpg",
+      "sourceMD5": "dae9d3dd6d8a2c2e387da22fd8228265",
+      "processing": "Downsampled photographic architectural material for the modeled club."
+    },
+    {
+      "file": "assets/lime-plaster.jpg",
+      "bytes": 3545,
+      "sha256": "3a4c57af9d15b0e46d6411315ebc8d116bb4b09751a8da2a32b79a27bfeba4ca",
+      "source": "https://polyhaven.com/a/plastered_wall_04",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "plastered_wall_04_diff_1k.jpg",
+      "sourceMD5": "3a45e9e3ff0c6aa179371dff02bded1f",
+      "processing": "Downsampled photographic architectural material for the modeled club."
+    },
+    {
+      "file": "assets/plaster-normal.jpg",
+      "bytes": 1624,
+      "sha256": "1c1bc7b764ae8328ffe0ae772d1c25b6cacff0eff68f4a6c57a29e5bde831e0b",
+      "source": "https://polyhaven.com/a/plastered_wall_04",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "plastered_wall_04_nor_gl_1k.jpg",
+      "sourceMD5": "f18e649235bb688732fb0ef1d61a5286",
+      "processing": "Downsampled photographic architectural material for the modeled club."
+    },
+    {
+      "bytes": 450608,
+      "sha256": "723c90d7da69511a34c1392ba1a26389318f020d5990858ec32832505e4a1515",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "triangles": 4500,
+      "processing": "Blender 4.5.14; metric floor-centering, 768px color, 512px tangent normal and AO/roughness/metalness; lounge chair decimated to 4,500 triangles; settee preserves original scanned topology. Neutral low-albedo settee leather is lifted toward olive-charcoal; chair dielectric roughness is raised, preserving the metallic foot.",
+      "file": "assets/club-lounge-chair.glb",
+      "source": "https://polyhaven.com/a/mid_century_lounge_chair",
+      "reference": "authoring/venue-props.json"
+    },
+    {
+      "file": "assets/club-lounge-chair-floor-ao.png",
+      "source": "https://polyhaven.com/a/mid_century_lounge_chair",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "processing": "Blender floor contact occlusion bake of this specific room furnishing.",
+      "recipe": "authoring/floor_ao.py",
+      "reference": "authoring/floor-ao.json",
+      "bytes": 14558,
+      "sha256": "bbc19f5a5769c1ec3ea506e1aad12091acd36d65e304875f9fe33a1ff60a9298"
+    },
+    {
+      "bytes": 281908,
+      "sha256": "8a3deaa6031a26d968315426254e0b0322c6cf723f7eaf6264b2edb9cfe2b533",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "triangles": 2728,
+      "processing": "Blender 4.5.14; metric floor-centering, 768px color, 512px tangent normal and AO/roughness/metalness; lounge chair decimated to 4,500 triangles; settee preserves original scanned topology. Neutral low-albedo settee leather is lifted toward olive-charcoal; chair dielectric roughness is raised, preserving the metallic foot.",
+      "file": "assets/club-settee.glb",
+      "source": "https://polyhaven.com/a/sofa_02",
+      "reference": "authoring/venue-props.json"
+    },
+    {
+      "file": "assets/club-settee-floor-ao.png",
+      "source": "https://polyhaven.com/a/sofa_02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "processing": "Blender floor contact occlusion bake of this specific room furnishing.",
+      "recipe": "authoring/floor_ao.py",
+      "reference": "authoring/floor-ao.json",
+      "bytes": 16114,
+      "sha256": "2a05db191953cbd8a09a93fb5dd4909fb62142b9ce294035c66d323e02ff2c1e"
+    },
+    {
+      "file": "assets/venue-pool-cloth-ambient.png",
+      "source": "Original editable ROOKIE Club 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the cloth receiver of the pool profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 45628,
+      "sha256": "4d0267e08fd3b7d42458050eb5d24415e714d41280eeb2a17da72750278f4905"
+    },
+    {
+      "file": "assets/venue-pool-floor-ambient.png",
+      "source": "Original editable ROOKIE Club 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the floor receiver of the pool profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 160241,
+      "sha256": "61e0e0e134dab060b8b20180562eb56e4f4a2c6af876a8b253a05a518dd42314"
+    },
+    {
+      "file": "assets/venue-snooker-cloth-ambient.png",
+      "source": "Original editable ROOKIE Club 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the cloth receiver of the snooker profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 45212,
+      "sha256": "dcfc69a114dbee1c930446c34b6da7b327e96a605a69658219f53b744c298f3d"
+    },
+    {
+      "file": "assets/venue-snooker-floor-ambient.png",
+      "source": "Original editable ROOKIE Club 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the floor receiver of the snooker profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 157774,
+      "sha256": "e03f2c3a2f24e32e39dc2d111348a285b7df8ec4304b8b350612a2646899b0ae"
+    },
+    {
+      "file": "assets/pool-gallery.env",
+      "bytes": 264393,
+      "sha256": "e3506b3acf3a4ca9529f958b264b0c981396a98b613cd9f4aa7c020e3c80ae69",
+      "source": "Original ROOKIE Club Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "67% energy-matched Cycles gallery radiance, 33% calibrated studio illumination. Babylon radiance cube with a filtered mip chain."
+    },
+    {
+      "file": "assets/pool-phenolic.env",
+      "bytes": 189033,
+      "sha256": "0653143d24964f2f88f402780b376a1af74a25a4dcc002f34399ffdddb620e94",
+      "source": "Original ROOKIE Club Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "92% energy-matched table-height Cycles radiance, 8% calibrated studio illumination, with cloth return on the lower hemisphere. The lower hemisphere is reprojected from the 180 mm capture height to the ball centre before Babylon filters the mip chain.",
+      "clothReprojection": "authoring/cloth_reflection.py"
+    },
+    {
+      "file": "assets/snooker-gallery.env",
+      "bytes": 266681,
+      "sha256": "eac56ede80cfb4d26747fa04384fa3414cd3a16acc4c30b30bf0acab862c87af",
+      "source": "Original ROOKIE Club Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "67% energy-matched Cycles gallery radiance, 33% calibrated studio illumination. Babylon radiance cube with a filtered mip chain."
+    },
+    {
+      "file": "assets/snooker-phenolic.env",
+      "bytes": 188524,
+      "sha256": "cfc25aa7f4bbb1d4086efe475c4f499a51cfeae9a2df1c04de5ca4a1e47a86c8",
+      "source": "Original ROOKIE Club Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "92% energy-matched table-height Cycles radiance, 8% calibrated studio illumination, with cloth return on the lower hemisphere. The lower hemisphere is reprojected from the 180 mm capture height to the ball centre before Babylon filters the mip chain.",
+      "clothReprojection": "authoring/cloth_reflection.py"
+    },
+    {
+      "file": "assets/club-courtyard.webp",
+      "bytes": 680072,
+      "sha256": "1c0e22cd579bc87302049d659f3aead7bde9b017faf86d35ad094543179beb10",
+      "source": "https://polyhaven.com/a/cambridge",
+      "author": "Andreas Mischok",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "cambridge.jpg",
+      "sourceMD5": "69e15e2fb34846822be0d3bd41cba40e",
+      "processing": "4096 by 2048 equirectangular WebP, quality 83. Lanczos downsample, gamma 1.09, saturation 0.87, contrast 0.96, brightness +0.03. Distant courtyard seen beyond modeled glazing, terrace and ironwork."
+    },
+    {
+      "file": "assets/foundry-brick-color.webp",
+      "bytes": 357030,
+      "sha256": "e028ec38afba782c0ae6e439af3cfd90c42da239d7d4429e84fafef2390b0485",
+      "source": "https://polyhaven.com/a/factory_brick",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_diff_1k.jpg",
+      "sourceMD5": "bc502c7667ac15f641c57e18bd725cce",
+      "processing": "1024px WebP. Diffuse map, 1.5 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/foundry-brick-normal.webp",
+      "bytes": 425240,
+      "sha256": "58efad28acb610098c6c308b33ff2b6eeb7d07dee064b00008404682590f703c",
+      "source": "https://polyhaven.com/a/factory_brick",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_nor_gl_1k.jpg",
+      "sourceMD5": "fba45dbffac876040ceadfcf82207f68",
+      "processing": "1024px WebP. nor_gl map, 1.5 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/foundry-brick-orm.webp",
+      "bytes": 444660,
+      "sha256": "c90136423d7f4718b819c48d97b4e991a17bc5df51721fe88f2508518af5052b",
+      "source": "https://polyhaven.com/a/factory_brick",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_arm_1k.jpg",
+      "sourceMD5": "f98cb23c571e2991144f6cfe1e22c983",
+      "processing": "1024px WebP. arm map, 1.5 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/foundry-slab-color.webp",
+      "bytes": 65316,
+      "sha256": "0270ec376b5314e749767b69938fcad67268c952389a3c731a93d33273659b90",
+      "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_diff_1k.jpg",
+      "sourceMD5": "e35597cca586150b1ab2aa9a331a39c5",
+      "processing": "1024px WebP. Diffuse map, 3.0 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/foundry-slab-normal.webp",
+      "bytes": 34876,
+      "sha256": "148bd8c2624ac6f44c3d0caf2a1413436fd0f685828ff76624d58a1466f11270",
+      "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_nor_gl_1k.jpg",
+      "sourceMD5": "9de6626758f8793b71182b892c110827",
+      "processing": "768px WebP. nor_gl map, 3.0 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/foundry-slab-orm.webp",
+      "bytes": 76454,
+      "sha256": "d1d8128e13df3d350bd5cb3825380881606b1aeac0216f17fbc6a900dfb6a6a1",
+      "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_arm_1k.jpg",
+      "sourceMD5": "8174fe8a5c982edef079c3c3775e5377",
+      "processing": "768px WebP. arm map, 3.0 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/arena-wool-color.webp",
+      "bytes": 270748,
+      "sha256": "c729e5b87b6de3a8c32c7e9e241e12b0d7c652371c66ea2c8b88f96fa76cbb10",
+      "source": "https://polyhaven.com/a/poly_wool_herringbone",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_diff_1k.jpg",
+      "sourceMD5": "5c0981092ba0129d5951720ea23d50c2",
+      "processing": "1024px WebP. Diffuse map, 0.2701 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/arena-wool-normal.webp",
+      "bytes": 203506,
+      "sha256": "f8d545570fce9de78698cf10999ddf10b605569f263c30e5925b4325a4533edc",
+      "source": "https://polyhaven.com/a/poly_wool_herringbone",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_nor_gl_1k.jpg",
+      "sourceMD5": "a6371d03b033a1c20e1c2758136ac757",
+      "processing": "768px WebP. nor_gl map, 0.2701 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/arena-wool-orm.webp",
+      "bytes": 240096,
+      "sha256": "b85edb0916d30593adbb9dde85e3fac189eb3d71ae43f20b94d6e011a7c64b4f",
+      "source": "https://polyhaven.com/a/poly_wool_herringbone",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_arm_1k.jpg",
+      "sourceMD5": "30cb990f0569e90c5e7e7ef81f0e3b6f",
+      "processing": "768px WebP. arm map, 0.2701 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/club-parquet-normal.webp",
+      "bytes": 10866,
+      "sha256": "5498bd0fc83a2ea4f4b2917bb027810b46068697715af7b82fe6cfe990cb9b95",
+      "source": "https://polyhaven.com/a/herringbone_parquet",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_nor_gl_1k.jpg",
+      "sourceMD5": "c0a64eb61ea44add715c6fe29b958adf",
+      "processing": "768px WebP. nor_gl map, 3.4 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/club-parquet-orm.webp",
+      "bytes": 15658,
+      "sha256": "0a910288bc4fc0e55cf4eaf07b3460ec81ccac744c7cd1c6e80e94db95066e60",
+      "source": "https://polyhaven.com/a/herringbone_parquet",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_arm_1k.jpg",
+      "sourceMD5": "0c5a18f599282509ae37e2f0bcc4e492",
+      "processing": "768px WebP. Satin varnish, green roughness = round(100 + 0.49 × source green). AO and metalness channels retained. Physical repeat 3.4 m."
+    },
+    {
+      "file": "assets/club-plaster-orm.webp",
+      "bytes": 5796,
+      "sha256": "501db90c9a18f9f9008b0c54fbf06b7348383035b038a21f001039cdc7699678",
+      "source": "https://polyhaven.com/a/plastered_wall_04",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_04/plastered_wall_04_arm_1k.jpg",
+      "sourceMD5": "4d3c55b7cbb32cce818af5b2a1f18ffa",
+      "processing": "768px WebP. arm map, 3.2 m physical repeat. Source and encoding settings in authoring/venue-surfaces.json."
+    },
+    {
+      "file": "assets/foundry-yard.webp",
+      "bytes": 693158,
+      "sha256": "031a68c9b2eaf25fa959c481cfa58ae72a64c825d326d15159c9db468aa8f724",
+      "source": "https://polyhaven.com/a/overcast_industrial_courtyard",
+      "sourceMD5": "4aa9b40a1b77025a9bcc0220959341c4",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "processing": "3072 × 1536, contrast 0.94, brightness +0.035, saturation 0.84, WebP quality 84."
+    },
+    {
+      "file": "assets/foundry-pool-gallery.env",
+      "bytes": 279188,
+      "sha256": "756420e7e1e5e7e3b0a485ea36043dfde7b4b095b2b8f8c89327b523318481c6",
+      "source": "Original Foundry Hall Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "67% energy-matched Cycles gallery radiance, 33% calibrated studio illumination. Babylon radiance cube with a filtered mip chain."
+    },
+    {
+      "file": "assets/foundry-pool-phenolic.env",
+      "bytes": 213368,
+      "sha256": "15fbc301c8328dddf08571b7fe05ac9ba7009f58666848dadd2668a337381c00",
+      "source": "Original Foundry Hall Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "92% energy-matched table-height Cycles radiance, 8% calibrated studio illumination, with cloth return on the lower hemisphere. The lower hemisphere is reprojected from the 180 mm capture height to the ball centre before Babylon filters the mip chain.",
+      "clothReprojection": "authoring/cloth_reflection.py"
+    },
+    {
+      "file": "assets/foundry-venue-pool-floor-ambient.png",
+      "source": "Original editable Foundry Hall 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the floor receiver of the pool profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 163136,
+      "sha256": "6d1d2c8fea6e7594f5f9da5ae7bb7006de5ac2ab7590b88bb4ebcd17daef9bfa"
+    },
+    {
+      "file": "assets/foundry-venue-pool-cloth-ambient.png",
+      "source": "Original editable Foundry Hall 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the cloth receiver of the pool profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 43438,
+      "sha256": "a41b629a1128ef28c11c9248654ecc8ff5a32ccd5ecb345f7ec05861c50b9f09"
+    },
+    {
+      "file": "assets/foundry-snooker-gallery.env",
+      "bytes": 280518,
+      "sha256": "b97a167b274da404d71807d85b4d732acf0f54cf613b21537be407475f332f76",
+      "source": "Original Foundry Hall Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "67% energy-matched Cycles gallery radiance, 33% calibrated studio illumination. Babylon radiance cube with a filtered mip chain."
+    },
+    {
+      "file": "assets/foundry-snooker-phenolic.env",
+      "bytes": 207563,
+      "sha256": "d1d8fdb1f21aec80950cb95d133e60cfed928a47f182de9eca67634f82f8f5d6",
+      "source": "Original Foundry Hall Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "92% energy-matched table-height Cycles radiance, 8% calibrated studio illumination, with cloth return on the lower hemisphere. The lower hemisphere is reprojected from the 180 mm capture height to the ball centre before Babylon filters the mip chain.",
+      "clothReprojection": "authoring/cloth_reflection.py"
+    },
+    {
+      "file": "assets/foundry-venue-snooker-floor-ambient.png",
+      "source": "Original editable Foundry Hall 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the floor receiver of the snooker profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 162245,
+      "sha256": "ce6e5fa9d986e4c7535f5f84b1541d3e14c442ecd7f2f58e75e2352052f171e6"
+    },
+    {
+      "file": "assets/foundry-venue-snooker-cloth-ambient.png",
+      "source": "Original editable Foundry Hall 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the cloth receiver of the snooker profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 33916,
+      "sha256": "6793caf7b64acf2333bfd6ad55a93379f1c7d6bde4042d408e280377668b434a"
+    },
+    {
+      "file": "assets/arena-pool-gallery.env",
+      "bytes": 272764,
+      "sha256": "48fd679a3a9324575a3a4fa2bf8b507df097eb415ff96dc06f828643a1ce23f3",
+      "source": "Original Meridian Arena Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "67% energy-matched Cycles gallery radiance, 33% calibrated studio illumination. Babylon radiance cube with a filtered mip chain."
+    },
+    {
+      "file": "assets/arena-pool-phenolic.env",
+      "bytes": 195635,
+      "sha256": "4daf7944a8e3e31b5e0731dab6536cf1193599d605f77987bf333b0781b7350c",
+      "source": "Original Meridian Arena Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "92% energy-matched table-height Cycles radiance, 8% calibrated studio illumination, with cloth return on the lower hemisphere. The lower hemisphere is reprojected from the 180 mm capture height to the ball centre before Babylon filters the mip chain.",
+      "clothReprojection": "authoring/cloth_reflection.py"
+    },
+    {
+      "file": "assets/arena-venue-pool-floor-ambient.png",
+      "source": "Original editable Meridian Arena 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the floor receiver of the pool profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 132712,
+      "sha256": "f6caa92a53cee26336486b243849ebf10247d154b0d8cd9f50bd7aa9b8e849a6"
+    },
+    {
+      "file": "assets/arena-venue-pool-cloth-ambient.png",
+      "source": "Original editable Meridian Arena 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the cloth receiver of the pool profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 42788,
+      "sha256": "f4ccfdd886d31deede45cb298708d0faa982ea76458f3da9f83d4b452b9dd542"
+    },
+    {
+      "file": "assets/arena-snooker-gallery.env",
+      "bytes": 275678,
+      "sha256": "e7d1858002fc784d02a74c04843537c865f7b5428683f6982138d23f7be94137",
+      "source": "Original Meridian Arena Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "67% energy-matched Cycles gallery radiance, 33% calibrated studio illumination. Babylon radiance cube with a filtered mip chain."
+    },
+    {
+      "file": "assets/arena-snooker-phenolic.env",
+      "bytes": 187534,
+      "sha256": "14507cd64e6a265c096a985a9d67ddd8404643b8ea50797180197be641e3177b",
+      "source": "Original Meridian Arena Blender Cycles scene and CC0 Studio Small 08 HDR",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_08",
+      "sourceLicense": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "recipe": "authoring/mix_probes.py",
+      "prefilter": "tools/prefilter.mjs",
+      "processing": "92% energy-matched table-height Cycles radiance, 8% calibrated studio illumination, with cloth return on the lower hemisphere. The lower hemisphere is reprojected from the 180 mm capture height to the ball centre before Babylon filters the mip chain.",
+      "clothReprojection": "authoring/cloth_reflection.py"
+    },
+    {
+      "file": "assets/arena-venue-snooker-floor-ambient.png",
+      "source": "Original editable Meridian Arena 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the floor receiver of the snooker profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 133880,
+      "sha256": "84e8906e64a0f10169e1e93a06567a989838be349fbf05f4a602ddf347a58677"
+    },
+    {
+      "file": "assets/arena-venue-snooker-cloth-ambient.png",
+      "source": "Original editable Meridian Arena 3D scene",
+      "processing": "Blender Cycles indirect diffuse and ambient occlusion baked for the cloth receiver of the snooker profile.",
+      "recipe": "authoring/bake_surfaces.py",
+      "bytes": 34978,
+      "sha256": "17d437c795bf6117fccb7777b4a3b3953a24cb4548630e312f2c2f4ed0e64e7a"
+    },
+    {
+      "file": "assets/walnut-veneer-color.webp",
+      "bytes": 70256,
+      "sha256": "be80fce8a05cb7a326d9ce88f5a068ef2547a7ad62a4204fa30b3166dcf0de06",
+      "source": "https://polyhaven.com/a/walnut_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "walnut_veneer_diff_1k.jpg",
+      "sourceMD5": "70e160b3d44d414728a2fb4194fde2a6",
+      "processing": "Original 1k scan, cwebp quality 88. Physical-scale UVs and finish in Babylon."
+    },
+    {
+      "file": "assets/walnut-veneer-normal.webp",
+      "bytes": 31718,
+      "sha256": "fdd5c9ade1a84ec6153e894e349d9881961e7e470e91ec6199340a1429b46d2c",
+      "source": "https://polyhaven.com/a/walnut_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "walnut_veneer_nor_gl_1k.jpg",
+      "sourceMD5": "fc0df784c71c1cff9d80d4a6de0b2ab4",
+      "processing": "Original 1k scan, cwebp quality 88. Physical-scale UVs and finish in Babylon."
+    },
+    {
+      "file": "assets/walnut-veneer-orm.webp",
+      "bytes": 85818,
+      "sha256": "33282cd7632cebfcdd5e4ec8996627a65aa3a999ba469ac6c03747895bb0d55f",
+      "source": "https://polyhaven.com/a/walnut_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "walnut_veneer_arm_1k.jpg",
+      "sourceMD5": "7db3474a1d0d1ed15e0cc349541ac1e3",
+      "processing": "Original 1k scan, cwebp quality 88. Physical-scale UVs and finish in Babylon."
+    },
+    {
+      "file": "assets/grey-oak-veneer-01-color.webp",
+      "bytes": 110284,
+      "sha256": "51c5c17b23dd8850ec1a43fe058250895fc008d8e7e08de820b90831483524d9",
+      "source": "https://polyhaven.com/a/grey_oak_veneer_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "grey_oak_veneer_01_diff_1k.jpg",
+      "sourceMD5": "44a105ee58d00b271ce3f11b6e1d298a",
+      "processing": "Original 1k scan, cwebp quality 88. Physical-scale UVs and finish in Babylon."
+    },
+    {
+      "file": "assets/grey-oak-veneer-01-normal.webp",
+      "bytes": 6188,
+      "sha256": "111a7e1abb536ac59e90b169eab6f336b989f9d12868103ca84545e71c821165",
+      "source": "https://polyhaven.com/a/grey_oak_veneer_01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "grey_oak_veneer_01_nor_gl_1k.jpg",
+      "sourceMD5": "eff86f2f240d70f08f099dc6b9d4faec",
+      "processing": "Original 1k scan, cwebp quality 88. Physical-scale UVs and finish in Babylon."
+    },
+    {
+      "file": "assets/white-maple-veneer-color.webp",
+      "bytes": 48342,
+      "sha256": "2af7dff8df90a8932de433489947029119213a16925f3f618d4c658047b14aa8",
+      "source": "https://polyhaven.com/a/white_maple_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "white_maple_veneer_diff_1k.jpg",
+      "sourceMD5": "33f613aa2b8f215f390e897165948b9c",
+      "processing": "Original 1k scan, cwebp quality 88. Physical-scale UVs and finish in Babylon."
+    },
+    {
+      "file": "assets/ash-veneer-color.webp",
+      "bytes": 114134,
+      "sha256": "44207f9efc7e4e5a7dbf7ca0e9aa678f3b998fcf0555f5e1c566e1b730993a4f",
+      "source": "https://polyhaven.com/a/ash_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "ash_veneer_diff_1k.jpg",
+      "sourceMD5": "5be48b4be87620998cfaee5a4281169d",
+      "processing": "Original 1k scan, cwebp quality 88. Physical-scale UVs and finish in Babylon."
+    },
+    {
+      "file": "assets/waldorf-billiard-room-1902.webp",
+      "bytes": 112542,
+      "sha256": "bb3b931f0d4db9caddf561ecf31bf3aaf6782eb5d93fed544e0f30de110ebb3f",
+      "source": "https://www.loc.gov/item/2007682412/",
+      "sourceFile": "3a42050r.jpg",
+      "license": "Public domain in the United States, published circa 1902",
+      "licenseUrl": "https://www.loc.gov/item/2007682412/",
+      "processing": "Original photograph in the Library of Congress Prints and Photographs Division. Encoded as WebP for a mounted club print."
+    },
+    {
+      "file": "assets/caban-normal.webp",
+      "bytes": 80634,
+      "sha256": "a4f317ace050755257eeeeca64b0f74090b32687fcade580265f19399694e88a",
+      "source": "https://polyhaven.com/a/caban",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "caban_nor_gl_1k.jpg",
+      "sourceMD5": "d49000ceacc82e0a9626b304924bf482",
+      "processing": "Original 1k scan, cwebp quality 88. Physical-scale UVs and finish in Babylon."
+    },
+    {
+      "file": "assets/brown-leather-color.webp",
+      "bytes": 35186,
+      "sha256": "28f8bc9f6fd56d0df8f12ef2c404e38a2bd8afc6d30ccbf1c0ed38f51fad5f65",
+      "source": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "brown_leather_albedo_1k.jpg",
+      "sourceMD5": "080b3bf1372766ff2c7ff121ed07b5e8",
+      "processing": "Downsampled to 512 pixels and encoded with cwebp quality 84. Scaled to a pocket facing in the renderer."
+    },
+    {
+      "file": "assets/snooker-pocket-hide.webp",
+      "bytes": 43718,
+      "sha256": "25b0794b0da2f4b1fcd8d0dcb21a1520170bc957db119469b8e4a44c5f495b56",
+      "source": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "brown_leather_albedo_1k.jpg",
+      "sourceMD5": "080b3bf1372766ff2c7ff121ed07b5e8",
+      "processing": "Recolour the original leather luminance to pale vegetable-tanned hide in authoring/tan_leather.py. The original measured surface normal and roughness are retained."
+    },
+    {
+      "file": "assets/brown-leather-orm.webp",
+      "bytes": 73262,
+      "sha256": "0e05c0b6e95230eccd971b804326f382b2bff9e8d5398b01b98685566a5e061f",
+      "source": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "brown_leather_arm_1k.jpg",
+      "sourceMD5": "40778465932d0a0816a9fbdab00e2a5d",
+      "processing": "Downsampled to 512 pixels, roughness adjusted for waxed leather and encoded with cwebp quality 85."
+    },
+    {
+      "file": "assets/club-pool-wall-visibility.png",
+      "source": "Original furnished Velvet Club Blender scene",
+      "recipe": "authoring/wall_visibility.py",
+      "processing": "Four wall elevations, 32 cosine-weighted rays per texel and visibility to three physical window openings.",
+      "resolution": [
+        492,
+        252
+      ],
+      "bytes": 53002,
+      "sha256": "e97c584f58cc7902692ff1fe6fadb94d7dd2f9a47a7d7ff54fe58fab8fa99d34"
+    },
+    {
+      "file": "assets/club-snooker-wall-visibility.png",
+      "source": "Original furnished Velvet Club Blender scene",
+      "recipe": "authoring/wall_visibility.py",
+      "processing": "Four wall elevations, 32 cosine-weighted rays per texel and visibility to three physical window openings.",
+      "resolution": [
+        492,
+        252
+      ],
+      "bytes": 50240,
+      "sha256": "6f87f6e24eb9267a7c97fd9c5d7f71ec210ac19d06f159c6552676776dcc77c3"
+    },
+    {
+      "file": "assets/worsted-wool.webp",
+      "source": "https://polyhaven.com/a/caban",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "caban_diff_1k.jpg",
+      "sourceMD5": "4b9ff6f1c315df49e04b24ea5ad73975",
+      "recipe": "authoring/mill-cloth.mjs",
+      "processing": "Photographed wool, normalized luminance in linear light. 768 px WebP modulated by each table’s cloth dye and direction of nap.",
+      "bytes": 127548,
+      "sha256": "6234640c6d25ffc78c2ed96847dc66a2671e5fe523eccfb22ec8e445e426c7e6"
+    },
+    {
+      "file": "assets/pool-pocket-light.json",
+      "source": "Original editable ROOKIE Club pool table and light rig",
+      "recipe": "authoring/bake_pocket_light.py",
+      "processing": "48 cosine-weighted sky rays and 48 area-weighted samples of the selected venue fixtures, baked at each of 50,004 positions around the two physical pocket profiles.",
+      "bytes": 66916,
+      "sha256": "f101ceb830a350f03e8be79c1db76b9ed1b70f4e36958776ac7d8e3d25c1e92d"
+    },
+    {
+      "file": "assets/snooker-pocket-light.json",
+      "source": "Original editable ROOKIE Club snooker table and light rig",
+      "recipe": "authoring/bake_pocket_light.py",
+      "processing": "48 cosine-weighted sky rays and 48 area-weighted samples of the selected venue fixtures, baked at each of 50,004 positions around the two physical pocket profiles.",
+      "bytes": 66916,
+      "sha256": "3e502f79b81a26efa1ec353368ab5033a306882851399055f53bb7b3174d71cb",
+      "meshExport": "authoring/pocket-mesh.mjs"
+    },
+    {
+      "file": "assets/championship-nap.webp",
+      "source": "https://polyhaven.com/a/caban",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "caban_diff_1k.jpg",
+      "sourceMD5": "4b9ff6f1c315df49e04b24ea5ad73975",
+      "recipe": "authoring/brush-nap.mjs",
+      "processing": "Directional luminance of dressed green baize before dye.",
+      "bytes": 44670,
+      "sha256": "07cdc839fa889e658fd15a47ea76777c3f7f910539d57f5ddf7d1eee51994e4a",
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "file": "assets/championship-nap-normal.webp",
+      "source": "https://polyhaven.com/a/caban",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "caban_diff_1k.jpg",
+      "sourceMD5": "4b9ff6f1c315df49e04b24ea5ad73975",
+      "recipe": "authoring/brush-nap.mjs",
+      "processing": "Tangent normals from the same wrapped fibre relief.",
+      "bytes": 108858,
+      "sha256": "5fd69ab8853d02db400cc35194d6dbb96675d7df488debe90221a923747716a2",
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "file": "assets/ash-cue-normal.webp",
+      "bytes": 107202,
+      "sha256": "4615688ac08026cde763aa860a8850252c754520acaed696934f7121f8518b16",
+      "source": "https://polyhaven.com/a/ash_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "ash_veneer_diff_1k.jpg",
+      "sourceMD5": "5be48b4be87620998cfaee5a4281169d",
+      "processing": "Derived from the licensed veneer scan with authoring/shaft_finish.py. The finish tracks the shaft grain in the same UV space as its albedo."
+    },
+    {
+      "file": "assets/ash-cue-orm.webp",
+      "bytes": 10332,
+      "sha256": "161b2a63b4a2ef2d8932e8e884b2004fcd447acbcd77374a09259664544d8dbe",
+      "source": "https://polyhaven.com/a/ash_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "ash_veneer_diff_1k.jpg",
+      "sourceMD5": "5be48b4be87620998cfaee5a4281169d",
+      "processing": "Derived from the licensed veneer scan with authoring/shaft_finish.py. The finish tracks the shaft grain in the same UV space as its albedo."
+    },
+    {
+      "file": "assets/white-maple-cue-normal.webp",
+      "bytes": 72856,
+      "sha256": "fb2b0b5c8d919493f49da21e2cf209cc30a77ab1a6eb7d703a064865cdf1de89",
+      "source": "https://polyhaven.com/a/white_maple_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "white_maple_veneer_diff_1k.jpg",
+      "sourceMD5": "33f613aa2b8f215f390e897165948b9c",
+      "processing": "Derived from the licensed veneer scan with authoring/shaft_finish.py. The finish tracks the shaft grain in the same UV space as its albedo."
+    },
+    {
+      "file": "assets/white-maple-cue-orm.webp",
+      "bytes": 15080,
+      "sha256": "81290136e6b97d5597e6e177ddb2d9a20473457a4f8757f3f9e221d35aa15a11",
+      "source": "https://polyhaven.com/a/white_maple_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "white_maple_veneer_diff_1k.jpg",
+      "sourceMD5": "33f613aa2b8f215f390e897165948b9c",
+      "processing": "Derived from the licensed veneer scan with authoring/shaft_finish.py. The finish tracks the shaft grain in the same UV space as its albedo."
+    },
+    {
+      "file": "assets/arena-pool-pocket-light.json",
+      "source": "Original editable Meridian Arena pool table and light rig",
+      "recipe": "authoring/bake_pocket_light.py",
+      "processing": "48 cosine-weighted sky rays and 48 area-weighted samples of the selected venue fixtures, baked at each of 50,004 positions around the two physical pocket profiles.",
+      "bytes": 66917,
+      "sha256": "efc6fe17b9ab575f1d82ad3a9cdb17025de34753e78fbb3a95a2fc6d5242858f"
+    },
+    {
+      "file": "assets/arena-snooker-pocket-light.json",
+      "source": "Original editable Meridian Arena snooker table and light rig",
+      "recipe": "authoring/bake_pocket_light.py",
+      "processing": "48 cosine-weighted sky rays and 48 area-weighted samples of the selected venue fixtures, baked at each of 50,004 positions around the two physical pocket profiles.",
+      "bytes": 66917,
+      "sha256": "1d034f6d86f7754ad4585e721286b9a9021a5a310dac71382704e3e6e3c9f79a"
+    },
+    {
+      "file": "assets/foundry-pool-pocket-light.json",
+      "source": "Original editable Foundry Hall pool table and light rig",
+      "recipe": "authoring/bake_pocket_light.py",
+      "processing": "48 cosine-weighted sky rays and 48 area-weighted samples of the selected venue fixtures, baked at each of 50,004 positions around the two physical pocket profiles.",
+      "bytes": 66919,
+      "sha256": "75f5151daf4f175567b43aa77985b6d3cdc1c34c19a31dc48dd1f471e80ae93e"
+    },
+    {
+      "file": "assets/foundry-snooker-pocket-light.json",
+      "source": "Original editable Foundry Hall snooker table and light rig",
+      "recipe": "authoring/bake_pocket_light.py",
+      "processing": "48 cosine-weighted sky rays and 48 area-weighted samples of the selected venue fixtures, baked at each of 50,004 positions around the two physical pocket profiles.",
+      "bytes": 66919,
+      "sha256": "67b35cabc6ba01f2321c0c124aad3ba04ce17c15f8a650eaf0f28e5f956a1064"
+    },
+    {
+      "file": "assets/ash-turned.webp",
+      "bytes": 58714,
+      "sha256": "fd978b05e212d16d00c289103f7bdf9522d7aad65e882cd5ae3b2f54cb44b81d",
+      "source": "https://polyhaven.com/a/ash_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "ash_veneer_diff_1k.jpg",
+      "sourceMD5": "5be48b4be87620998cfaee5a4281169d",
+      "processing": "Annual growth rings around a tapered cue shaft, using the licensed veneer scan for fibre colour.",
+      "recipe": "authoring/shaft_finish.py"
+    },
+    {
+      "file": "assets/ash-turned-normal.webp",
+      "bytes": 22486,
+      "sha256": "b1ccabfe051f6ecaad954267614d43b9bc5124dc0e9e4e9e52ddb1f2012fb283",
+      "source": "https://polyhaven.com/a/ash_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "ash_veneer_diff_1k.jpg",
+      "sourceMD5": "5be48b4be87620998cfaee5a4281169d",
+      "processing": "Open-pore relief of a tapered cue shaft drawn from the scanned grain.",
+      "recipe": "authoring/shaft_finish.py"
+    },
+    {
+      "file": "assets/white-maple-turned.webp",
+      "bytes": 19764,
+      "sha256": "2181bb54a4d4b44c03a8f1f23f1fb571e3c2fb99295720dacfec9af2b07b9f74",
+      "source": "https://polyhaven.com/a/white_maple_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "white_maple_veneer_diff_1k.jpg",
+      "sourceMD5": "33f613aa2b8f215f390e897165948b9c",
+      "processing": "Annual growth rings around a tapered cue shaft, using the licensed veneer scan for fibre colour.",
+      "recipe": "authoring/shaft_finish.py"
+    },
+    {
+      "file": "assets/white-maple-turned-normal.webp",
+      "bytes": 6354,
+      "sha256": "a80db3c9b19014daa43c88df474763224e0d824943765b5ed500de48becd2d6a",
+      "source": "https://polyhaven.com/a/white_maple_veneer",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "white_maple_veneer_diff_1k.jpg",
+      "sourceMD5": "33f613aa2b8f215f390e897165948b9c",
+      "processing": "Open-pore relief of a tapered cue shaft drawn from the scanned grain.",
+      "recipe": "authoring/shaft_finish.py"
+    },
+    {
+      "file": "assets/tournament-pile.webp",
+      "bytes": 69092,
+      "sha256": "34fc20f050945c465c851c6839d433440cccc9e4303427950ff9fab3917e27bb",
+      "source": "https://polyhaven.com/a/poly_wool_herringbone",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_diff_1k.jpg",
+      "sourceMD5": "5c0981092ba0129d5951720ea23d50c2",
+      "processing": "2.4 m broadloom repeat of the scanned wool. The arena selects indigo for snooker and claret for pool.",
+      "recipe": "authoring/tournament-carpet.py"
+    },
+    {
+      "file": "assets/tournament-wood-color.webp",
+      "bytes": 187082,
+      "sha256": "8ca1c810244222f0d0af80084123cf97ed1662f6a2972adabb08f5995daabf0a",
+      "source": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "wood_table_001_diff_1k.jpg",
+      "sourceMD5": "56652a7339b16a76afad20d3585f66ea",
+      "processing": "Undyed walnut colour calibration from the CC0 diffuse. The original normal and packed response maps retain the scanned pore relief.",
+      "recipe": "authoring/tournament-timber.py"
+    },
+    {
+      "file": "assets/tournament-wood-normal.webp",
+      "bytes": 35054,
+      "sha256": "609ef71b08320ec0232ba53869b4c6cf5d6a543d1448757a829f015555026ad1",
+      "source": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "wood_table_001_nor_gl_1k.jpg",
+      "sourceMD5": "6360e09967add8baecaa5ecc55fb5e03",
+      "processing": "Poly Haven 1K scan converted to quality 92 WebP. Linear normal and packed response maps share the rail UVs."
+    },
+    {
+      "file": "assets/tournament-wood-orm.webp",
+      "bytes": 216468,
+      "sha256": "8077f4fcfd8ccc9c0cf891b711c3f7a502042f6e593751458a4eae236f36488f",
+      "source": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "wood_table_001_arm_1k.jpg",
+      "sourceMD5": "b39a1587c9b99e3104baedae8d5dfa48",
+      "processing": "Poly Haven 1K scan converted to quality 92 WebP. Linear normal and packed response maps share the rail UVs."
+    }
+  ],
+  "authoredInSource": [
+    "Pool pedestal cabinet, leather-clad pocket saddles with nickel binding, lined drop cups, pearl sights, snooker irons, knotted nets and runners.",
+    "Maple and spliced-ash cues, turned ferrules, layered leather and chalk, short stroke guides, physical declaration marks and placement outlines.",
+    "Coffered gallery, recessed cue cases, pleated reading lamp, sporting fixtures and directional window light."
+  ],
+  "provenance": "All runtime graphics assets are included locally. The ball orientations are supplied by the simulation. No remote texture, background generation or environment capture is required at runtime.",
+  "venuePropsManifest": "authoring/venue-props.json",
+  "editableSourceManifest": "authoring/manifest.json",
+  "editableSourceLocation": "/Volumes/External SSD/ROOKIE/Art",
+  "retiredSourceArt": [
+    {
+      "file": "assets/club-interior.webp",
+      "sha256": "d2261ea8a4ae730f17bea46516e8bc71e0316a106db40b1539f15b8c82f0c74e",
+      "source": "Original generated Velvet Club wall plate, supplied by this build's art production. No third-party scene photograph.",
+      "replacement": "Modeled paneled walls, windows, curtains, lamps, score counter, cue rack, parquet, baked lighting and seated furniture."
+    },
+    {
+      "file": "assets/club-studio.env",
+      "bytes": 210091,
+      "sha256": "878befb356d0015c0fa27c2ea4861bf695e5988decf89e65699adab37fdb66fc",
+      "source": "https://polyhaven.com/a/studio_small_08",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceFile": "studio_small_08_1k.hdr",
+      "sourceMD5": "de3ba64222895aca876b1d1c2e0cf81a",
+      "processing": "Babylon 9.37.1 radiance filtering and spherical harmonics, 128px RGBD cubemap with mip chain. Generated with tools/prefilter.mjs; source HDR not needed for gameplay.",
+      "replacement": "Energy-matched room- and table-height Cycles reflections for each sport."
+    },
+    {
+      "file": "assets/ball-light.env",
+      "bytes": 141094,
+      "sha256": "886e14f3fb919e400ec3b25e01dac32e585ab75bedda19990dafc1bcdc5db169",
+      "source": "https://polyhaven.com/a/studio_small_08",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "sourceMD5": "de3ba64222895aca876b1d1c2e0cf81a",
+      "processing": "Table-height adaptation of the studio HDR exposure. Includes a baize lower hemisphere, warm gallery horizon and two overhead diffuser strips. See tools/bake_table_probe.py plus tools/prefilter.mjs.",
+      "replacement": "Energy-matched room- and table-height Cycles reflections for each sport."
+    }
+  ],
+  "equipmentReferences": [
+    {
+      "source": "https://www.brunswickbilliards.com/products/gold-crown-vi-tournament-9-foot-pool-table",
+      "usedFor": "Proportions and arrangement of flush castings, hardwood rail tops and canted pedestal construction."
+    },
+    {
+      "source": "https://www.riley-snooker-international.com/product-page/riley-aristocrat-snooker-table",
+      "usedFor": "Construction reference for turned timber supports, leather-covered pocket irons and exterior collection rails."
+    }
+  ],
+  "surfaceLightingManifest": "authoring/surface-lighting.json",
+  "materialSourceManifest": "authoring/venue-surfaces.json",
+  "additionalVenueSources": {
+    "foundry": {
+      "artist": "authoring/foundry-manifest.json",
+      "lighting": "authoring/foundry-surface-lighting.json",
+      "verification": "authoring/foundry-conformance.json"
+    },
+    "arena": {
+      "artist": "authoring/arena-manifest.json",
+      "lighting": "authoring/arena-surface-lighting.json",
+      "verification": "authoring/arena-conformance.json"
+    }
+  }
+}

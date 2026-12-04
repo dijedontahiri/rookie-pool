@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TV display · ROOKIE27</title><link rel="icon" href="/badge.svg">
+  <style>
+    @font-face{font-family:Game;src:url(/font.woff2)}*{box-sizing:border-box}[hidden]{display:none!important}
+    html,body{margin:0;width:100%;height:100%;background:#0c1517;color:#f2f0e5;font-family:Game,system-ui}
+    main{height:100%;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 72%,#263b38,transparent 73%)}
+    form,section{text-align:center;max-width:35rem;padding:2rem}img{width:4.5rem}h1{font-size:clamp(2.4rem,5vw,5rem);line-height:1.03;letter-spacing:-.055em;margin:.4em 0 .2em}
+    p,label{font-size:clamp(1rem,2vw,1.4rem);color:#c4d0cb}label{display:block;margin:.75em 0}input,button{font:inherit;border:0;border-radius:.35em}
+    input{width:7.2em;font-size:2em;background:#1d302e;color:white;text-align:center;letter-spacing:.21em;padding:.35em}button{min-height:46px;margin:.8em 0;background:#d0ef80;color:#14201b;padding:.7em 1.5em;font-weight:700;cursor:pointer}
+    :focus-visible{outline:3px solid #f2f0e5;outline-offset:4px}#message:empty{display:none}
+    video{width:100%;height:100%;object-fit:contain;background:#050708;position:fixed;inset:0}
+    #transport{position:fixed;inset:auto 0 0;padding:3rem 1.5rem clamp(1.5rem,5vh,4rem);text-align:center;background:linear-gradient(transparent,#081113f5 42%)}
+    #transport p{color:#f2f0e5;margin:0;font-weight:650}#listen{font-size:clamp(1rem,1.7vw,1.3rem);margin-bottom:0}
+  </style>
+</head><body>
+  <main>
+    <form id="join"><img src="/badge.svg" alt="ROOKIE27"><h1>TV display</h1><label for="code">Enter the TV code shown in ROOKIE27.</label>
+      <input id="code" aria-label="TV code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required autofocus autocomplete="off"><br><button>Connect TV</button><p id="message" role="status"></p>
+    </form>
+    <section id="waiting" hidden><img src="/badge.svg" alt="ROOKIE27"><h1>TV connected</h1><p>Choose Share game on the computer.</p></section>
+  </main>
+  <video id="screen" autoplay playsinline hidden></video>
+  <div id="transport" hidden><p role="status">TV playback paused</p><button id="listen">Resume playback</button></div>
+  <script defer src="/display.js"></script>
+</body></html>

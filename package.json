@@ -1,0 +1,44 @@
+{
+  "name": "rookie-pool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.28.7",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite --config vite.config.ts",
+    "build": "tsc --noEmit && vite build --config vite.config.ts && node tools/offline-pack.mjs",
+    "preview": "vite preview --config vite.config.ts",
+    "test:e2e": "node tests/e2e/practice.mjs",
+    "test:physics": "node --test packages/physics/tests/node-corpus.mjs",
+    "test:rules": "node --test packages/rules/tests/fixtures.mjs packages/rules/tests/geometry-and-ends.mjs tests/practice/match-broadcast.test.mjs tests/practice/club-play.test.mjs",
+    "test:drills": "node tests/practice/verify-drills.mjs",
+    "mac:build": "pnpm build && bash apps/macos/build.sh",
+    "build:demo": "tsc --noEmit && vite build --mode demo --config vite.config.ts && node tools/offline-pack.mjs"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.37.1",
+    "@babylonjs/loaders": "9.37.1",
+    "@fontsource-variable/instrument-sans": "5.3.0",
+    "@fontsource/barlow-condensed": "5.3.0",
+    "@noble/hashes": "2.0.1",
+    "@types/earcut": "3.0.0",
+    "earcut": "3.0.2",
+    "js-aruco2": "2.0.0",
+    "lucide-react": "0.577.0",
+    "qrcode-generator": "2.0.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  },
+  "license": "MIT"
+}

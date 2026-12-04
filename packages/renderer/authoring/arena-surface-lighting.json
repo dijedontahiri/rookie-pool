@@ -1,0 +1,155 @@
+{
+  "algorithm": "cycles-static-indirect-ao-v1",
+  "profiles": {
+    "pool": {
+      "geometryInputSetSha256": "146e84be8492a08121854707b2547e20ffa75e08a936546e98921a08f9ec12cd",
+      "sport": "pool",
+      "device": "Apple M4 (GPU - 10 cores)",
+      "blender": "4.5.14 LTS",
+      "sourceBlendSha256": "6156da2f49114d1002bd74389508592357e10a2388a669947006ac8fa2bfed80",
+      "receivers": {
+        "cloth": {
+          "bytes": 42788,
+          "sha256": "f4ccfdd886d31deede45cb298708d0faa982ea76458f3da9f83d4b452b9dd542",
+          "minimum": 99,
+          "maximum": 254,
+          "median": 235,
+          "file": "assets/arena-venue-pool-cloth-ambient.png",
+          "widthM": 1.552,
+          "lengthM": 2.822,
+          "receiverHeightM": 0.001,
+          "resolution": [
+            1024,
+            512
+          ],
+          "diffuseIndirectP90": 0.05121519789099694,
+          "hemisphereReachM": 0.24,
+          "indirectWeight": 0.24,
+          "aoWeight": 0.45,
+          "rays": "20 Cycles path samples; AO node 18 samples",
+          "uv": "U=0.5+tableV/lengthM; V=0.5+tableU/widthM. PNG top is table +U. Non-color linear multiplier.",
+          "halfResolution": {
+            "bytes": 18042,
+            "sha256": "36c340f0cc3d51918b259f3c55c1faa072fc7477e08cd56f25a7f5fb9323f6f1",
+            "minimum": 99,
+            "maximum": 254,
+            "median": 235,
+            "file": "pool-cloth-512.png",
+            "resolution": [
+              512,
+              256
+            ]
+          }
+        },
+        "floor": {
+          "bytes": 132712,
+          "sha256": "f6caa92a53cee26336486b243849ebf10247d154b0d8cd9f50bd7aa9b8e849a6",
+          "minimum": 59,
+          "maximum": 254,
+          "median": 75,
+          "file": "assets/arena-venue-pool-floor-ambient.png",
+          "widthM": 11.270000457763672,
+          "lengthM": 11.4399995803833,
+          "receiverHeightM": -0.7869999876022339,
+          "resolution": [
+            1024,
+            1024
+          ],
+          "diffuseIndirectP90": 0.05640913546085358,
+          "hemisphereReachM": 1.1,
+          "indirectWeight": 0.34,
+          "aoWeight": 0.43,
+          "rays": "20 Cycles path samples; AO node 18 samples",
+          "uv": "U=0.5+tableV/lengthM; V=0.5+tableU/widthM. PNG top is table +U. Non-color linear multiplier.",
+          "halfResolution": {
+            "bytes": 56492,
+            "sha256": "144d92a6ff2b7b427f846a7b19a4e01d009ac6430f0f600865b30130f237cab3",
+            "minimum": 59,
+            "maximum": 254,
+            "median": 75,
+            "file": "pool-floor-512.png",
+            "resolution": [
+              512,
+              512
+            ]
+          }
+        }
+      }
+    },
+    "snooker": {
+      "geometryInputSetSha256": "146e84be8492a08121854707b2547e20ffa75e08a936546e98921a08f9ec12cd",
+      "sport": "snooker",
+      "device": "Apple M4 (GPU - 10 cores)",
+      "blender": "4.5.14 LTS",
+      "sourceBlendSha256": "bc21f4c52e0326af1d1c2b865e4ee888b60a47ce088229f3bf32e948ceb8d30a",
+      "receivers": {
+        "cloth": {
+          "bytes": 34978,
+          "sha256": "17d437c795bf6117fccb7777b4a3b3953a24cb4548630e312f2c2f4ed0e64e7a",
+          "minimum": 132,
+          "maximum": 255,
+          "median": 248,
+          "file": "assets/arena-venue-snooker-cloth-ambient.png",
+          "widthM": 2.06,
+          "lengthM": 3.851,
+          "receiverHeightM": 0.001,
+          "resolution": [
+            1024,
+            512
+          ],
+          "diffuseIndirectP90": 0.05062983632087708,
+          "hemisphereReachM": 0.24,
+          "indirectWeight": 0.24,
+          "aoWeight": 0.45,
+          "rays": "20 Cycles path samples; AO node 18 samples",
+          "uv": "U=0.5+tableV/lengthM; V=0.5+tableU/widthM. PNG top is table +U. Non-color linear multiplier.",
+          "halfResolution": {
+            "bytes": 14335,
+            "sha256": "2c7bc6ef77fbbb16645503634f2138d81d6f7bbea8494e358e82b518d194acfc",
+            "minimum": 132,
+            "maximum": 255,
+            "median": 248,
+            "file": "snooker-cloth-512.png",
+            "resolution": [
+              512,
+              256
+            ]
+          }
+        },
+        "floor": {
+          "bytes": 133880,
+          "sha256": "84e8906e64a0f10169e1e93a06567a989838be349fbf05f4a602ddf347a58677",
+          "minimum": 59,
+          "maximum": 254,
+          "median": 76,
+          "file": "assets/arena-venue-snooker-floor-ambient.png",
+          "widthM": 11.777999877929688,
+          "lengthM": 12.468999862670898,
+          "receiverHeightM": -0.7869999876022339,
+          "resolution": [
+            1024,
+            1024
+          ],
+          "diffuseIndirectP90": 0.0818878747522831,
+          "hemisphereReachM": 1.1,
+          "indirectWeight": 0.34,
+          "aoWeight": 0.43,
+          "rays": "20 Cycles path samples; AO node 18 samples",
+          "uv": "U=0.5+tableV/lengthM; V=0.5+tableU/widthM. PNG top is table +U. Non-color linear multiplier.",
+          "halfResolution": {
+            "bytes": 57283,
+            "sha256": "904e2e86285874d28b96769d5bb0e112e3e53bab2e686478b07a6292a574b26a",
+            "minimum": 59,
+            "maximum": 254,
+            "median": 76,
+            "file": "snooker-floor-512.png",
+            "resolution": [
+              512,
+              512
+            ]
+          }
+        }
+      }
+    }
+  }
+}

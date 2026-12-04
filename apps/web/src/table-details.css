@@ -1,0 +1,71 @@
+.game .venue-bug { display:flex;align-items:center;gap:6px }
+.game .details-toggle { pointer-events:auto }
+.game .details-toggle[aria-pressed=true] { background:#20312d;color:#ffecd2;border-color:#b5a78c }
+.game .reset-mark,.game .last-shot svg {display:none}
+.friend-options {display:grid;gap:10px;max-width:440px}
+.friend-options .menu-row {display:grid;grid-template-columns:26px 1fr 18px;align-items:center;gap:15px;width:100%;padding:16px}
+.friend-options .menu-row span {display:grid;gap:5px;text-align:left}
+.friend-options .menu-row small {font-size:13px;font-weight:450;color:#c0c7c1}
+.game.clean-view :is(.practice-board,.table-tools,.match-policy,.lower-left>.live-label,.lower-left>h1,.lower-left>.shot-feedback:not(.table-error)),
+.game.clean-view .venue-bug>div,
+.game.clean-view .online-turn:not(.table-error)>:is(b,p) {display:none}
+.game.clean-view .venue-bug {top:max(14px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right))}
+.game.clean-view .venue-bug button,.game.clean-view .post-shot button,.game.clean-view .online-turn .last-shot {
+  display:inline-grid;place-items:center;width:40px;height:40px;min-width:40px;padding:0;border-radius:50%;
+  background:#121b19a8;color:#eee9df;border:1px solid #dfd8c033;box-shadow:none;pointer-events:auto
+}
+.game.clean-view .venue-bug svg,.game.clean-view .post-shot svg,.game.clean-view .online-turn .last-shot svg {display:block;width:16px;height:16px}
+.game.clean-view .hud-instrument,.game.clean-view .continuation-instrument {
+  right:max(16px,env(safe-area-inset-right));bottom:max(15px,env(safe-area-inset-bottom));
+  border:0;border-radius:0;background:none;box-shadow:none;gap:6px;margin:0;padding:0;width:auto
+}
+.game.clean-view .hud-instrument .stroke-dial {width:68px;height:68px;background:#121c19b3;box-shadow:none}
+.game.clean-view .hud-instrument .stroke-readout {width:auto;display:block}
+.game.clean-view .hud-instrument .stroke-readout label,.game.clean-view .hud-instrument .strike b,
+.game.clean-view .hud-instrument .stroke-key,.game.clean-view .reset-spin span,
+.game.clean-view .continuation-instrument span,.game.clean-view .post-shot button span,
+.game.clean-view .online-turn .last-shot span {display:none}
+.game.clean-view .hud-instrument .strike,.game.clean-view .continuation-button {
+  display:grid;place-items:center;min-width:44px;width:44px;min-height:44px;height:44px;padding:0;border-radius:50%;
+  background:#18231fe0;border:1px solid #e4d7b768;color:#f4ead3;box-shadow:none
+}
+.game.clean-view .hud-instrument .strike svg {display:block;width:21px;height:21px}
+.game.clean-view .hud-instrument .reset-spin {display:grid;place-items:center;bottom:0;height:15px;width:24px;min-height:0}
+.game.clean-view .reset-spin .reset-mark {display:block;width:9px;height:9px}
+.game.clean-view .lower-left,.game.clean-view .online-turn {bottom:max(15px,env(safe-area-inset-bottom));left:max(16px,env(safe-area-inset-left))}
+.game.clean-view .post-shot {display:flex;gap:5px}
+.game.clean-view :is(.match-options:not(.referee-decision),.online-declarations)>button:has(svg):not(.call-action) {display:inline-grid;place-items:center;width:40px;height:40px;padding:0;border-radius:50%;background:#15201dc4}
+.game.clean-view :is(.match-options:not(.referee-decision),.online-declarations)>button:has(svg):not(.call-action)>:is(span,small,svg:nth-of-type(2)) {display:none}
+.game.clean-view :is(.match-options,.online-declarations)>button>svg {width:16px;height:16px}
+.game.clean-view .match-options:has(>.match-policy:only-child) {display:none}
+.game.clean-view .details-toggle:hover,.game.clean-view .strike:hover:enabled {background:#34433bed}
+.game.clean-view :is(.match-options,.online-choices)>b,.game.clean-view .table-error {text-shadow:0 1px 5px #000}
+.game.front-end>.venue-bug,.game.introducing>.venue-bug {display:none}
+@media(max-height:520px) {.game.clean-view .hud-instrument .stroke-dial {width:54px;height:54px}}
+@media(pointer:coarse) {.game.clean-view .venue-bug button,.game.clean-view .post-shot button {width:44px;height:44px}}
+
+@media (pointer:fine) {
+  .game.clean-view.keyboard-table :is(.venue-bug,.continuation-instrument,.post-shot,.online-turn .last-shot):not(:focus-within) {
+    opacity:0;pointer-events:none
+  }
+}
+.draw-meter {
+  position:absolute;z-index:6;left:50%;bottom:max(30px,env(safe-area-inset-bottom));transform:translateX(-50%);
+  width:min(170px,34vw);height:6px;border:1px solid #e4dbbf44;border-radius:5px;
+  background:#141917d9;box-shadow:0 1px 7px #10130fa3;pointer-events:none;
+}
+.draw-meter[hidden]{display:none}
+.draw-meter i {display:block;width:var(--draw);height:100%;border-radius:3px;background:#dfcd99}
+.draw-meter::after {
+  content:"";position:absolute;inset:0;border-radius:3px;
+  background:repeating-linear-gradient(to right,transparent 0 calc(10% - 1px),#15191366 calc(10% - 1px) 10%);
+}
+.draw-meter b {position:absolute;left:var(--preset);bottom:8px;border:3px solid transparent;border-top-color:#fff0c8}
+.game.match-active .draw-meter,.game.online-court .draw-meter {bottom:max(52px,calc(env(safe-area-inset-bottom) + 39px))}
+.game.match-active.clean-view:not(.online-court) > .draw-meter {
+  left:auto;right:max(16px,env(safe-area-inset-right));bottom:max(114px,calc(env(safe-area-inset-bottom) + 102px));
+  width:clamp(96px,11vw,158px);transform:none;
+}
+.game.match-active .lower-left>:is(.live-label,h1,.shot-feedback:not(.table-error)){display:none}
+.game .venue-intro{pointer-events:none}
+.game .venue-intro button{pointer-events:auto}

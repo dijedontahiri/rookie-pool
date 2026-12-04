@@ -1,0 +1,1639 @@
+/* Shared broadcast graphics for the club, draw and trophy presentation. */
+.dialog.circuit-ui {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: 100%;
+  max-height: 100dvh;
+  margin: 0;
+  border: none;
+  padding: 0;
+  overflow: hidden;
+  background: #101914;
+  color: #f0eee5;
+}
+.circuit-ui::backdrop {
+  background: #101914;
+}
+.circuit-stage {
+  --cup-accent: #d7ba87;
+  --margin: clamp(26px, 5.7vw, 104px);
+  position: relative;
+  isolation: isolate;
+  height: 100%;
+  overflow: hidden;
+  background: #101914;
+}
+.circuit-ui button,
+.home-feature,
+.home-player {
+  cursor: pointer;
+}
+.circuit-ui button:focus-visible,
+.home-feature:focus-visible,
+.home-player:focus-visible,
+.title-tools button:focus-visible {
+  outline: 2px solid #eedbb8;
+  outline-offset: 4px;
+}
+.circuit-ui .circuit-mast {
+  position: absolute;
+  z-index: 5;
+  top: clamp(18px, 4.2vh, 48px);
+  left: var(--margin);
+  right: var(--margin);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  margin: 0;
+  font:
+    600 14px/1 'Instrument Sans',
+    sans-serif;
+}
+.circuit-back {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #eee7d24d;
+  border-radius: 50%;
+  background: #0c1512a8;
+  color: #f4edda;
+}
+.circuit-back svg {
+  width: 17px;
+}
+.circuit-back:hover {
+  background: #465045;
+}
+.circuit-brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font: 700 23px/0.9 var(--display);
+  letter-spacing: -0.05em;
+  font-style: italic;
+}
+.circuit-brand .clubmark {
+  width: 18px;
+  height: 21px;
+  color: #d1b483;
+}
+.mast-slash {
+  height: 19px;
+  width: 1px;
+  background: #c0c4b37d;
+  transform: rotate(18deg);
+  margin: 0 2px;
+}
+.mast-page {
+  color: #d5d7ce;
+  font-weight: 500;
+}
+.credit-balance,
+.home-player {
+  margin-left: auto;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.credit-balance svg,
+.home-player > svg {
+  color: #dfc18b;
+}
+.credit-balance small {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #c1c6bb;
+}
+.nation-flag {
+  display: inline-block;
+  flex: none;
+  width: 25px;
+  aspect-ratio: 4/3;
+  background-image: url('/circuit/flags.png');
+  background-repeat: no-repeat;
+  border-radius: 1px;
+  box-shadow: inset 0 0 0 1px #eeeeed30;
+}
+.club-flag {
+  background: #243b30;
+  display: inline-grid;
+  place-items: center;
+}
+.club-flag .clubmark {
+  width: 12px;
+  height: 12px;
+  color: #dbc597;
+}
+.tour-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-color: #18261f;
+  background-position: 66% 48%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  animation: tour-lens 1.05s cubic-bezier(0.14, 0.59, 0.25, 1) both;
+}
+.tour-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      #07110dee 0%,
+      #09130ede 21%,
+      #09120db0 33%,
+      #09130e13 59%,
+      #0b110e02 85%
+    ),
+    linear-gradient(0deg, #09120ffc, transparent 25%, transparent 82%, #0a120c9c);
+}
+@keyframes tour-lens {
+  from {
+    transform: scale(1.045) translateX(0.55%);
+  }
+  to {
+    transform: none;
+  }
+}
+.tour-copy {
+  position: absolute;
+  left: var(--margin);
+  top: 48%;
+  transform: translateY(-50%);
+  width: min(47vw, 700px);
+  animation: tour-arrive 0.39s cubic-bezier(0.16, 0.7, 0.22, 1) both;
+}
+@keyframes tour-arrive {
+  from {
+    opacity: 0;
+    translate: -14px 0;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+.host-line,
+.tour-discipline,
+.cup-prize,
+.award-credit,
+.winner-identity,
+.tour-action-row,
+.player-pass .pass-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.host-line,
+.circuit-small,
+.player-field > span,
+.pass-top {
+  font:
+    600 11px/1.2 'Instrument Sans',
+    sans-serif;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #d9cead;
+}
+.host-line .nation-flag {
+  width: 23px;
+}
+.host-line i,
+.tour-discipline i {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.circuit-ui h1,
+.circuit-ui h2,
+.circuit-ui h4,
+.circuit-ui ol,
+.circuit-ui p {
+  margin: 0;
+}
+.circuit-ui h1 {
+  font: 700 clamp(48px, 6.7vw, 120px) / 0.94 var(--display);
+  letter-spacing: -0.045em;
+  color: #f8f5ed;
+  margin: 16px 0 13px;
+  text-wrap: balance;
+}
+.circuit-ui .tour-discipline,
+.circuit-ui .shop-note,
+.circuit-ui .result-description,
+.circuit-ui .next-station,
+.circuit-ui .cup-prize {
+  color: #ccd0c4;
+  font:
+    500 clamp(13px, 1.04vw, 17px) / 1.4 'Instrument Sans',
+    sans-serif;
+}
+.station-list {
+  list-style: none;
+  padding: 0;
+  margin: clamp(19px, 3.5vh, 46px) 0 !important;
+  display: grid;
+  gap: 8px;
+}
+.station-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font: 500 clamp(16px, 1.35vw, 23px) / 1.2 var(--display);
+  color: #e8e9de;
+}
+.station-list li > span {
+  color: #acb4a5;
+  width: 22px;
+  font:
+    500 12px/1.5 'Instrument Sans',
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  border-right: 1px solid #bac3ad4d;
+}
+.station-list li > .done {
+  color: #d9c193;
+}
+.tour-action-row {
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.tour-primary,
+.tour-secondary,
+.inspect-action,
+.cabinet-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 43px;
+  font:
+    600 14px/1.2 'Instrument Sans',
+    sans-serif;
+  color: #f1efdf;
+}
+.tour-primary {
+  padding: 11px 19px;
+  background: #e9dfc7;
+  color: #1b261e;
+  border: 1px solid #f1e5c7;
+  border-radius: 2px;
+}
+.circuit-ui .tour-primary:is(:hover, :focus-visible):not(:disabled) {
+  background: #fff2d6;
+  color: #19251d;
+}
+.tour-primary:disabled {
+  opacity: 0.61;
+  cursor: default;
+}
+.tour-primary svg,
+.tour-secondary svg,
+.cabinet-link svg {
+  width: 17px;
+  height: 17px;
+}
+.tour-secondary {
+  padding: 10px 15px;
+  border: 1px solid #cccdb857;
+  background: #10201992;
+  border-radius: 2px;
+}
+.tour-secondary:is(:hover, :focus-visible),
+.inspect-action:hover,
+.cabinet-link:hover {
+  background: #d1cdb325;
+}
+.circuit-ui .cup-prize {
+  color: #c9b386;
+  font-size: 12px;
+  margin-top: 16px;
+}
+.inspect-action {
+  position: absolute;
+  right: var(--margin);
+  bottom: clamp(113px, 16.2vh, 173px);
+  min-height: 36px;
+  padding: 8px 12px;
+  border: 1px solid #d4d6c054;
+  border-radius: 20px;
+  background: #0f1b14b0;
+  font-size: 12px;
+}
+.event-footer {
+  position: absolute;
+  bottom: clamp(18px, 4vh, 50px);
+  left: var(--margin);
+  right: var(--margin);
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(16px, 6vw, 100px);
+  justify-content: space-between;
+}
+.event-strip {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  border-top: 1px solid #d2d2bc50;
+}
+.event-strip > button {
+  position: relative;
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 10px 5px;
+  text-align: left;
+  background: none;
+  color: #c4cbbe;
+  border: 0;
+}
+.event-strip > button:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: 100%;
+  height: 2px;
+  background: var(--cup-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.27s ease;
+}
+.event-strip > button[aria-pressed='true']:before {
+  transform: scaleX(1);
+}
+.event-strip > button[aria-pressed='true'],
+.event-strip > button:hover {
+  color: #faf3dd;
+}
+.event-strip button > span:last-child {
+  display: grid;
+  gap: 3px;
+}
+.event-strip small {
+  font:
+    500 10px 'Instrument Sans',
+    sans-serif;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #bdc4b6;
+}
+.event-strip strong {
+  font: 600 clamp(17px, 1.7vw, 29px) / 1.05 var(--display);
+  letter-spacing: -0.019em;
+}
+.cabinet-link {
+  padding: 8px 0 8px 12px;
+  font-size: 13px;
+}
+.shop-photo:after {
+  background:
+    linear-gradient(90deg, #0b1410f8 0%, #0c140fe9 20%, #0c140f95 42%, transparent 70%),
+    linear-gradient(0deg, #08120ff9, transparent 30%, transparent 73%, #10150e8c);
+}
+.circuit-ui .shop-material {
+  font: 500 clamp(22px, 2vw, 34px) / 1.1 var(--display);
+  color: #e7d3ac;
+  margin: 20px 0 6px;
+}
+.circuit-ui .shop-note {
+  font-size: 13px;
+  color: #b6bdb3;
+  margin: 24px 0 14px;
+}
+.cue-strip {
+  max-width: 1150px;
+}
+.sample-strip {
+  display: block;
+  width: 10px;
+  height: 34px;
+  border: 1px solid #ddd1ab55;
+  border-radius: 3px;
+  transform: skew(-17deg);
+  margin: 0 6px;
+}
+.circuit-ui .tour-copy h2 {
+  font: 500 clamp(23px, 2.3vw, 40px) / 1 var(--display);
+  letter-spacing: -0.02em;
+  color: #e1d4b4;
+  margin: 13px 0 15px;
+}
+.setup-copy {
+  max-height: calc(100% - 114px);
+  top: 53%;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding: 7px 10px 12px 0;
+}
+.setup-copy h1 {
+  font-size: clamp(42px, 5.1vw, 80px);
+}
+.circuit-switch {
+  display: inline-flex;
+  border: 1px solid #b8c6b23b;
+  margin-bottom: 10px;
+}
+.circuit-switch button {
+  padding: 7px 12px;
+  color: #c9d0c5;
+}
+.circuit-switch [aria-pressed='true'] {
+  color: #142419;
+  background: #d1d8c6;
+}
+.roster {
+  max-width: 475px;
+}
+.roster-seat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #a1ad9d36;
+  padding: 8px 1px;
+}
+.roster-seat.seed {
+  min-height: 40px;
+}
+.roster-seat.seed small {
+  margin-left: auto;
+  color: #b5bead;
+}
+.roster-seat label,
+.player-field {
+  display: grid;
+  gap: 4px;
+}
+.roster-seat label {
+  min-width: 0;
+  flex: 1;
+}
+.roster-seat label span,
+.roster-seat .circuit-small {
+  font-size: 10px;
+  color: #bec8b8;
+}
+.circuit-ui input {
+  width: 100%;
+  min-width: 0;
+  height: 37px;
+  border: 1px solid #bbcab644;
+  border-radius: 2px;
+  padding: 6px 9px;
+  background: #0d1814d9;
+  color: #fff7e4;
+  font:
+    500 15px 'Instrument Sans',
+    sans-serif;
+}
+.roster .country-picker {
+  width: 45%;
+}
+.country-picker {
+  position: relative;
+}
+.country-current {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 8px;
+  color: #e6e8dc;
+  min-height: 37px;
+  padding: 5px 8px;
+  border: 1px solid #b9cab644;
+  background: #0c1712c9;
+  text-align: left;
+}
+.country-current > svg {
+  margin-left: auto;
+}
+.country-current .nation-flag {
+  width: 23px;
+}
+.circuit-ui .roster p,
+.circuit-ui .cabinet-heading p {
+  color: #c2cbbd;
+  margin: 13px 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.country-drawer {
+  position: relative;
+  z-index: 6;
+  border: 1px solid #96a99180;
+  background: #19271f;
+  padding: 6px;
+  box-shadow: 0 8px 22px #0005;
+}
+.country-drawer > label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 4px;
+}
+.country-drawer input {
+  background: #101a14;
+}
+.countries {
+  max-height: min(25vh, 180px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.countries button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  padding: 7px 5px;
+  color: #eaeedd;
+}
+.countries button:hover,
+.countries [aria-pressed='true'] {
+  background: #eff5dd16;
+}
+.countries .nation-flag {
+  width: 19px;
+}
+.countries button > svg {
+  margin-left: auto;
+}
+.cup-bracket {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 24px;
+}
+.cup-bracket section {
+  background: #0c1913ba;
+  border-left: 2px solid var(--cup-accent);
+  padding: 8px 10px;
+}
+.cup-bracket h4 {
+  font:
+    600 11px 'Instrument Sans',
+    sans-serif;
+  text-transform: uppercase;
+  color: #cfb788;
+  margin: 0 0 8px;
+}
+.cup-bracket section > div {
+  margin: 5px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #d1d9ca;
+}
+.cup-bracket .nation-flag {
+  width: 15px;
+}
+.bracket-winner {
+  color: #fff6d6 !important;
+}
+.player-layout,
+.cabinet-body {
+  height: 100%;
+  padding: clamp(90px, 15vh, 150px) var(--margin) clamp(24px, 7vh, 76px);
+  overflow: auto;
+  background:
+    radial-gradient(ellipse at 22% 20%, #354638, transparent 64%),
+    linear-gradient(112deg, #15221b, #0c1712 64%, #18251d);
+}
+.player-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(30px, 8vw, 150px);
+}
+.player-pass {
+  width: min(35vw, 440px);
+  flex: none;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 0.9;
+  border: 1px solid #b69d65aa;
+  background:
+    repeating-linear-gradient(130deg, transparent 0 20px, #c0b17910 20.5px, transparent 21.5px),
+    linear-gradient(148deg, #40574a, #152c21 53%, #1d3024);
+  color: #e0cfaa;
+  box-shadow: 0 18px 45px #050b0755;
+}
+.player-pass:after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  z-index: -1;
+  border: 1px solid #bcaf7952;
+}
+.pass-top,
+.pass-name,
+.pass-stats {
+  position: absolute;
+  left: 9%;
+  right: 9%;
+}
+.pass-top {
+  top: 9%;
+}
+.pass-top .clubmark {
+  width: 24px;
+  height: 25px;
+}
+.pass-number {
+  position: absolute;
+  top: 18%;
+  left: 10%;
+  font: 700 clamp(67px, 13vw, 244px) / 1 var(--display);
+  font-style: italic;
+  letter-spacing: -0.09em;
+  color: #b7c2a732;
+}
+.pass-name {
+  bottom: 25%;
+}
+.pass-name h2 {
+  font: 700 clamp(25px, 3.3vw, 52px) / 1 var(--display);
+  letter-spacing: -0.03em;
+  color: #f2ebd8;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+.circuit-ui .pass-name p {
+  font-size: 13px;
+  color: #d2c7a7;
+  margin: 4px 0;
+}
+.pass-stats {
+  display: flex;
+  gap: clamp(13px, 2.5vw, 40px);
+  padding-top: 12px;
+  border-top: 1px solid #dccca04d;
+  bottom: 8%;
+}
+.pass-stats span {
+  display: grid;
+  gap: 3px;
+  color: #c2cbb9;
+  font-size: 11px;
+}
+.pass-stats b {
+  color: #f0e6c9;
+  font: 600 24px/1 var(--display);
+}
+.player-edit {
+  width: min(36vw, 420px);
+  padding-bottom: 10px;
+}
+.player-edit h1,
+.cabinet-heading h1 {
+  font-size: clamp(45px, 5.8vw, 90px);
+}
+.player-edit form {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0;
+}
+.player-edit .country-picker {
+  display: grid;
+  gap: 5px;
+}
+.player-edit .tour-primary {
+  justify-self: start;
+}
+.profile-links {
+  border-top: 1px solid #c5d1bd3b;
+}
+.profile-links button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 10px 0;
+  color: #d9dfcf;
+  font: 500 16px var(--display);
+  text-align: left;
+}
+.profile-links svg {
+  width: 17px;
+  height: 17px;
+}
+.profile-links button svg:last-child {
+  margin-left: auto;
+}
+.profile-links small {
+  color: #b8c4af;
+  font:
+    400 12px 'Instrument Sans',
+    sans-serif;
+}
+.cabinet-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  align-items: flex-start;
+  gap: clamp(10px, 2.4vh, 27px);
+}
+.trophy-shelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(11px, 2vw, 32px);
+  width: 100%;
+}
+.cabinet-item {
+  min-width: 0;
+  text-align: left;
+  padding: 0;
+  color: #eae9dc;
+  background: #132019;
+  border: 1px solid #82927d50;
+  overflow: hidden;
+}
+.cabinet-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.72;
+  object-fit: cover;
+  object-position: 68% 43%;
+  opacity: 0.8;
+}
+.cabinet-item:hover img,
+.cabinet-item.collected img {
+  opacity: 1;
+}
+.cabinet-item > div {
+  padding: 12px 16px 16px;
+}
+.cabinet-item .nation-flag {
+  width: 21px;
+}
+.cabinet-item h2 {
+  font: 600 clamp(20px, 2.1vw, 35px) / 1.1 var(--display);
+  letter-spacing: -0.02em;
+  margin: 5px 0;
+}
+.cabinet-item span:not(.nation-flag),
+.cabinet-item small {
+  display: block;
+  color: #c4ccbc;
+  font-size: 12px;
+}
+.cabinet-item small {
+  margin-top: 5px;
+  color: #d6bf90;
+}
+.cabinet-item.collected {
+  border-color: #b69b64;
+}
+.cup-score {
+  position: absolute;
+  top: clamp(16px, 3.7vh, 48px);
+  left: var(--edge, 4vw);
+  background: #14221be8;
+  border-left: 2px solid #ccad77;
+  color: #f3eee1;
+  min-width: 235px;
+  max-width: 44%;
+  pointer-events: none;
+  animation: tour-arrive 0.32s both;
+}
+.cup-score-title,
+.cup-striker,
+.cup-score-pair {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+}
+.cup-score-title {
+  color: #e4d5b3;
+  font: 600 13px/1 var(--display);
+  border-bottom: 1px solid #cad3bf32;
+}
+.cup-score-title span,
+.cup-striker small {
+  margin-left: auto;
+  font:
+    500 10px/1 'Instrument Sans',
+    sans-serif;
+  color: #c3cbbd;
+}
+.cup-striker {
+  font: 600 18px var(--display);
+}
+.cup-striker .nation-flag {
+  width: 22px;
+}
+.cup-score-pair {
+  justify-content: space-between;
+  font-size: 11px;
+  border-top: 1px solid #c6cfba33;
+}
+.cup-score-pair b {
+  font-variant-numeric: tabular-nums;
+}
+.game.introducing .cup-score,
+.game:has(dialog[open]) .cup-score {
+  visibility: hidden;
+}
+.cup-striker small,.cup-score-title span {font-size:12px}
+.cup-score-pair {font-size:13px}
+.cup-score-pair small {padding-left:5px;color:#c5d9ce;font:500 11px 'Instrument Sans',sans-serif}
+.award-card {display:flex;gap:0;list-style:none;padding:0;margin:14px 0 6px;width:fit-content;max-width:100%}
+.award-card li {display:grid;align-content:start;gap:4px;padding:6px 15px;border-inline-start:1px solid #b4b9ad52}
+.award-card li:first-child {padding-inline-start:0;border:0}
+.award-card small {font:550 12px/1.2 'Instrument Sans',sans-serif;color:#d4d6ca}
+.award-card b {font:600 clamp(20px,2.1vw,34px)/1 var(--display);color:#fff3d7;font-variant-numeric:tabular-nums}
+.personal-best {font:600 14px/1.2 'Instrument Sans',sans-serif;color:var(--cup-accent);margin:7px 0}
+@media (prefers-reduced-motion:no-preference){
+  .ceremony .award-card li {animation:award-card-in .42s cubic-bezier(.2,.7,.25,1) calc(.20s + var(--order)*.09s) backwards}
+  .ceremony .personal-best {animation:award-card-in .48s .55s backwards}
+  @keyframes award-card-in {from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+.result-photo:after {
+  background:
+    linear-gradient(90deg, #0b1510fa, #0b1510dc 33%, #0b151037 78%),
+    linear-gradient(0deg, #07100dcf, transparent 42%);
+}
+.result-copy {
+  top: 50%;
+}
+.winner-identity {
+  font: 500 19px var(--display);
+  margin: 18px 0 7px;
+}
+.circuit-ui .award-credit {
+  color: #e3c58f;
+  margin: 13px 0;
+  font-size: 15px;
+}
+.circuit-ui .next-station {
+  margin: 23px 0 13px;
+  display: grid;
+  gap: 3px;
+  font-size: 11px;
+  color: #aeb9a6;
+}
+.next-station strong {
+  font: 500 19px var(--display);
+  color: #e5e7d9;
+}
+.result-copy .tour-action-row {
+  margin-top: 20px;
+}
+.trophy-view {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: 65% 45%;
+  overflow: hidden;
+}
+.trophy-view canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0;
+  touch-action: none;
+  cursor: grab;
+  transition: opacity 0.25s;
+}
+.trophy-view canvas[data-ready='ready'] {
+  opacity: 1;
+}
+.trophy-view canvas:active {
+  cursor: grabbing;
+}
+.trophy-instruction {
+  position: absolute;
+  right: 5vw;
+  bottom: 5vh;
+  font:
+    500 12px 'Instrument Sans',
+    sans-serif;
+  color: #dadccd;
+  text-shadow: 0 1px 4px #000;
+}
+.inspect-caption {
+  position: absolute;
+  left: var(--margin);
+  bottom: 5vh;
+  pointer-events: none;
+}
+.inspect-caption h2 {
+  font: 600 clamp(29px, 3.7vw, 64px) / 1 var(--display);
+  letter-spacing: -0.035em;
+  margin: 9px 0 5px;
+}
+.inspect-caption > span:last-child {
+  color: #bdc6b6;
+  font-size: 12px;
+}
+.save-problem {
+  padding: 12vh 7vw;
+}
+.save-problem button {
+  margin-right: 8px;
+}
+.circuit-ui [role='alert'] {
+  color: #ffd5b4;
+  font-size: 13px;
+}
+.title-screen .home-player {
+  position: absolute;
+  top: 4.3%;
+  right: 5.7%;
+  color: #eee8d8;
+  background: #0d1914ab;
+  border: 1px solid #a3ab934a;
+  padding: 8px 12px;
+  font:
+    500 13px 'Instrument Sans',
+    sans-serif;
+  border-radius: 2px;
+}
+.home-player .nation-flag {
+  width: 21px;
+}
+.home-player > span:not(.nation-flag) {
+  height: 15px;
+  width: 1px;
+  background: #acb29d5e;
+  margin: 0 3px;
+}
+.title-screen .title-tools {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 1px 18px;
+  border-top: 1px solid #d2d4c13c;
+  margin: 11px 0 0 36px;
+  padding-top: 8px;
+}
+.title-screen .title-actions .title-tools button {
+  padding: 4px 0;
+  min-height: 25px;
+  white-space: nowrap;
+  color: #c8cdbc;
+  font:
+    500 13px 'Instrument Sans',
+    sans-serif;
+}
+.title-tools .phone-entry svg {
+  width: 15px;
+  height: 15px;
+}
+.title-screen .home-tour-entry {
+  color: #e6cea2 !important;
+}
+.title-screen .home-feature {
+  position: absolute;
+  right: 5.7%;
+  bottom: 8.8%;
+  width: clamp(230px, 25vw, 450px);
+  height: clamp(125px, 19vh, 219px);
+  overflow: hidden;
+  padding: 0;
+  text-align: left;
+  color: #f4edda;
+  background:
+    linear-gradient(90deg, #0a150ef2, #0a150e84 40%, transparent 72%),
+    var(--featured-art) 74% 54% / cover;
+  border: 1px solid #cfbc8b60;
+  box-shadow: 0 8px 24px #070a0766;
+}
+.home-feature:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #c6a671;
+}
+.feature-ribbon,
+.feature-caption {
+  position: absolute;
+  left: 7%;
+}
+.feature-ribbon {
+  top: 12%;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font:
+    600 10px 'Instrument Sans',
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #e1c896;
+}
+.feature-caption {
+  bottom: 14%;
+  display: grid;
+  gap: 4px;
+}
+.feature-caption small {
+  font:
+    500 10px 'Instrument Sans',
+    sans-serif;
+  color: #dbddce;
+}
+.feature-caption strong {
+  font: 700 clamp(24px, 2.4vw, 44px) / 0.95 var(--display);
+  letter-spacing: -0.035em;
+}
+.feature-arrow {
+  position: absolute;
+  right: 5%;
+  top: 10%;
+  width: 16px;
+}
+.home-feature:is(:hover, :focus-visible) {
+  border-color: #e3c891;
+}
+.home-feature:hover .feature-arrow {
+  transform: translate(2px, -2px);
+}
+@media (max-height: 620px) and (min-width: 701px) {
+  .circuit-mast {
+    top: 14px !important;
+  }
+  .tour-copy {
+    top: 47%;
+  }
+  .circuit-ui h1 {
+    font-size: clamp(40px, 5vw, 76px);
+    margin: 9px 0;
+  }
+  .station-list {
+    margin: 12px 0 !important;
+    gap: 3px;
+  }
+  .tour-primary,
+  .tour-secondary {
+    min-height: 34px;
+    padding: 7px 12px;
+  }
+  .event-footer {
+    bottom: 14px;
+  }
+  .event-strip > button {
+    padding-top: 8px;
+  }
+  .inspect-action {
+    bottom: 78px;
+  }
+  .setup-copy {
+    top: 56%;
+  }
+  .circuit-ui .cup-prize {
+    margin-top: 7px;
+  }
+  .player-pass {
+    width: min(30vw, 36vh);
+  }
+  .player-edit form {
+    gap: 6px;
+    margin: 9px 0;
+  }
+  .title-screen .title-tools {
+    margin-top: 4px;
+    padding-top: 4px;
+  }
+}
+@media (max-width: 700px) {
+  .circuit-stage {
+    --margin: 6vw;
+  }
+  .circuit-ui .circuit-mast {
+    top: max(15px, env(safe-area-inset-top));
+    gap: 8px;
+    font-size: 12px;
+  }
+  .circuit-brand {
+    font-size: 19px;
+  }
+  .circuit-back {
+    width: 30px;
+    height: 30px;
+  }
+  .circuit-brand .clubmark {
+    width: 16px;
+    height: 16px;
+  }
+  .tour-photo {
+    inset: 0 0 auto;
+    height: 52%;
+    background-position: 87% 40%;
+  }
+  .tour-photo:after {
+    background:
+      linear-gradient(0deg, #101914 1%, #10191488 22%, transparent 59%),
+      linear-gradient(180deg, #09130fd4, transparent 24%);
+  }
+  .tour-copy {
+    left: var(--margin);
+    right: var(--margin);
+    top: auto;
+    bottom: clamp(150px, 22.5vh, 185px);
+    width: auto;
+    transform: none;
+  }
+  .circuit-ui h1 {
+    font-size: clamp(41px, 11.4vw, 69px);
+    margin: 8px 0;
+  }
+  .host-line {
+    font-size: 10px;
+  }
+  .station-list {
+    margin: 12px 0 14px !important;
+    gap: 4px;
+  }
+  .station-list li {
+    font-size: 16px;
+  }
+  .tour-primary,
+  .tour-secondary {
+    font-size: 13px;
+    min-height: 38px;
+    padding: 8px 12px;
+  }
+  .circuit-ui .cup-prize {
+    font-size: 11px;
+    margin-top: 9px;
+  }
+  .event-footer {
+    bottom: max(15px, env(safe-area-inset-bottom));
+    display: block;
+  }
+  .event-strip > button {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 8px 4px 0;
+  }
+  .event-strip .nation-flag {
+    width: 19px;
+  }
+  .event-strip small {
+    font-size: 9px;
+    letter-spacing: 0;
+  }
+  .event-strip strong {
+    font-size: 17px;
+  }
+  .cabinet-link {
+    min-height: 30px;
+    padding: 6px 1px;
+    margin-top: 8px;
+    font-size: 12px;
+  }
+  .inspect-action {
+    bottom: auto;
+    top: 23%;
+    right: 5%;
+    min-height: 30px;
+    font-size: 11px;
+  }
+  .setup-copy {
+    top: 16%;
+    bottom: 4%;
+    max-height: none;
+    overflow: auto;
+    padding: 9px 12px;
+    background: linear-gradient(90deg, #0c1713ed, #0c1713b8);
+    width: auto;
+  }
+  .tour-copy:has(.cup-bracket) {
+    bottom: 8%;
+    background: #0d1813dd;
+    padding: 12px;
+  }
+  .shop-copy {
+    bottom: 21%;
+  }
+  .shop-photo {
+    background-position: 62% 35%;
+  }
+  .shop-photo:after {
+    background:
+      linear-gradient(0deg, #101914 3%, #1019146a 31%, transparent 64%),
+      linear-gradient(180deg, #111910bc, transparent 24%);
+  }
+  .circuit-ui .shop-material {
+    margin: 9px 0 5px;
+  }
+  .circuit-ui .shop-note {
+    margin: 13px 0;
+  }
+  .sample-strip {
+    height: 19px;
+    width: 7px;
+    margin: 0 5px 3px;
+  }
+  .cue-strip strong {
+    font-size: 15px;
+  }
+  .player-layout {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding-top: 74px;
+    gap: 18px;
+  }
+  .player-pass {
+    width: 100%;
+    height: clamp(128px, 22vh, 200px);
+    aspect-ratio: auto;
+  }
+  .pass-top {
+    top: 10%;
+    left: 6%;
+  }
+  .pass-top .clubmark {
+    width: 15px;
+    height: 15px;
+  }
+  .pass-number {
+    left: 55%;
+    top: 7%;
+    font-size: 90px;
+  }
+  .pass-name {
+    left: 6%;
+    bottom: 10%;
+    right: 45%;
+  }
+  .pass-name .nation-flag {
+    width: 18px;
+  }
+  .pass-name h2 {
+    font-size: 24px;
+    margin: 2px 0;
+  }
+  .pass-stats {
+    left: auto;
+    right: 6%;
+    bottom: 12%;
+    border: 0;
+    gap: 9px;
+  }
+  .pass-stats span {
+    font-size: 9px;
+  }
+  .pass-stats b {
+    font-size: 19px;
+  }
+  .player-edit {
+    width: 100%;
+  }
+  .player-edit h1 {
+    font-size: 38px;
+  }
+  .player-edit form {
+    gap: 9px;
+    margin: 10px 0;
+  }
+  .cabinet-body {
+    justify-content: flex-start;
+    padding-top: 72px;
+    gap: 10px;
+  }
+  .trophy-shelf {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .cabinet-item {
+    display: flex;
+    align-items: center;
+  }
+  .cabinet-item img {
+    width: 35%;
+    height: 90px;
+    object-position: 72% center;
+  }
+  .cabinet-item > div {
+    padding: 8px 10px;
+  }
+  .cabinet-item h2 {
+    font-size: 21px;
+  }
+  .cup-score {
+    max-width: 65%;
+    min-width: 185px;
+    top: 14px;
+  }
+  .cup-score-title {
+    font-size: 12px;
+  }
+  .cup-striker {
+    font-size: 16px;
+  }
+  .result-copy {
+    bottom: 7%;
+    pointer-events: none;
+  }
+  .result-copy button {
+    pointer-events: auto;
+  }
+  .cup-result:not(.ceremony) .result-copy {
+    bottom: 13%;
+  }
+  .result-photo {
+    height: 64%;
+  }
+  .trophy-instruction {
+    bottom: 4%;
+  }
+  .inspect-caption {
+    bottom: 10%;
+  }
+  .title-screen .home-feature {
+    right: 6%;
+    bottom: 5%;
+    width: min(45%, 220px);
+    height: 105px;
+  }
+  .feature-caption small {
+    font-size: 9px;
+  }
+  .feature-ribbon {
+    font-size: 9px;
+  }
+  .title-screen .home-player {
+    top: 3%;
+    right: 5%;
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+  .title-screen .title-tools {
+    gap: 0 12px;
+  }
+  .title-screen .title-actions .title-tools button {
+    font-size: 12px;
+  }
+}
+@media (max-width: 500px) {
+  .title-screen.boot-screen {
+    padding: 10% 8% 16%;
+  }
+  .title-screen .home-feature {
+    left: 8%;
+    right: 8%;
+    bottom: 3.5%;
+    width: auto;
+    height: clamp(58px, 9vh, 85px);
+    background-position: 77% 45%;
+  }
+  .home-feature .feature-ribbon {
+    left: auto;
+    right: 9%;
+    top: 16%;
+  }
+  .home-feature .feature-caption {
+    left: 5%;
+    bottom: 14%;
+  }
+  .home-feature .feature-arrow {
+    right: 3%;
+  }
+}
+@media (max-height: 485px) and (max-width: 850px) {
+  .title-screen .home-feature {
+    display: none;
+  }
+  .title-screen .title-tools {
+    display: flex;
+    gap: 12px;
+    margin: 4px 0 0;
+    padding: 0;
+    border: 0;
+  }
+  .title-screen .title-venue {
+    margin-bottom: 6px;
+  }
+  .title-screen .boot-logo {
+    font-size: 50px;
+  }
+  .title-screen.boot-screen {
+    padding-block: 4px;
+  }
+  .title-screen > span {
+    font-size: 12px;
+    margin-top: 6px;
+  }
+  .circuit-ui .circuit-mast {
+    top: 8px;
+  }
+  .circuit-ui .tour-copy {
+    top: 19%;
+    bottom: 16%;
+    overflow: auto;
+    transform: none;
+    width: 52%;
+    font-size: 12px;
+  }
+  .circuit-ui h1 {
+    font-size: 36px;
+  }
+  .station-list {
+    margin: 6px 0 !important;
+  }
+  .tour-primary,
+  .tour-secondary {
+    min-height: 30px;
+    font-size: 11px;
+  }
+  .circuit-ui .cup-prize {
+    margin-top: 5px;
+  }
+  .event-footer {
+    bottom: 6px;
+  }
+  .event-strip > button {
+    padding: 5px 3px;
+  }
+  .event-strip strong {
+    font-size: 16px;
+  }
+  .inspect-action {
+    bottom: 57px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tour-photo,
+  .tour-copy,
+  .cup-score {
+    animation: none;
+  }
+  .trophy-view canvas,
+  .event-strip > button:before {
+    transition: none;
+  }
+}
+
+.cup-result[open] .circuit-stage:after {
+  content: '';
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 12vw;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 15%,
+    #d3c39924 17%,
+    transparent 19%,
+    transparent 85%,
+    #d3c39935 88%,
+    transparent 89%
+  );
+  animation: score-wipe 0.42s cubic-bezier(0.23, 0.7, 0.3, 1) both;
+}
+@keyframes score-wipe {
+  from {
+    transform: translateX(-130%) skewX(-16deg);
+  }
+  to {
+    transform: translateX(985%) skewX(-16deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cup-result[open] .circuit-stage:after {
+    display: none;
+  }
+}
+
+.trophy-film video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 66% 48%;
+  opacity: 0;
+  transition: opacity 0.14s linear;
+}
+.trophy-film video[data-motion='playing'] {
+  opacity: 1;
+}
+.trophy-film:after {
+  z-index: 1;
+}
+.ceremony .award-inspect {
+  bottom: 9%;
+}
+@media (max-width: 700px) {
+  .trophy-film video {
+    object-position: 87% 40%;
+  }
+  .award-film {
+    height: 62%;
+  }
+  .ceremony .award-inspect {
+    bottom: auto;
+    top: 24%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trophy-film video {
+    display: none;
+  }
+}
+
+.event-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cup-history {
+  list-style: none;
+  padding: 0;
+  max-height: 36vh;
+  overflow: auto;
+  max-width: 440px;
+}
+.cup-history li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #c5c7b747;
+  padding: 9px 0;
+}
+.cup-history li div {
+  display: grid;
+  gap: 3px;
+}
+.cup-history b {
+  font: 600 21px var(--display);
+}
+.cup-history small,
+.cup-history time {
+  color: #c6ccbd;
+  font:
+    500 12px 'Instrument Sans',
+    sans-serif;
+}
+.cup-history time {
+  margin-left: auto;
+}
+.withdraw-link {
+  display: inline-flex;
+  font:
+    500 12px 'Instrument Sans',
+    sans-serif;
+  color: #bec6ba;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 9px 4px;
+}
+.withdrawal {
+  margin-top: 18px;
+}
+.cup-bracket section > div > b {
+  margin-left: auto;
+  color: #e9d5ac;
+  font: 600 14px var(--display);
+}
+
+.circuit-ui .profile-save-location {
+  font:
+    400 13px/1.4 'Instrument Sans',
+    sans-serif;
+  color: #c1c9b9;
+  margin: 7px 0;
+}
+
+.title-screen .home-feature {
+  isolation: isolate;
+}
+.home-feature .home-feature-film {
+  inset: 0;
+  height: 100%;
+  z-index: -1;
+  background-position: 74% 54%;
+  animation: none;
+}
+.home-feature-film video {
+  object-position: 74% 54%;
+}
+.home-feature-film:after {
+  background: linear-gradient(90deg, #0a150eed, #0a150e8a 38%, transparent 74%);
+}

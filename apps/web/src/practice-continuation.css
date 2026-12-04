@@ -1,0 +1,25 @@
+.shot-instrument.continuation-instrument{width:auto;border:0;padding:0;background:none;box-shadow:none}
+.shot-instrument .continuation-button{display:inline-flex;align-items:center;justify-content:space-between;gap:1.25rem;min-height:44px;padding:10px 14px;width:auto;white-space:normal;text-align:left;line-height:1.1}
+.continuation-button span{font-size:clamp(13px,1.15vw,18px);font-weight:640;letter-spacing:-.025em}
+.continuation-button svg{width:17px;height:17px;flex:none}
+@media(max-width:660px){.shot-instrument.continuation-instrument{max-width:40vw}.shot-instrument .continuation-button{gap:8px;padding:8px 10px;min-height:38px}}
+
+.game .run-board {
+  position:absolute; z-index:4; top:max(16px,3vh,env(safe-area-inset-top)); left:max(16px,2.4vw,env(safe-area-inset-left));
+  width:clamp(194px,18vw,290px); padding:13px 17px 15px; color:#f7f6e9; background:#0b171eeb;
+  border-top:3px solid #cbf46d; font:500 14px/1.35 'Instrument Sans',sans-serif; pointer-events:none;
+}
+.run-board header,.run-board ol {display:flex;align-items:center;justify-content:space-between;gap:6px}
+.run-board header>span {font-weight:700;letter-spacing:.065em;text-transform:uppercase;font-size:.8em}
+.run-board header b {font:700 28px/.95 'Barlow Condensed',sans-serif}.run-board header small {font-size:16px;color:#a7b4b5}
+.run-board ol {list-style:none;padding:0;margin:9px 0 10px}.run-board li {flex:1;display:flex;align-items:center;justify-content:center;height:19px;background:#334249;color:#c4d1cc;font-size:11px}
+.run-board li[data-active] {box-shadow:inset 0 -2px #d1f572;color:#fff}.run-board li[data-scored]{color:#15221d;background:#d0dfa9}.run-board li svg {width:12px;height:12px}
+.run-board h2 {margin:0;font:600 clamp(24px,2.1vw,35px)/1.03 'Barlow Condensed',sans-serif}
+.run-board p {margin:5px 0 2px}.run-board>small {color:#c6d2bd;font-size:12px}
+.run-board .last-cut-key {display:block;margin-top:4px;color:#bedcea}
+.game .run-board button {display:block;pointer-events:auto;margin-top:10px;padding:5px 0;background:transparent;color:#cffa73;text-decoration:underline}
+.game .finish-roll {position:absolute;z-index:5;right:max(18px,2.4vw,env(safe-area-inset-right));bottom:max(18px,3vh,env(safe-area-inset-bottom));display:flex;align-items:center;gap:7px;padding:10px 13px;color:#eff2e5;background:#0c191edd;border:1px solid #bbc6b54d;border-radius:3px;font:600 13px/1 'Instrument Sans',sans-serif}
+.game .finish-roll svg{width:16px;height:16px}
+.game:has(.run-board) .continuation-instrument .continuation-button {width:auto;min-width:108px;height:42px;padding:8px 13px;display:flex;color:#142219;background:#cbf46d}
+.game:has(.run-board) .continuation-button span {display:inline}
+@media(max-height:480px){.game .run-board{top:8px;left:9px;width:195px;padding:7px 11px}.run-board ol{margin:4px 0}.run-board li{height:12px}.run-board h2{font-size:20px}.run-board p{margin:3px 0;font-size:12px}}

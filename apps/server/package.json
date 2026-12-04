@@ -1,0 +1,16 @@
+{
+  "name": "@rookie/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main.mjs",
+    "test": "node --test tests/authority.mjs tests/observers.mjs tests/recovery.mjs tests/release-boundaries.mjs tests/doubles-boundaries.mjs tests/rack-versions.mjs tests/snooker-frame.mjs tests/drain.mjs",
+    "test:matches": "node --test tests/full-matches.mjs",
+    "recover": "node recover.mjs"
+  },
+  "dependencies": {
+    "pg": "8.23.1",
+    "ws": "8.23.0"
+  }
+}

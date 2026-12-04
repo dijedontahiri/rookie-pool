@@ -1,0 +1,126 @@
+[
+  {
+    "asset": "club-lounge-chair",
+    "sourceId": "mid_century_lounge_chair",
+    "sourceUrl": "https://polyhaven.com/a/mid_century_lounge_chair",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "date": "2026-11-18",
+    "files": {
+      "mid_century_lounge_chair.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mid_century_lounge_chair/mid_century_lounge_chair_1k.gltf",
+        "md5": "474bed17d25e794f39e60d1748dafcc6",
+        "sha256": "47c5769ee4dfa350e2506a6a76d8ef58a1e1060344acda35c503ddff46645d26",
+        "bytes": 2884
+      },
+      "textures/mid_century_lounge_chair_nor_gl_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mid_century_lounge_chair/mid_century_lounge_chair_nor_gl_1k.jpg",
+        "md5": "2caa258ba4e50a6be6533ac9ff96587e",
+        "sha256": "4bb4b325e4478f5d9063e4e061cf34bc6ccc3067abda608c1548c4a367f50397",
+        "bytes": 648960
+      },
+      "textures/mid_century_lounge_chair_diff_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mid_century_lounge_chair/mid_century_lounge_chair_diff_1k.jpg",
+        "md5": "7ab2bc1b5ac85a7664a82eedf6c85dde",
+        "sha256": "ae1f80e964426b49f70b402403c444a655bdaa363d8d43fee5b57fcb3b492c54",
+        "bytes": 627298
+      },
+      "textures/mid_century_lounge_chair_arm_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mid_century_lounge_chair/mid_century_lounge_chair_arm_1k.jpg",
+        "md5": "a0a839c4ae18eb06a5ececc72c0e066f",
+        "sha256": "9fa5fa4af5306576a3a27886767feec5431f41d94df9119f2ccced8f0b024f1a",
+        "bytes": 636493
+      },
+      "mid_century_lounge_chair.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/mid_century_lounge_chair/mid_century_lounge_chair.bin",
+        "md5": "bded2f717792aefe222dca07633b94ce",
+        "sha256": "26346cdc548ad74b1b6db5734c8c231c3c740656b012de2cc3bbc2b3b975200c",
+        "bytes": 171384
+      }
+    },
+    "file": "assets/club-lounge-chair.glb",
+    "sourceTriangles": 6148,
+    "triangles": 4500,
+    "meshPrimitives": 1,
+    "dimensionsMetres": {
+      "widthX": 1.0088,
+      "heightY": 1.1691,
+      "depthZ": 1.1904
+    },
+    "origin": "Floor center",
+    "front": "+Z in glTF / Babylon right-handed",
+    "materials": [
+      "Refinished worn leather and timber"
+    ],
+    "licenseCopy": "authoring/licenses/CC0-1.0.txt",
+    "processing": "Blender 4.5.14; metric floor-centering, 768px color, 512px tangent normal and AO/roughness/metalness; lounge chair decimated to 4,500 triangles; settee preserves original scanned topology. Neutral low-albedo settee leather is lifted toward olive-charcoal; chair dielectric roughness is raised, preserving the metallic foot.",
+    "bytes": 450608,
+    "sha256": "723c90d7da69511a34c1392ba1a26389318f020d5990858ec32832505e4a1515",
+    "verifiedStandaloneReimport": true
+  },
+  {
+    "asset": "club-settee",
+    "sourceId": "sofa_02",
+    "sourceUrl": "https://polyhaven.com/a/sofa_02",
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "date": "2026-11-18",
+    "files": {
+      "sofa_02.gltf": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/sofa_02/sofa_02_1k.gltf",
+        "md5": "ec2590dc8433a523d0fe9e507766c16f",
+        "sha256": "5df114209f9b956ccd4831eaeef469a81339ab371d0056eb6d5d29eee08eb431",
+        "bytes": 4183
+      },
+      "textures/sofa_02_diff_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_diff_1k.jpg",
+        "md5": "0452c7d8dd3ef414d5ed3055085028a1",
+        "sha256": "4ff65c782578b52eee89cb96cc4e258ce1b6848e1a7655019af1f7207c749840",
+        "bytes": 86514
+      },
+      "textures/sofa_02_arm_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_arm_1k.jpg",
+        "md5": "78799d978a1117ba83dbffed9af0fa33",
+        "sha256": "f2813f32cd9ec42a9080590d0953ac9e272d9baa0b22fdb5910bf325157393c6",
+        "bytes": 121752
+      },
+      "textures/sofa_02_nor_gl_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_nor_gl_1k.jpg",
+        "md5": "968528a369bced172d34275dba5aebf1",
+        "sha256": "c97a359703a8ce1cee62cbd9dc4013b611d821afb7769810983b464ebc5d0cfe",
+        "bytes": 139858
+      },
+      "sofa_02.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/sofa_02/sofa_02.bin",
+        "md5": "024d6f57a7c2ee7915430cd6e1c2651e",
+        "sha256": "cb337e03211be0309afa1ded2b6cbb2d402c0f794aaf8828fba559d27a42d3f5",
+        "bytes": 74864
+      }
+    },
+    "file": "assets/club-settee.glb",
+    "sourceTriangles": 2728,
+    "triangles": 2728,
+    "meshPrimitives": 2,
+    "dimensionsMetres": {
+      "widthX": 1.8072,
+      "heightY": 0.7095,
+      "depthZ": 0.8178
+    },
+    "origin": "Floor center",
+    "front": "+Z in glTF / Babylon right-handed",
+    "materials": [
+      "Tufted leather, walnut and linen"
+    ],
+    "licenseCopy": "authoring/licenses/CC0-1.0.txt",
+    "processing": "Blender 4.5.14; metric floor-centering, 768px color, 512px tangent normal and AO/roughness/metalness; lounge chair decimated to 4,500 triangles; settee preserves original scanned topology. Neutral low-albedo settee leather is lifted toward olive-charcoal; chair dielectric roughness is raised, preserving the metallic foot.",
+    "bytes": 281908,
+    "sha256": "8a3deaa6031a26d968315426254e0b0322c6cf723f7eaf6264b2edb9cfe2b533",
+    "verifiedStandaloneReimport": true
+  }
+]

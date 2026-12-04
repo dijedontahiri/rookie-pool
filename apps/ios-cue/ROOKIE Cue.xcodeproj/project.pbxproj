@@ -1,0 +1,34 @@
+// !$*UTF8*$!
+{archiveVersion = 1;classes = {};objectVersion = 56;objects = {
+CF1120000000000000000001 = {isa = PBXProject; attributes = {LastUpgradeCheck = 2610;}; buildConfigurationList = CF112000000000000000000B; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en,Base,); mainGroup = CF1120000000000000000002; productRefGroup = CF1120000000000000000003; projectDirPath = ""; projectRoot = ""; targets = (CF1120000000000000000004,CF1120000000000000000040,);};
+CF1120000000000000000002 = {isa = PBXGroup; children = (CF1120000000000000000014,CF1120000000000000000015,CF1120000000000000000016,CF1120000000000000000020,CF1120000000000000000041,CF1120000000000000000003,); sourceTree = "<group>";};
+CF1120000000000000000003 = {isa = PBXGroup; name = Products; children = (CF1120000000000000000017,CF1120000000000000000042,); sourceTree = "<group>";};
+CF1120000000000000000004 = {isa = PBXNativeTarget; buildConfigurationList = CF112000000000000000000C; buildPhases = (CF1120000000000000000005,CF1120000000000000000006,CF1120000000000000000022,); buildRules = (); dependencies = (); name = "ROOKIE Cue"; productName = "ROOKIE Cue"; productReference = CF1120000000000000000017; productType = "com.apple.product-type.application";};
+CF1120000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (CF112000000000000000001E,CF112000000000000000001F,); runOnlyForDeploymentPostprocessing = 0;};
+CF1120000000000000000006 = {isa = PBXShellScriptBuildPhase; alwaysOutOfDate = 1; buildActionMask = 2147483647; files = (); inputPaths = (); outputPaths = (); name = "Package phone controls"; runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "bash \"$SRCROOT/package-handset.sh\"";};
+CF1120000000000000000014 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CueApp.swift"; sourceTree = "<group>";};
+CF1120000000000000000015 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../macos/StaticHost.swift"; sourceTree = "<group>";};
+CF1120000000000000000016 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>";};
+CF1120000000000000000017 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ROOKIE Cue.app"; sourceTree = BUILT_PRODUCTS_DIR;};
+CF112000000000000000001E = {isa = PBXBuildFile; fileRef = CF1120000000000000000014;};
+CF112000000000000000001F = {isa = PBXBuildFile; fileRef = CF1120000000000000000015;};
+CF112000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (CF1120000000000000000029,CF112000000000000000002A,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+CF112000000000000000000C = {isa = XCConfigurationList; buildConfigurations = (CF112000000000000000002B,CF112000000000000000002C,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+CF1120000000000000000029 = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0;}; name = Debug;};
+CF112000000000000000002A = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0;}; name = Release;};
+CF112000000000000000002B = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = Info.plist; PRODUCT_BUNDLE_IDENTIFIER = club.rookie.phonecue; PRODUCT_NAME = "ROOKIE Cue"; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTS_MACCATALYST = NO; ENABLE_USER_SCRIPT_SANDBOXING = NO;}; name = Debug;};
+CF112000000000000000002C = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = Info.plist; PRODUCT_BUNDLE_IDENTIFIER = club.rookie.phonecue; PRODUCT_NAME = "ROOKIE Cue"; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTS_MACCATALYST = NO; ENABLE_USER_SCRIPT_SANDBOXING = NO;}; name = Release;};
+CF1120000000000000000020 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>";};
+CF1120000000000000000021 = {isa = PBXBuildFile; fileRef = CF1120000000000000000020;};
+CF1120000000000000000022 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (CF1120000000000000000021,); runOnlyForDeploymentPostprocessing = 0;};
+CF1120000000000000000040 = {isa = PBXNativeTarget; buildConfigurationList = CF1120000000000000000044; buildPhases = (CF1120000000000000000043,); buildRules = (); dependencies = (CF1120000000000000000049,); name = CueUITests; productName = CueUITests; productReference = CF1120000000000000000042; productType = "com.apple.product-type.bundle.ui-testing";};
+CF1120000000000000000041 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../../tests/phone/CompanionTests.swift"; sourceTree = "<group>";};
+CF1120000000000000000042 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CueUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+CF1120000000000000000043 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (CF1120000000000000000047,); runOnlyForDeploymentPostprocessing = 0;};
+CF1120000000000000000044 = {isa = XCConfigurationList; buildConfigurations = (CF1120000000000000000045,CF1120000000000000000046,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+CF1120000000000000000045 = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = club.rookie.phonecue.uitests; PRODUCT_NAME = CueUITests; TEST_TARGET_NAME = "ROOKIE Cue";}; name = Debug;};
+CF1120000000000000000046 = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = club.rookie.phonecue.uitests; PRODUCT_NAME = CueUITests; TEST_TARGET_NAME = "ROOKIE Cue";}; name = Release;};
+CF1120000000000000000047 = {isa = PBXBuildFile; fileRef = CF1120000000000000000041;};
+CF1120000000000000000048 = {isa = PBXContainerItemProxy; containerPortal = CF1120000000000000000001; proxyType = 1; remoteGlobalIDString = CF1120000000000000000004; remoteInfo = "ROOKIE Cue";};
+CF1120000000000000000049 = {isa = PBXTargetDependency; target = CF1120000000000000000004; targetProxy = CF1120000000000000000048;};
+};rootObject = CF1120000000000000000001;}

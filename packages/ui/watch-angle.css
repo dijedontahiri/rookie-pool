@@ -1,0 +1,22 @@
+.game .watch-angle {
+  position:absolute;
+  pointer-events:auto;
+  z-index:5;
+  left:max(16px,env(safe-area-inset-left));
+  bottom:max(18px,env(safe-area-inset-bottom));
+  display:inline-flex;
+  align-items:center;
+  gap:.5em;
+  min-height:36px;
+  padding:.48em .8em;
+  border:1px solid #ffffff35;
+  border-radius:3px;
+  background:#101611e8;
+  color:#f4f4ec;
+  font:600 clamp(12px,1vw,16px)/1 var(--display,sans-serif);
+}
+.game:is(.introducing,.front-end,.visiting-venue) .watch-angle,.game:has(dialog[open]) .watch-angle{visibility:hidden}
+.game .watch-angle:is(:hover,:focus-visible){background:#26352d;border-color:#e1d4ae}
+.game .watch-angle:active{background:#384b3f}
+.game .venue-bug .watch-angle.in-toolbar{position:static;display:inline-grid;place-items:center;min-width:36px;min-height:36px;padding:0}
+@media(max-width:620px){.game .watch-angle{bottom:max(82px,env(safe-area-inset-bottom));min-height:44px}}

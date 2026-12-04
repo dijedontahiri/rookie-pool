@@ -1,0 +1,211 @@
+{
+  "licence": "https://polyhaven.com/license",
+  "materials": [
+    {
+      "asset": "factory_brick",
+      "source": "https://polyhaven.com/a/factory_brick",
+      "license": "CC0-1.0",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "repeatMetres": [
+        1.5,
+        1.5
+      ],
+      "maps": [
+        {
+          "file": "assets/foundry-brick-color.webp",
+          "map": "Diffuse",
+          "size": 357030,
+          "sha256": "e028ec38afba782c0ae6e439af3cfd90c42da239d7d4429e84fafef2390b0485",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_diff_1k.jpg",
+          "sourceMd5": "bc502c7667ac15f641c57e18bd725cce",
+          "pixels": 1024,
+          "webpQuality": 87
+        },
+        {
+          "file": "assets/foundry-brick-normal.webp",
+          "map": "nor_gl",
+          "size": 425240,
+          "sha256": "58efad28acb610098c6c308b33ff2b6eeb7d07dee064b00008404682590f703c",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_nor_gl_1k.jpg",
+          "sourceMd5": "fba45dbffac876040ceadfcf82207f68",
+          "pixels": 1024,
+          "webpQuality": 91
+        },
+        {
+          "file": "assets/foundry-brick-orm.webp",
+          "map": "arm",
+          "size": 444660,
+          "sha256": "c90136423d7f4718b819c48d97b4e991a17bc5df51721fe88f2508518af5052b",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_arm_1k.jpg",
+          "sourceMd5": "f98cb23c571e2991144f6cfe1e22c983",
+          "pixels": 1024,
+          "webpQuality": 91
+        }
+      ]
+    },
+    {
+      "asset": "concrete_floor_worn_001",
+      "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+      "license": "CC0-1.0",
+      "authors": {
+        "Dimitrios Savva": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "repeatMetres": [
+        3.0,
+        3.0
+      ],
+      "maps": [
+        {
+          "file": "assets/foundry-slab-color.webp",
+          "map": "Diffuse",
+          "size": 65316,
+          "sha256": "0270ec376b5314e749767b69938fcad67268c952389a3c731a93d33273659b90",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_diff_1k.jpg",
+          "sourceMd5": "e35597cca586150b1ab2aa9a331a39c5",
+          "pixels": 1024,
+          "webpQuality": 87
+        },
+        {
+          "file": "assets/foundry-slab-normal.webp",
+          "map": "nor_gl",
+          "size": 34876,
+          "sha256": "148bd8c2624ac6f44c3d0caf2a1413436fd0f685828ff76624d58a1466f11270",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_nor_gl_1k.jpg",
+          "sourceMd5": "9de6626758f8793b71182b892c110827",
+          "pixels": 768,
+          "webpQuality": 91
+        },
+        {
+          "file": "assets/foundry-slab-orm.webp",
+          "map": "arm",
+          "size": 76454,
+          "sha256": "d1d8128e13df3d350bd5cb3825380881606b1aeac0216f17fbc6a900dfb6a6a1",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_arm_1k.jpg",
+          "sourceMd5": "8174fe8a5c982edef079c3c3775e5377",
+          "pixels": 768,
+          "webpQuality": 91
+        }
+      ]
+    },
+    {
+      "asset": "poly_wool_herringbone",
+      "source": "https://polyhaven.com/a/poly_wool_herringbone",
+      "license": "CC0-1.0",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "repeatMetres": [
+        0.2701,
+        0.2757
+      ],
+      "maps": [
+        {
+          "file": "assets/arena-wool-color.webp",
+          "map": "Diffuse",
+          "size": 270748,
+          "sha256": "c729e5b87b6de3a8c32c7e9e241e12b0d7c652371c66ea2c8b88f96fa76cbb10",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_diff_1k.jpg",
+          "sourceMd5": "5c0981092ba0129d5951720ea23d50c2",
+          "pixels": 1024,
+          "webpQuality": 87
+        },
+        {
+          "file": "assets/arena-wool-normal.webp",
+          "map": "nor_gl",
+          "size": 203506,
+          "sha256": "f8d545570fce9de78698cf10999ddf10b605569f263c30e5925b4325a4533edc",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_nor_gl_1k.jpg",
+          "sourceMd5": "a6371d03b033a1c20e1c2758136ac757",
+          "pixels": 768,
+          "webpQuality": 91
+        },
+        {
+          "file": "assets/arena-wool-orm.webp",
+          "map": "arm",
+          "size": 240096,
+          "sha256": "b85edb0916d30593adbb9dde85e3fac189eb3d71ae43f20b94d6e011a7c64b4f",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_arm_1k.jpg",
+          "sourceMd5": "30cb990f0569e90c5e7e7ef81f0e3b6f",
+          "pixels": 768,
+          "webpQuality": 91
+        }
+      ]
+    },
+    {
+      "asset": "herringbone_parquet",
+      "source": "https://polyhaven.com/a/herringbone_parquet",
+      "license": "CC0-1.0",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Sergej Majboroda": "Photography"
+      },
+      "repeatMetres": [
+        3.4,
+        3.4
+      ],
+      "maps": [
+        {
+          "file": "assets/club-parquet-normal.webp",
+          "map": "nor_gl",
+          "size": 10866,
+          "sha256": "5498bd0fc83a2ea4f4b2917bb027810b46068697715af7b82fe6cfe990cb9b95",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_nor_gl_1k.jpg",
+          "sourceMd5": "c0a64eb61ea44add715c6fe29b958adf",
+          "pixels": 768,
+          "webpQuality": 91
+        },
+        {
+          "file": "assets/club-parquet-orm.webp",
+          "map": "arm",
+          "size": 15658,
+          "sha256": "0a910288bc4fc0e55cf4eaf07b3460ec81ccac744c7cd1c6e80e94db95066e60",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_arm_1k.jpg",
+          "sourceMd5": "0c5a18f599282509ae37e2f0bcc4e492",
+          "pixels": 768,
+          "webpQuality": 91,
+          "processing": "768px WebP. Satin varnish, green roughness = round(100 + 0.49 × source green). AO and metalness channels retained. Physical repeat 3.4 m."
+        }
+      ]
+    },
+    {
+      "asset": "plastered_wall_04",
+      "source": "https://polyhaven.com/a/plastered_wall_04",
+      "license": "CC0-1.0",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "repeatMetres": [
+        3.2,
+        3.2
+      ],
+      "maps": [
+        {
+          "file": "assets/club-plaster-orm.webp",
+          "map": "arm",
+          "size": 5796,
+          "sha256": "501db90c9a18f9f9008b0c54fbf06b7348383035b038a21f001039cdc7699678",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_04/plastered_wall_04_arm_1k.jpg",
+          "sourceMd5": "4d3c55b7cbb32cce818af5b2a1f18ffa",
+          "pixels": 768,
+          "webpQuality": 91
+        }
+      ]
+    }
+  ],
+  "foundryExterior": {
+    "source": "https://polyhaven.com/a/overcast_industrial_courtyard",
+    "authors": {
+      "Grzegorz Wronkowski": "All"
+    },
+    "download": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/overcast_industrial_courtyard.jpg",
+    "sourceMd5": "4aa9b40a1b77025a9bcc0220959341c4",
+    "file": "assets/foundry-yard.webp",
+    "sha256": "031a68c9b2eaf25fa959c481cfa58ae72a64c825d326d15159c9db468aa8f724",
+    "bytes": 693158,
+    "processing": "3072 × 1536, contrast 0.94, brightness +0.035, saturation 0.84, WebP quality 84."
+  }
+}

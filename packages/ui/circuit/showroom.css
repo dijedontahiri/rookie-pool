@@ -1,0 +1,538 @@
+.club-shop .circuit-stage {
+  --margin: clamp(22px, 3.85vw, 76px);
+  background: radial-gradient(ellipse at 50% 22%, #27332e 0%, #17201c 42%, #111714 80%);
+  color: #efeee6;
+}
+.club-shop .circuit-mast {
+  top: clamp(15px, 3vh, 38px);
+}
+.equipment-gallery {
+  height: 100%;
+  box-sizing: border-box;
+  padding: clamp(82px, 12vh, 145px) var(--margin) clamp(18px, 5.5vh, 70px);
+  display: grid;
+  grid-template-columns: minmax(126px, 0.72fr) minmax(0, 3.7fr) minmax(169px, 0.98fr);
+  gap: clamp(19px, 2.2vw, 48px);
+  font:
+    500 15px/1.3 'Instrument Sans',
+    sans-serif;
+}
+.equipment-gallery * {
+  box-sizing: border-box;
+}
+.equipment-index {
+  padding-top: 12px;
+}
+.club-shop .equipment-index h1,
+.club-shop .equipment-label h2 {
+  font-family: var(--display), 'Instrument Sans', sans-serif;
+  letter-spacing: -0.042em;
+  margin: 0;
+  line-height: 0.99;
+  color: #f5f2e7;
+}
+.club-shop .equipment-index h1 {
+  font-size: clamp(26px, 2.45vw, 45px);
+  font-weight: 600;
+  text-wrap: nowrap;
+  margin: 0;
+}
+.case-categories {
+  display: grid;
+  gap: 5px;
+  margin-top: clamp(22px, 4.6vh, 58px);
+}
+.case-categories button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  border-left: 2px solid transparent;
+  padding: 12px 10px;
+  background: transparent;
+  text-align: left;
+  color: #b2b8ae;
+  font:
+    600 clamp(13px, 1.04vw, 17px) / 1.12 'Instrument Sans',
+    sans-serif;
+}
+.case-categories svg {
+  flex: none;
+  width: 16px;
+}
+.case-categories i {
+  margin-left: auto;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.72;
+}
+.case-categories button[aria-pressed='true'] {
+  color: #f6eddb;
+  background: linear-gradient(90deg, #b7996025, transparent);
+  border-left-color: #d6b578;
+}
+.case-categories button:hover {
+  color: #fff;
+}
+.equipment-display {
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: clamp(12px, 2vh, 22px);
+}
+.workbench {
+  isolation: isolate;
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: #26302a;
+  box-shadow:
+    0 20px 45px #08100c28,
+    inset 0 0 0 1px #ced4c018;
+}
+.bench-photo,
+.equipment-canvas {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.bench-photo {
+  background-size: cover;
+  background-position: center;
+}
+.equipment-canvas {
+  display: block;
+  opacity: 0;
+  touch-action: none;
+  cursor: grab;
+  transition: opacity 0.22s;
+}
+.equipment-canvas:active {
+  cursor: grabbing;
+}
+.equipment-canvas[data-ready='ready'] {
+  opacity: 1;
+}
+.equipment-canvas:focus-visible {
+  outline: 2px solid #d6b578;
+  outline-offset: -3px;
+}
+.bench-family,
+.bench-views,
+.bench-gesture {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+}
+.bench-family {
+  top: 14px;
+  left: 14px;
+}
+.bench-views {
+  right: 12px;
+  bottom: 12px;
+}
+.bench-family,
+.bench-views {
+  background: #111914e8;
+  border: 1px solid #d2d5be32;
+  padding: 3px;
+  border-radius: 3px;
+  gap: 2px;
+}
+.bench-views button,
+.bench-family button,
+.bench-gesture button {
+  background: none;
+  color: #d9ddd2;
+  border: 0;
+  font:
+    600 12px/1 'Instrument Sans',
+    sans-serif;
+  padding: 8px 10px;
+  border-radius: 1px;
+}
+.bench-family button[aria-pressed='true'],
+.bench-views button[aria-pressed='true'] {
+  color: #213127;
+  background: #e9e4d5;
+}
+.bench-gesture {
+  left: 14px;
+  bottom: 15px;
+  gap: 6px;
+  color: #f1ede1;
+  font:
+    500 12px/1 'Instrument Sans',
+    sans-serif;
+  text-shadow: 0 1px 4px #000;
+  background: #111a14bb;
+  padding: 5px 8px;
+  border-radius: 2px;
+  pointer-events: none;
+}
+.bench-gesture button {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.equipment-strip.cue-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: auto;
+  gap: clamp(6px, 0.8vw, 14px);
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+}
+.equipment-strip button {
+  display: grid;
+  grid-template-rows: clamp(34px, 7.6vh, 85px) auto auto;
+  gap: 4px;
+  min-width: 0;
+  padding: 4px 4px 8px;
+  background: #1a231e;
+  border: 1px solid #c5cfb724;
+  color: #eeeae0;
+  text-align: left;
+  border-radius: 2px;
+  position: relative;
+  font-family: 'Instrument Sans', sans-serif;
+}
+.equipment-strip button[aria-pressed='true'] {
+  border-color: #ddc08b;
+  background: #2e332a;
+  box-shadow: inset 0 0 0 1px #ddc08b;
+}
+.case-sample {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-position: 50% 52%;
+  background-size: cover;
+}
+.equipment-strip button strong,
+.equipment-strip button small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-left: 5px;
+  line-height: 1.15;
+}
+.equipment-strip button strong {
+  font-size: clamp(12px, 1.05vw, 17px);
+  font-weight: 600;
+  margin-top: 2px;
+}
+.equipment-strip button small {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: #c9bea6;
+  font-size: 11px;
+  font-weight: 500;
+}
+.equipment-label {
+  align-self: center;
+  min-width: 0;
+  padding-bottom: clamp(30px, 9vh, 110px);
+}
+.maker {
+  text-transform: uppercase;
+  font:
+    600 11px/1.1 'Instrument Sans',
+    sans-serif;
+  letter-spacing: 0.17em;
+  color: #d7bd8d;
+}
+.club-shop .equipment-label h2 {
+  margin-top: 15px;
+  font-size: clamp(36px, 3.6vw, 72px);
+  font-weight: 600;
+  overflow-wrap: normal;
+}
+.club-shop .finish-description {
+  font-size: clamp(13px, 1.14vw, 18px);
+  line-height: 1.4;
+  color: #c7cdc0;
+  margin: 12px 0 24px;
+}
+.equipment-label dl {
+  margin: 0 0 23px;
+}
+.equipment-label dl div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  border-top: 1px solid #c4cbb72c;
+  padding: 8px 0;
+}
+.equipment-label dt,
+.equipment-label dd {
+  font:
+    500 clamp(11px, 0.95vw, 15px) / 1.2 'Instrument Sans',
+    sans-serif;
+  margin: 0;
+}
+.equipment-label dt {
+  color: #a9b3a8;
+}
+.equipment-label dd {
+  color: #ebeade;
+  text-align: right;
+}
+.case-equip,
+.included-kit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px 7px;
+  border: 0;
+  border-radius: 2px;
+  background: #e8d0a3;
+  color: #24291e;
+  font:
+    650 14px/1.1 'Instrument Sans',
+    sans-serif;
+}
+.case-equip:disabled,
+.included-kit {
+  background: #252f28;
+  color: #d2d6c6;
+  border: 1px solid #b8c5ac32;
+}
+.equipment-terms {
+  display: block;
+  color: #abb5a7;
+  font-size: 11px;
+  margin-top: 9px;
+  line-height: 1.4;
+}
+@media (max-width: 1050px) {
+  .equipment-gallery {
+    grid-template-columns: minmax(0, 3fr) minmax(156px, 0.85fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    row-gap: 12px;
+    padding-top: 70px;
+  }
+  .equipment-index {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 0;
+  }
+  .club-shop .equipment-index h1 {
+    font-size: 29px;
+  }
+  .case-categories {
+    display: flex;
+    gap: 9px;
+    margin: 0;
+  }
+  .case-categories button {
+    padding: 8px;
+  }
+  .case-categories i {
+    margin-left: 3px;
+  }
+  .equipment-label {
+    padding-bottom: 55px;
+  }
+  .bench-views button {
+    padding: 7px;
+  }
+  .equipment-display {
+    grid-column: 1;
+  }
+}
+@media (max-width: 700px) and (orientation: portrait) {
+  .club-shop .circuit-stage {
+    overflow: auto;
+  }
+  .equipment-gallery {
+    height: auto;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding: 74px 17px 24px;
+  }
+  .equipment-index {
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+  .club-shop .equipment-index h1 {
+    font-size: 31px;
+  }
+  .case-categories {
+    gap: 4px;
+  }
+  .case-categories button {
+    gap: 4px;
+    padding: 7px 5px;
+    font-size: 12px;
+  }
+  .case-categories svg,
+  .case-categories i {
+    display: none;
+  }
+  .equipment-display {
+    grid-template-rows: minmax(223px, 34dvh) auto;
+  }
+  .equipment-strip button {
+    grid-template-rows: 43px auto auto;
+    padding: 2px 2px 6px;
+  }
+  .equipment-strip button strong,
+  .equipment-strip button small {
+    margin-left: 3px;
+  }
+  .equipment-label {
+    align-self: stretch;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 18px;
+    align-items: start;
+  }
+  .maker,
+  .club-shop .equipment-label h2,
+  .club-shop .finish-description {
+    grid-column: 1;
+  }
+  .club-shop .equipment-label h2 {
+    font-size: 37px;
+    margin-top: 8px;
+  }
+  .club-shop .finish-description {
+    margin: 6px 0 14px;
+  }
+  .equipment-label dl {
+    grid-column: 2;
+    grid-row: 1/5;
+    margin: 0;
+  }
+  .equipment-label dl div {
+    padding: 7px 0;
+  }
+  .case-equip,
+  .included-kit,
+  .equipment-terms {
+    grid-column: 1;
+  }
+  .bench-gesture {
+    display: none;
+  }
+  .bench-family {
+    top: 9px;
+    left: 9px;
+  }
+  .bench-views {
+    right: 8px;
+    bottom: 8px;
+  }
+}
+@media (max-height: 555px) and (orientation: landscape) {
+  .club-shop .circuit-mast {
+    top: 10px;
+  }
+  .equipment-gallery {
+    padding: 51px var(--margin) 10px;
+    grid-template-columns: minmax(0, 3fr) minmax(155px, 0.85fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 7px 17px;
+  }
+  .equipment-index {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+  }
+  .club-shop .equipment-index h1 {
+    font-size: 23px;
+  }
+  .case-categories {
+    display: flex;
+    margin: 0;
+    gap: 5px;
+  }
+  .case-categories button {
+    padding: 4px 7px;
+    font-size: 12px;
+  }
+  .case-categories svg {
+    width: 13px;
+  }
+  .equipment-label {
+    padding: 0;
+  }
+  .club-shop .equipment-label h2 {
+    font-size: 29px;
+    margin-top: 8px;
+  }
+  .club-shop .finish-description {
+    margin: 6px 0 8px;
+    font-size: 12px;
+  }
+  .equipment-label dl {
+    margin-bottom: 7px;
+  }
+  .equipment-label dl div {
+    padding: 3px 0;
+  }
+  .case-equip,
+  .included-kit {
+    padding: 8px;
+  }
+  .equipment-terms {
+    margin-top: 4px;
+  }
+  .equipment-display {
+    gap: 6px;
+  }
+  .equipment-strip button {
+    grid-template-rows: 26px auto auto;
+    padding: 2px 2px 3px;
+    gap: 1px;
+  }
+  .equipment-strip button strong {
+    font-size: 11px;
+  }
+  .equipment-strip button small {
+    font-size: 10px;
+  }
+  .bench-gesture {
+    display: none;
+  }
+  .bench-family {
+    top: 6px;
+    left: 6px;
+  }
+  .bench-views {
+    right: 6px;
+    bottom: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .equipment-canvas {
+    transition: none;
+  }
+}
+
+.equipment-canvas[data-ready='photo'] ~ .bench-gesture,
+.equipment-canvas[data-ready='still'] ~ .bench-gesture {
+  display: flex;
+  bottom: 12px;
+  left: 8px;
+  padding: 0;
+}

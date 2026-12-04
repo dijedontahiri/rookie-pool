@@ -1,0 +1,43 @@
+/* The home camera is the same 3D room as the match. Keep its sightline clear of the menu. */
+.game .boot-screen.title-screen {
+  background: transparent;
+  padding-inline: max(5.8vw,env(safe-area-inset-left));
+}
+.game .title-screen::before {
+  background: linear-gradient(90deg,rgba(8,11,12,.93) 0%,rgba(9,13,15,.77) 22%,rgba(8,12,13,.21) 51%,transparent 74%),
+    linear-gradient(0deg,rgba(12,14,15,.43),transparent 23%,transparent 81%,rgba(12,14,15,.19));
+  animation: none;
+}
+.game .title-screen .title-venue {
+  color:#dfccab;font-size:clamp(11px,.9vw,15px);letter-spacing:.105em;font-weight:600;
+}
+.game .title-screen .boot-logo {
+  font:660 clamp(72px,8.2vw,157px)/.86 'Instrument Sans',Arial,sans-serif;
+  font-stretch:91%;letter-spacing:-.072em;color:#faf8f1;transform:none;
+}
+.game .title-screen > span {
+  color:#ded5c6;font:450 clamp(16px,1.48vw,26px)/1.25 'Instrument Sans',Arial,sans-serif;
+  letter-spacing:.015em;text-transform:none;margin-top:.55em;
+}
+.game .title-screen .title-actions {gap:0;margin-top:clamp(18px,4vh,47px)}
+.game .title-actions > button:not(.primary) {color:#e0dfd9;font-weight:470;letter-spacing:-.025em;}
+.game .title-actions .entry {color:#fffaf0;font-weight:640;letter-spacing:-.035em;}
+.game .title-actions .play-marker {background:#e7d8b5;color:#242628;width:24px;height:24px}
+.game .title-actions .title-tools {border-color:#c4beb24a}
+.game .title-screen .home-player {background:#181b1bd9;border:1px solid #c7c3b244;border-radius:0;color:#f2ece0}
+.game .title-screen .home-feature {border-radius:0;border:1px solid #d8c7a653;box-shadow:0 5px 24px #0b101336}
+.game .home-feature .feature-caption strong {font-stretch:93%;letter-spacing:-.045em}
+.game .score-ribbon .hud-side.active {background:#314843f5;box-shadow:inset 0 -2px #d8c6a1}
+.game .score-ribbon .hud-side.active .at-table {border-left-color:#f2d8a4}
+.game .score-ribbon .board-player .turn-cue {color:#f1ddb7}
+.game .score-ribbon .hud-side > b {letter-spacing:-.055em;font-stretch:90%;font-variant-numeric:tabular-nums}
+@media (max-width:700px) {
+  .game .title-screen::before {background:linear-gradient(90deg,#0c1114df,#0c1114a1 52%,#0c111440),linear-gradient(0deg,#0c1114cd,transparent 33%)}
+  .game .title-screen .boot-logo {font-size:clamp(57px,15vw,91px)}
+  .game .title-screen .title-actions {margin-top:19px}
+}
+@media (max-height:550px) and (orientation:landscape) {
+  .game .title-screen .boot-logo {font-size:clamp(39px,9vh,52px)}
+  .game .title-screen .title-actions {margin-top:7px}
+  .game .title-screen > span {margin-top:3px;font-size:13px}
+}
