@@ -117,7 +117,16 @@ async function navigation(event){
   }catch{}
   for(const id of [await pinned(event.clientId),...await knownReleases()]){
     const cache=await completed(id,true), shell=cache && await cache.match(absolute('index.html'))
-    if(shell){await pin(event.resultingClientId,id);return shell}
+    if (shell) {
+      await pin(event.resultingClientId, id)
+      // Static hosts can redirect /index.html to /. A navigation request with
+      // manual redirect handling cannot consume that redirected response offline.
+      if (!shell.redirected) return shell
+      const headers = new Headers(shell.headers)
+      headers.delete('Content-Encoding')
+      headers.delete('Content-Length')
+      return new Response(shell.body, { status: shell.status, headers })
+    }
   }
   return live || Response.error()
 }
